@@ -1,0 +1,491 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.305
+A cube has flat faces, sharp edges and eight
+
+2
+00:00:03.305 --> 00:00:06.014
+corners. It does not look like a ball at all.
+
+3
+00:00:06.928 --> 00:00:09.287
+Only twenty-four rotations bring it back onto
+
+4
+00:00:09.287 --> 00:00:11.844
+itself, while a ball accepts every rotation.
+
+5
+00:00:12.758 --> 00:00:14.956
+And yet there are measurements for which the
+
+6
+00:00:14.956 --> 00:00:17.055
+cube is exactly as round as the ball.
+
+7
+00:00:17.968 --> 00:00:20.623
+Following a recent draft paper, we ask if this
+is how a
+
+8
+00:00:20.623 --> 00:00:23.190
+grainy space could have a single speed of
+light.
+
+9
+00:00:31.733 --> 00:00:35.744
+Take a solid cube of wood, and spin it around
+an axis through its centre.
+
+10
+00:00:36.657 --> 00:00:40.803
+The axis can go through two faces, through two
+edges, or through two corners.
+
+11
+00:00:41.717 --> 00:00:44.816
+Which of the three cubes is the hardest to set
+in motion?
+
+12
+00:00:45.729 --> 00:00:48.449
+None of them. Every axis through the centre
+gives
+
+13
+00:00:48.449 --> 00:00:50.920
+the same resistance, just as for a ball.
+
+14
+00:00:53.467 --> 00:00:56.567
+To see why, put an arrow of length one inside
+the cube,
+
+15
+00:00:56.567 --> 00:00:59.411
+and look at its three shadows along the edges.
+
+16
+00:01:00.324 --> 00:01:03.363
+Square the shadows and add them. By Pythagoras
+the
+
+17
+00:01:03.363 --> 00:01:05.923
+sum is one, wherever the arrow points.
+
+18
+00:01:06.837 --> 00:01:11.748
+Now try fourth powers. When the arrow lies
+along an edge, the sum is still one.
+
+19
+00:01:12.661 --> 00:01:15.450
+Along the long diagonal each squared shadow is
+one
+
+20
+00:01:15.450 --> 00:01:18.321
+third. Three times one ninth is only one
+third.
+
+21
+00:01:19.234 --> 00:01:22.832
+Second powers do not notice the cube. Fourth
+powers do.
+
+22
+00:01:25.367 --> 00:01:28.353
+Let's draw this in space. In every direction,
+we mark
+
+23
+00:01:28.353 --> 00:01:30.801
+a point at a distance equal to the sum.
+
+24
+00:01:31.714 --> 00:01:35.492
+With second powers we get a perfect sphere,
+made by a cube.
+
+25
+00:01:36.405 --> 00:01:39.305
+With fourth powers six bumps remain towards
+the faces,
+
+26
+00:01:39.305 --> 00:01:41.864
+and eight hollows open towards the corners.
+
+27
+00:01:42.777 --> 00:01:45.912
+And odd powers? The six arrows to the faces
+come in
+
+28
+00:01:45.912 --> 00:01:48.437
+opposite pairs, so odd powers cancel.
+
+29
+00:01:49.350 --> 00:01:52.397
+Up to degree three, six points average like
+the whole sphere.
+
+30
+00:01:52.397 --> 00:01:55.095
+The first power that sees the cube is the
+fourth.
+
+31
+00:01:57.633 --> 00:02:00.131
+Any shape on a sphere is a sum of waves,
+called
+
+32
+00:02:00.131 --> 00:02:02.559
+harmonics, and each of them has a degree.
+
+33
+00:02:03.473 --> 00:02:05.683
+Which is the first harmonic that looks the
+same
+
+34
+00:02:05.683 --> 00:02:07.486
+after every rotation of the cube?
+
+35
+00:02:08.399 --> 00:02:10.875
+We can count. Give each rotation a number, add
+all
+
+36
+00:02:10.875 --> 00:02:13.056
+the numbers, and divide by twenty-four.
+
+37
+00:02:13.969 --> 00:02:17.071
+In degree two we find five plus nine, minus
+eight,
+
+38
+00:02:17.071 --> 00:02:20.112
+minus six. That is zero, so there is nothing.
+
+39
+00:02:21.026 --> 00:02:24.077
+In degree four we find nine plus nine plus
+six. That
+
+40
+00:02:24.077 --> 00:02:26.675
+is twenty-four, so there is exactly one.
+
+41
+00:02:29.233 --> 00:02:32.078
+There are five Platonic solids, but only three
+groups of
+
+42
+00:02:32.078 --> 00:02:34.664
+rotations, so there are three numbers to find.
+
+43
+00:02:35.577 --> 00:02:38.429
+The tetrahedron shows itself in degree three.
+The cube
+
+44
+00:02:38.429 --> 00:02:40.897
+and the octahedron wait until degree four.
+
+45
+00:02:41.810 --> 00:02:44.673
+The icosahedron and the dodecahedron hide
+until
+
+46
+00:02:44.673 --> 00:02:46.994
+degree six. They are the roundest.
+
+47
+00:02:47.908 --> 00:02:52.731
+Three, four, six. The draft follows this one
+number into physics.
+
+48
+00:02:55.267 --> 00:02:58.424
+Now build a grainy space. Put masses on a
+cubic grid, and
+
+49
+00:02:58.424 --> 00:03:01.333
+tie each one to its six neighbours with
+springs.
+
+50
+00:03:02.246 --> 00:03:05.145
+A wave crosses the grid. Can it run at the
+same speed
+
+51
+00:03:05.145 --> 00:03:07.582
+along the edges and along the diagonals?
+
+52
+00:03:08.495 --> 00:03:10.949
+Each of the three directions of the grid adds
+its
+
+53
+00:03:10.949 --> 00:03:13.202
+own part to the square of the frequency.
+
+54
+00:03:14.115 --> 00:03:16.809
+When the wave is long, each part is a squared
+shadow.
+
+55
+00:03:16.809 --> 00:03:19.652
+Pythagoras adds them, and the direction
+disappears.
+
+56
+00:03:20.565 --> 00:03:23.782
+What remains is the wave equation, with one
+speed.
+
+57
+00:03:26.333 --> 00:03:29.267
+Let's knock on the grid at one point, and
+compute what
+
+58
+00:03:29.267 --> 00:03:31.907
+happens. This is a slice through the centre.
+
+59
+00:03:32.821 --> 00:03:36.896
+If the knock is wide, the front is a circle.
+You would never guess the grid.
+
+60
+00:03:37.809 --> 00:03:40.607
+If the knock is narrow, short waves join in.
+They
+
+61
+00:03:40.607 --> 00:03:43.084
+run late, and their shape is not round.
+
+62
+00:03:45.633 --> 00:03:48.832
+Here is the speed itself, drawn as a surface.
+The farther
+
+63
+00:03:48.832 --> 00:03:51.832
+the point, the faster the wave in that
+direction.
+
+64
+00:03:52.745 --> 00:03:55.759
+For long waves it is a sphere. Now let the
+wave shrink
+
+65
+00:03:55.759 --> 00:03:58.409
+to ten steps of the grid, and then to four.
+
+66
+00:03:59.322 --> 00:04:02.347
+At two steps, a wave along the long diagonal
+is about
+
+67
+00:04:02.347 --> 00:04:04.937
+a third faster than a wave along an edge.
+
+68
+00:04:05.850 --> 00:04:08.646
+There is the cube again. It was only hidden.
+
+69
+00:04:09.559 --> 00:04:12.672
+Going back, it fades quickly. Make the wave
+ten times
+
+70
+00:04:12.672 --> 00:04:16.034
+longer, and the roughness is a hundred times
+smaller.
+
+71
+00:04:18.600 --> 00:04:21.923
+Do the springs matter? The draft proves that
+they do not. Any
+
+72
+00:04:21.923 --> 00:04:25.168
+smooth rule with this symmetry and short range
+will do.
+
+73
+00:04:26.082 --> 00:04:30.758
+It must be the same at every place, and a
+constant field must cost no energy.
+
+74
+00:04:31.671 --> 00:04:34.901
+Then the second order has only one choice, a
+round one.
+
+75
+00:04:34.901 --> 00:04:38.146
+Unless its speed is zero, we get the wave
+equation.
+
+76
+00:04:39.059 --> 00:04:42.490
+Small corrections remain. They depend on the
+direction only from
+
+77
+00:04:42.490 --> 00:04:45.581
+power two for the cube, and four for the
+icosahedron.
+
+78
+00:04:48.133 --> 00:04:51.325
+A field with spin one half needs an arrow for
+every direction
+
+79
+00:04:51.325 --> 00:04:54.244
+of motion, and the arrows must turn with the
+solid.
+
+80
+00:04:55.157 --> 00:04:58.242
+Look at an axis of the cube. A quarter turn
+leaves the axis
+
+81
+00:04:58.242 --> 00:05:00.949
+in its place, but it moves an arrow that
+leans.
+
+82
+00:05:01.863 --> 00:05:04.480
+So here the arrow must point along the axis.
+
+83
+00:05:05.393 --> 00:05:08.828
+To first order, all is fixed up to one number.
+If it is not
+
+84
+00:05:08.828 --> 00:05:12.337
+zero, this is the Weyl equation, and it is
+relativistic.
+
+85
+00:05:14.900 --> 00:05:17.974
+There is a weak point. Each field has its own
+speed. So
+
+86
+00:05:17.974 --> 00:05:20.571
+far, nothing makes light and matter agree.
+
+87
+00:05:21.484 --> 00:05:24.553
+Here the draft adds an assumption. Time joins
+space,
+
+88
+00:05:24.553 --> 00:05:27.163
+in a regular solid with four dimensions.
+
+89
+00:05:28.076 --> 00:05:33.312
+This is the 24-cell. In four dimensions too,
+only one sum of squares is allowed.
+
+90
+00:05:34.225 --> 00:05:37.069
+One sum of squares means one speed for all the
+
+91
+00:05:37.069 --> 00:05:40.038
+fields. In this picture, that is relativity.
+
+92
+00:05:42.600 --> 00:05:45.583
+Could we ever see the corners? Light of high
+energy has
+
+93
+00:05:45.583 --> 00:05:48.110
+short waves, so it should feel them first.
+
+94
+00:05:49.023 --> 00:05:51.528
+Gamma rays from a distant explosion were
+timed, to
+
+95
+00:05:51.528 --> 00:05:53.832
+look for such small differences of speed.
+
+96
+00:05:54.746 --> 00:05:57.756
+For a correction like that of the cube, grains
+up to about
+
+97
+00:05:57.756 --> 00:06:00.290
+ten million Planck lengths are not excluded.
+
+98
+00:06:02.833 --> 00:06:05.495
+What is proved is the form of the laws for
+long waves,
+
+99
+00:06:05.495 --> 00:06:08.112
+once the symmetry and the assumptions are
+given.
+
+100
+00:06:09.025 --> 00:06:12.498
+What is assumed is a uniform medium of short
+range, a time that
+
+101
+00:06:12.498 --> 00:06:15.559
+joins space, and the principle behind gauge
+forces.
+
+102
+00:06:16.472 --> 00:06:19.893
+What is open is all the rest. Masses and
+charges stay free,
+
+103
+00:06:19.893 --> 00:06:22.927
+mirror particles appear, and gravity is
+missing.
+
+104
+00:06:25.467 --> 00:06:29.873
+So a cube can pass for a ball, as long as we
+only ask questions of low degree.
+
+105
+00:06:30.786 --> 00:06:34.534
+From far enough away, twenty-four rotations
+are as good as all of them.

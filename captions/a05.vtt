@@ -1,0 +1,479 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.905
+Nature makes the same particle three times. We
+
+2
+00:00:03.905 --> 00:00:06.704
+call the copies electron, muon and tau.
+
+3
+00:00:07.463 --> 00:00:12.739
+They behave alike, but their masses are wildly
+different, and nobody knows why.
+
+4
+00:00:13.498 --> 00:00:18.551
+Yet in 1981 a strange little formula tied the
+three masses together.
+
+5
+00:00:19.310 --> 00:00:24.208
+Behind it there are a cube, a cone and an
+arrow. We follow a recent draft paper.
+
+6
+00:00:32.967 --> 00:00:36.709
+Here are the masses in the usual units. About
+one
+
+7
+00:00:36.709 --> 00:00:39.709
+half, one hundred and six, and 1777.
+
+8
+00:00:40.468 --> 00:00:43.700
+Draw each mass as a disc with that area. Then
+the radius is
+
+9
+00:00:43.700 --> 00:00:46.690
+the square root of the mass, up to a common
+scale.
+
+10
+00:00:47.449 --> 00:00:49.879
+Now put the three discs side by side, and draw
+
+11
+00:00:49.879 --> 00:00:52.084
+the big disc that just contains them.
+
+12
+00:00:52.843 --> 00:00:55.514
+How much of it do they fill? Two thirds, and
+the data
+
+13
+00:00:55.514 --> 00:00:58.184
+allow an error of only a few parts in a
+million.
+
+14
+00:00:58.943 --> 00:01:02.569
+Yoshio Koide found this formula. The sum of
+the masses, over
+
+15
+00:01:02.569 --> 00:01:05.841
+the square of the sum of the roots, is two
+thirds.
+
+16
+00:01:09.000 --> 00:01:11.681
+Is two thirds a special number here? Three
+equal
+
+17
+00:01:11.681 --> 00:01:14.276
+discs would fill one third of the big one.
+
+18
+00:01:15.035 --> 00:01:17.977
+A single disc that takes everything would fill
+it
+
+19
+00:01:17.977 --> 00:01:20.869
+all. So two thirds is exactly in the middle.
+
+20
+00:01:23.833 --> 00:01:26.865
+Should we take this seriously? In 1981 the
+
+21
+00:01:26.865 --> 00:01:30.002
+measured mass of the tau was about 1784.
+
+22
+00:01:30.761 --> 00:01:35.721
+The formula asked for 1777, more than two
+standard errors away.
+
+23
+00:01:36.480 --> 00:01:39.107
+Some years later the tau was measured again,
+and the
+
+24
+00:01:39.107 --> 00:01:41.529
+value moved to where the formula wanted it.
+
+25
+00:01:42.288 --> 00:01:44.865
+Today the two numbers agree within the
+experimental
+
+26
+00:01:44.865 --> 00:01:47.590
+error, which is smaller than one tenth of a
+unit.
+
+27
+00:01:50.633 --> 00:01:53.447
+Let's turn the formula into geometry. Take the
+three
+
+28
+00:01:53.447 --> 00:01:56.187
+roots as the coordinates of an arrow in space.
+
+29
+00:01:56.946 --> 00:02:00.021
+The arrow starts at a corner of a cube, and
+each edge
+
+30
+00:02:00.021 --> 00:02:02.650
+from that corner belongs to one particle.
+
+31
+00:02:03.409 --> 00:02:07.923
+The long diagonal is the fair direction.
+There, the three masses would be equal.
+
+32
+00:02:08.682 --> 00:02:11.513
+Now tip the cube, until this diagonal stands
+upright.
+
+33
+00:02:11.513 --> 00:02:13.953
+How far does our arrow lean away from it?
+
+34
+00:02:14.712 --> 00:02:17.565
+Forty-five degrees. The formula says exactly
+
+35
+00:02:17.565 --> 00:02:20.280
+this, as Robert Foot observed in 1994.
+
+36
+00:02:21.039 --> 00:02:24.084
+All the arrows that lean by this angle form a
+cone, and the
+
+37
+00:02:24.084 --> 00:02:26.708
+three particles together give one arrow on it.
+
+38
+00:02:27.467 --> 00:02:30.962
+Now split the arrow. The part along the
+diagonal is what the particles
+
+39
+00:02:30.962 --> 00:02:34.007
+share, and the part across is what makes them
+different.
+
+40
+00:02:34.766 --> 00:02:38.104
+Forty-five degrees means that these two parts
+have the same length.
+
+41
+00:02:41.267 --> 00:02:44.473
+So, does the cube know the secret? A cube has
+special
+
+42
+00:02:44.473 --> 00:02:47.626
+directions of its own, the axes of its
+symmetry.
+
+43
+00:02:48.385 --> 00:02:51.095
+The edges lean almost fifty-five degrees away
+from
+
+44
+00:02:51.095 --> 00:02:53.567
+the diagonal. They stay outside the cone.
+
+45
+00:02:54.326 --> 00:02:58.640
+The diagonals of the faces lean about
+thirty-five degrees. They stay inside.
+
+46
+00:02:59.399 --> 00:03:01.786
+The cone passes exactly halfway between them,
+
+47
+00:03:01.786 --> 00:03:03.892
+and no axis of the cube lies on it.
+
+48
+00:03:06.833 --> 00:03:09.632
+Perhaps we need a less obvious direction.
+Let's try the
+
+49
+00:03:09.632 --> 00:03:12.071
+arrows whose coordinates are whole numbers.
+
+50
+00:03:12.830 --> 00:03:15.939
+Take one, one and eight. The sum of the
+squares is
+
+51
+00:03:15.939 --> 00:03:19.735
+sixty-six. The sum is ten, and its square is
+one hundred.
+
+52
+00:03:20.494 --> 00:03:25.278
+Sixty-six hundredths is very close to two
+thirds, but it is not two thirds.
+
+53
+00:03:26.037 --> 00:03:28.633
+Larger numbers come closer and closer. Does
+one
+
+54
+00:03:28.633 --> 00:03:30.982
+of them ever land exactly on the cone?
+
+55
+00:03:34.133 --> 00:03:38.143
+Never. And the proof needs only remainders
+after division by three.
+
+56
+00:03:38.902 --> 00:03:42.805
+Build the arrow from three steps at right
+angles. Take x steps
+
+57
+00:03:42.805 --> 00:03:46.141
+along the diagonal, then y and z steps across
+it.
+
+58
+00:03:46.900 --> 00:03:49.827
+The two parts have equal length when three x
+squared
+
+59
+00:03:49.827 --> 00:03:52.328
+equals two y squared plus six z squared.
+
+60
+00:03:53.087 --> 00:03:56.733
+Suppose a whole number arrow does this. After
+rescaling, x,
+
+61
+00:03:56.733 --> 00:03:59.949
+y and z are whole numbers with no common
+factor.
+
+62
+00:04:02.800 --> 00:04:05.776
+Two of the terms are multiples of three, so
+the other
+
+63
+00:04:05.776 --> 00:04:08.384
+one is too. This forces three to divide y.
+
+64
+00:04:09.143 --> 00:04:11.918
+Write y as three times w, divide everything by
+
+65
+00:04:11.918 --> 00:04:14.641
+three, and this simpler equation is left.
+
+66
+00:04:15.400 --> 00:04:18.206
+Now arrange some squares in rows of three.
+What
+
+67
+00:04:18.206 --> 00:04:20.725
+remains is zero or one, and never two.
+
+68
+00:04:21.484 --> 00:04:26.334
+So x squared leaves zero or one. But twice z
+squared leaves zero or two.
+
+69
+00:04:27.093 --> 00:04:31.243
+They can agree only at zero, and then x and z
+are multiples of three as well.
+
+70
+00:04:32.002 --> 00:04:34.832
+But we had removed every common factor. This
+is a
+
+71
+00:04:34.832 --> 00:04:37.450
+contradiction, so there is no such arrow.
+
+72
+00:04:40.600 --> 00:04:43.165
+The cone slips through the infinite cubic
+grid, and
+
+73
+00:04:43.165 --> 00:04:45.527
+touches no point of it except its own tip.
+
+74
+00:04:46.286 --> 00:04:49.012
+So if the formula is exact, the roots of the
+masses
+
+75
+00:04:49.012 --> 00:04:51.293
+are not in the ratio of whole numbers.
+
+76
+00:04:52.052 --> 00:04:56.007
+The cube gives us the diagonal. The angle has
+to come from somewhere else.
+
+77
+00:04:59.167 --> 00:05:02.290
+There are also two serious difficulties, and
+the first is
+
+78
+00:05:02.290 --> 00:05:05.444
+quantum. A charged particle wears a cloud of
+photons.
+
+79
+00:05:06.203 --> 00:05:09.380
+Because of the cloud, its mass depends on the
+energy at which
+
+80
+00:05:09.380 --> 00:05:12.129
+we look, and the lightest particle changes
+most.
+
+81
+00:05:12.888 --> 00:05:16.131
+At high energy the arrow leaves the cone. The
+shift is small, but
+
+82
+00:05:16.131 --> 00:05:19.025
+two hundred times larger than the experimental
+error.
+
+83
+00:05:19.784 --> 00:05:22.332
+A law born at high energy would be spoiled on
+the
+
+84
+00:05:22.332 --> 00:05:24.766
+way down, unless another force repairs it.
+
+85
+00:05:25.525 --> 00:05:28.905
+The second difficulty is the quarks. They also
+come in threes, but
+
+86
+00:05:28.905 --> 00:05:32.126
+their arrows lean about fifty-one and
+forty-eight degrees.
+
+87
+00:05:35.167 --> 00:05:38.790
+Then is it a coincidence? Three random masses
+hit two thirds
+
+88
+00:05:38.790 --> 00:05:41.818
+this well about once in eighty thousand times.
+
+89
+00:05:42.577 --> 00:05:45.478
+But nobody had asked for two thirds. There are
+many
+
+90
+00:05:45.478 --> 00:05:48.573
+simple fractions, and many simple formulas to
+try.
+
+91
+00:05:49.332 --> 00:05:51.201
+With a few hundred attempts, a lucky hit
+
+92
+00:05:51.201 --> 00:05:53.554
+somewhere has a chance of roughly one in ten.
+
+93
+00:05:54.313 --> 00:05:57.067
+On the other side, the formula was written
+when the tau mass
+
+94
+00:05:57.067 --> 00:05:59.429
+was wrong, and it pointed to the better value.
+
+95
+00:06:02.567 --> 00:06:05.284
+So what do we really know? The angle of
+forty-five
+
+96
+00:06:05.284 --> 00:06:08.089
+degrees is an exact translation of the
+formula.
+
+97
+00:06:08.848 --> 00:06:12.476
+The draft proves that no arrow with whole
+coordinates lies on the cone.
+
+98
+00:06:13.235 --> 00:06:16.015
+Whether the formula is a law or an accident is
+
+99
+00:06:16.015 --> 00:06:18.440
+open. It has no accepted derivation.
+
+100
+00:06:21.600 --> 00:06:25.084
+Even if it is a law, it fixes only the angle.
+The length of the
+
+101
+00:06:25.084 --> 00:06:28.099
+arrow, and its place around the cone, remain
+free.
+
+102
+00:06:28.858 --> 00:06:31.251
+A better measurement of the tau will tell us
+if the
+
+103
+00:06:31.251 --> 00:06:33.379
+arrow still leans by forty-five degrees.

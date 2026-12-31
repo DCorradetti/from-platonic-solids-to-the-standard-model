@@ -1,0 +1,187 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.961
+Take a square with side one. Put a point in
+its
+
+2
+00:00:02.961 --> 00:00:05.674
+centre, and measure how far it is from a
+corner.
+
+3
+00:00:06.024 --> 00:00:08.962
+It is less than one. In a cube it is still too
+near,
+
+4
+00:00:08.962 --> 00:00:11.649
+and in dimension five it is already too far.
+
+5
+00:00:11.999 --> 00:00:14.345
+But there is one dimension where the centre is
+
+6
+00:00:14.345 --> 00:00:16.279
+exactly as far as the next corner.
+
+7
+00:00:17.567 --> 00:00:20.819
+How far is the centre? Walk half a step along
+each direction.
+
+8
+00:00:20.819 --> 00:00:23.631
+In the square, it is half the square root of
+two.
+
+9
+00:00:23.981 --> 00:00:26.469
+In the cube there is one more half step, and
+it
+
+10
+00:00:26.469 --> 00:00:28.415
+is half the square root of three.
+
+11
+00:00:28.765 --> 00:00:31.156
+With a fourth direction, it is half the square
+
+12
+00:00:31.156 --> 00:00:33.331
+root of four. And this is exactly one.
+
+13
+00:00:33.681 --> 00:00:35.872
+The fifth half step goes beyond. Only in
+
+14
+00:00:35.872 --> 00:00:38.264
+dimension four do the two lengths agree.
+
+15
+00:00:39.567 --> 00:00:42.349
+We cannot see four dimensions, but we can
+count. Along
+
+16
+00:00:42.349 --> 00:00:44.817
+the four axes, a point has eight neighbours.
+
+17
+00:00:45.167 --> 00:00:48.906
+Now add the centres. They are sixteen, at the
+same distance.
+
+18
+00:00:49.256 --> 00:00:52.023
+Together they are the corners of a regular
+
+19
+00:00:52.023 --> 00:00:54.793
+solid, the 24-cell. This is its shadow.
+
+20
+00:00:55.143 --> 00:00:57.455
+Which ones were the old neighbours? The
+crystal
+
+21
+00:00:57.455 --> 00:00:59.869
+cannot tell. It has forgotten our directions.
+
+22
+00:01:01.167 --> 00:01:07.321
+The hypercube has 384 symmetries. This solid
+has 1152.
+
+23
+00:01:07.671 --> 00:01:11.574
+It is exactly three times as many. Where does
+this three come from?
+
+24
+00:01:11.923 --> 00:01:14.626
+Take any neighbour as your first direction,
+and look
+
+25
+00:01:14.626 --> 00:01:16.801
+for the others at a right angle to it.
+
+26
+00:01:17.151 --> 00:01:20.404
+They are only six, on three perpendicular
+lines. With the
+
+27
+00:01:20.404 --> 00:01:23.685
+first line, we have a complete set of four
+directions.
+
+28
+00:01:24.035 --> 00:01:27.206
+Start again from a point that is left. The 24
+points
+
+29
+00:01:27.206 --> 00:01:29.906
+divide into three sets, all equally good.
+
+30
+00:01:30.256 --> 00:01:32.863
+So there are three ways to choose the
+directions. In
+
+31
+00:01:32.863 --> 00:01:35.119
+every other dimension, there is only one.
+
+32
+00:01:36.433 --> 00:01:39.864
+A recent draft paper turns each choice into a
+wave. On a flat slice
+
+33
+00:01:39.864 --> 00:01:42.778
+of the crystal, they are stripes in three
+directions.
+
+34
+00:01:43.128 --> 00:01:46.529
+Matter comes in three copies too. The
+electron, the muon and
+
+35
+00:01:46.529 --> 00:01:49.562
+the tau have the same charge and different
+masses.
+
+36
+00:01:50.867 --> 00:01:53.579
+The masses. With a perfect symmetry, the three
+
+37
+00:01:53.579 --> 00:01:55.784
+families would have the same mass.
+
+38
+00:01:57.100 --> 00:01:59.870
+A point in the centre of a square changes
+little. In a
+
+39
+00:01:59.870 --> 00:02:02.839
+hypercube, it makes the crystal forget its
+directions.
+
+40
+00:02:03.189 --> 00:02:05.776
+Four dimensions and three families, from a
+
+41
+00:02:05.776 --> 00:02:08.377
+single question. How far is the centre?

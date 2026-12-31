@@ -1,0 +1,151 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:05.128
+Every child knows six directions. Up, down,
+front, back, right and left.
+
+2
+00:00:05.478 --> 00:00:07.734
+But we say that space has three dimensions,
+
+3
+00:00:07.734 --> 00:00:09.876
+because the directions come in pairs.
+
+4
+00:00:10.226 --> 00:00:13.687
+Why three? Let's pretend that we don't know
+about the pairs.
+
+5
+00:00:14.037 --> 00:00:17.072
+We take six points, all alike, and we try to
+build a
+
+6
+00:00:17.072 --> 00:00:19.489
+world. We follow a recent draft paper.
+
+7
+00:00:20.800 --> 00:00:23.837
+Here are the six points. Each of them is
+linked to
+
+8
+00:00:23.837 --> 00:00:26.588
+all the others, with fifteen links in all.
+
+9
+00:00:26.938 --> 00:00:31.717
+No point is special. Mathematicians call this
+figure the complete graph K6.
+
+10
+00:00:33.000 --> 00:00:36.928
+Think of the graph as a room, and of its
+points as six doors.
+
+11
+00:00:37.278 --> 00:00:39.801
+Take many copies. Glue the right door of each
+
+12
+00:00:39.801 --> 00:00:42.131
+room to the left door of the next one.
+
+13
+00:00:43.433 --> 00:00:47.230
+What must the gluing rule respect? No door is
+special, and the world is
+
+14
+00:00:47.230 --> 00:00:50.959
+endless. Now suppose that the right door meets
+another right door.
+
+15
+00:00:51.309 --> 00:00:54.206
+You go out through the right door, and you
+come in through a
+
+16
+00:00:54.206 --> 00:00:56.773
+right door. Take it again, and you are back
+home.
+
+17
+00:00:57.123 --> 00:00:59.718
+And since no door is special, either all six
+doors
+
+18
+00:00:59.718 --> 00:01:01.891
+meet themselves, or none of them does.
+
+19
+00:01:02.241 --> 00:01:05.841
+If they all do, using a door twice is like not
+using it.
+
+20
+00:01:05.841 --> 00:01:08.934
+Two choices for each door give only 64 rooms.
+
+21
+00:01:09.284 --> 00:01:13.936
+But the world is endless, so this case is out.
+The doors must come in pairs.
+
+22
+00:01:14.286 --> 00:01:17.808
+Every pair of doors opens one line, and three
+is half of six.
+
+23
+00:01:19.100 --> 00:01:23.661
+Double a square, and it contains four. Double
+a cube, and it contains eight.
+
+24
+00:01:24.011 --> 00:01:27.036
+Our points follow an exact law. When the
+distance R is
+
+25
+00:01:27.036 --> 00:01:30.038
+large, there are about four times R cubed of
+them.
+
+26
+00:01:30.388 --> 00:01:33.799
+So if we double a large distance, the count
+grows about
+
+27
+00:01:33.799 --> 00:01:36.728
+eight times. This graph has dimension three.
+
+28
+00:01:38.033 --> 00:01:41.138
+Why six? This is not explained. We have found
+a relation
+
+29
+00:01:41.138 --> 00:01:44.055
+between two numbers, and not the reason for
+them.
+
+30
+00:01:45.367 --> 00:01:49.237
+A child knows that there are six directions,
+and that they come in pairs.
+
+31
+00:01:49.587 --> 00:01:52.325
+This is almost all we need for the three
+dimensions
+
+32
+00:01:52.325 --> 00:01:54.726
+of space, and for the symmetry of a cube.

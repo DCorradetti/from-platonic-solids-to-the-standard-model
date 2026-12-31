@@ -1,0 +1,478 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.054
+Build a tetrahedron with six rigid rods, and
+its shape is
+
+2
+00:00:04.054 --> 00:00:07.347
+fixed. The lengths of the rods say everything
+about it.
+
+3
+00:00:08.547 --> 00:00:11.535
+Now let the rods grow and shrink a little.
+Could a space
+
+4
+00:00:11.535 --> 00:00:14.240
+made of rods bend, like the space of Einstein?
+
+5
+00:00:15.440 --> 00:00:18.385
+There's a rule that says how the rods must
+change. And
+
+6
+00:00:18.385 --> 00:00:21.307
+seen from far away, that rule looks like
+gravity.
+
+7
+00:00:29.867 --> 00:00:32.416
+This is the story of a draft paper by D.
+
+8
+00:00:32.416 --> 00:00:35.406
+Corradetti, called A crystal that can bend.
+
+9
+00:00:36.606 --> 00:00:39.793
+Take the tetrahedron, with four points and six
+rods. Add
+
+10
+00:00:39.793 --> 00:00:42.832
+one more point above it, in the fourth
+dimension.
+
+11
+00:00:44.032 --> 00:00:48.930
+The new point needs one rod for each corner.
+Six rods and four rods make ten.
+
+12
+00:00:50.130 --> 00:00:52.677
+We'll call this piece a room. Its ten lengths
+
+13
+00:00:52.677 --> 00:00:54.909
+fix its shape, however you turn it.
+
+14
+00:00:57.467 --> 00:01:00.195
+Why is ten a good number? Start from the
+plane,
+
+15
+00:01:00.195 --> 00:01:02.361
+where a triangle has three sides.
+
+16
+00:01:03.561 --> 00:01:06.976
+To measure every length in the plane you need
+three numbers, one
+
+17
+00:01:06.976 --> 00:01:10.107
+for each direction and one for the angle
+between them.
+
+18
+00:01:11.307 --> 00:01:14.425
+In space a tetrahedron has six edges, and you
+need six
+
+19
+00:01:14.425 --> 00:01:17.216
+numbers. Three directions, and three angles.
+
+20
+00:01:18.416 --> 00:01:21.354
+In four dimensions there are four directions
+and
+
+21
+00:01:21.354 --> 00:01:23.931
+six angles. Ten numbers, and ten rods.
+
+22
+00:01:25.131 --> 00:01:27.674
+In Einstein's theory these ten numbers are the
+
+23
+00:01:27.674 --> 00:01:31.075
+gravitational field. So the rods of a room are
+the field.
+
+24
+00:01:33.633 --> 00:01:36.943
+The same room, repeated, fills the whole space
+of four
+
+25
+00:01:36.943 --> 00:01:39.828
+dimensions. What we see here is its shadow.
+
+26
+00:01:41.028 --> 00:01:44.232
+In the plane the picture would be this. Red
+points, blue
+
+27
+00:01:44.232 --> 00:01:47.343
+holes, and triangles with one hole and two
+points.
+
+28
+00:01:48.543 --> 00:01:52.023
+In four dimensions each room has one hole and
+four points,
+
+29
+00:01:52.023 --> 00:01:55.033
+and around every hole there are sixteen rooms.
+
+30
+00:01:57.567 --> 00:02:00.668
+How can a space of rods be curved, if every
+piece is
+
+31
+00:02:00.668 --> 00:02:03.422
+flat? Put some paper triangles on a table.
+
+32
+00:02:04.622 --> 00:02:07.617
+Six equal triangles close around a point. Each
+one
+
+33
+00:02:07.617 --> 00:02:10.623
+takes 60°, and together they make a full turn.
+
+34
+00:02:11.823 --> 00:02:14.763
+Now take one away. Five triangles leave a gap
+of 60°,
+
+35
+00:02:14.763 --> 00:02:17.232
+and this missing angle is the curvature.
+
+36
+00:02:18.432 --> 00:02:21.455
+Close the gap, and the paper rises. Every
+triangle is
+
+37
+00:02:21.455 --> 00:02:24.556
+still flat, and all the curvature is in one
+point.
+
+38
+00:02:27.100 --> 00:02:29.894
+One dimension up, the pieces are tetrahedra,
+and they turn
+
+39
+00:02:29.894 --> 00:02:32.793
+around an edge. The missing angle belongs to
+that edge.
+
+40
+00:02:33.993 --> 00:02:36.939
+Put five equal tetrahedra around one edge.
+They
+
+41
+00:02:36.939 --> 00:02:39.946
+almost close, but a gap of about 7° is left.
+
+42
+00:02:41.146 --> 00:02:44.499
+In four dimensions the rooms turn around a
+triangle. So
+
+43
+00:02:44.499 --> 00:02:47.675
+every triangle has an area, and a missing
+angle.
+
+44
+00:02:50.233 --> 00:02:53.616
+The physicist Tullio Regge turned this into a
+law. Multiply
+
+45
+00:02:53.616 --> 00:02:56.790
+each area by its missing angle, and add
+everything.
+
+46
+00:02:57.990 --> 00:03:00.775
+The rods must find the lengths where this sum
+is level, so
+
+47
+00:03:00.775 --> 00:03:03.282
+that a small change of any rod doesn't move
+it.
+
+48
+00:03:04.482 --> 00:03:07.451
+It's Einstein's law for a space made of
+pieces. There
+
+49
+00:03:07.451 --> 00:03:09.941
+are no coordinates in it, only the rods.
+
+50
+00:03:12.500 --> 00:03:15.869
+Now a test. In Einstein's theory the names of
+the places
+
+51
+00:03:15.869 --> 00:03:18.826
+don't matter. Is this also true in a crystal?
+
+52
+00:03:20.026 --> 00:03:22.749
+Take a flat crystal and move its points, each
+one as
+
+53
+00:03:22.749 --> 00:03:25.250
+you like. All the rods change their length.
+
+54
+00:03:26.450 --> 00:03:29.202
+But we are still in a flat space. Around every
+point
+
+55
+00:03:29.202 --> 00:03:31.621
+the angles close, and nothing is missing.
+
+56
+00:03:32.821 --> 00:03:35.616
+So the sum of Regge stays at zero. Moving the
+points
+
+57
+00:03:35.616 --> 00:03:38.069
+costs nothing, however short the wave is.
+
+58
+00:03:39.269 --> 00:03:42.676
+In a rigid crystal this symmetry can be added
+by hand. Here
+
+59
+00:03:42.676 --> 00:03:45.641
+nobody adds it, because it comes from the
+rods.
+
+60
+00:03:48.200 --> 00:03:51.538
+And a true change, with curvature? Make a very
+long wave
+
+61
+00:03:51.538 --> 00:03:54.291
+in the rods, and look at it from far away.
+
+62
+00:03:55.491 --> 00:03:58.241
+The single rooms disappear, and for small
+waves the
+
+63
+00:03:58.241 --> 00:04:00.647
+law that remains is the one of Einstein.
+
+64
+00:04:01.847 --> 00:04:05.024
+It has two kinds of waves. One stretches space
+along
+
+65
+00:04:05.024 --> 00:04:07.779
+a plus sign, and the other along a cross.
+
+66
+00:04:08.979 --> 00:04:11.427
+From far away they move with the speed of
+light, like
+
+67
+00:04:11.427 --> 00:04:13.525
+the gravitational waves that we measure.
+
+68
+00:04:16.067 --> 00:04:19.182
+But the crystal has a surprise. The six edges
+of a
+
+69
+00:04:19.182 --> 00:04:22.298
+tetrahedron are three pairs of opposite edges.
+
+70
+00:04:23.498 --> 00:04:27.044
+Make one pair longer and another pair shorter,
+everywhere. In
+
+71
+00:04:27.044 --> 00:04:30.550
+Regge's law, for small changes, this also
+costs nothing.
+
+72
+00:04:31.750 --> 00:04:34.415
+So there are two more waves, and nobody has
+ever seen
+
+73
+00:04:34.415 --> 00:04:37.079
+them. The draft removes them with one more
+term.
+
+74
+00:04:38.279 --> 00:04:41.150
+Around each hole there is a small sphere of
+directions. The
+
+75
+00:04:41.150 --> 00:04:43.832
+new term counts the angles that are missing
+there.
+
+76
+00:04:45.032 --> 00:04:48.290
+It comes with a free number, between zero and
+one. We call
+
+77
+00:04:48.290 --> 00:04:51.011
+it lambda, and it does something unexpected.
+
+78
+00:04:53.567 --> 00:04:56.017
+When the waves are shorter they begin to feel
+the
+
+79
+00:04:56.017 --> 00:04:58.868
+crystal, and the two kinds get two different
+speeds.
+
+80
+00:05:00.068 --> 00:05:02.712
+One is a little faster than before, and the
+other a
+
+81
+00:05:02.712 --> 00:05:05.139
+little slower. How much depends on lambda.
+
+82
+00:05:06.339 --> 00:05:09.122
+Now move lambda toward one half. The two
+speeds come
+
+83
+00:05:09.122 --> 00:05:12.369
+together, and at one half this first
+difference is gone.
+
+84
+00:05:13.569 --> 00:05:16.339
+Why one half? The draft doesn't know, and it
+doesn't
+
+85
+00:05:16.339 --> 00:05:18.666
+say that nature must choose this value.
+
+86
+00:05:21.200 --> 00:05:24.840
+What is still missing? If space is curved,
+moving a point has
+
+87
+00:05:24.840 --> 00:05:27.895
+a small cost. The symmetry is only
+approximate.
+
+88
+00:05:29.095 --> 00:05:31.902
+And quantum matter feels where the layers of
+the crystal
+
+89
+00:05:31.902 --> 00:05:34.307
+are, even when the space is perfectly flat.
+
+90
+00:05:35.507 --> 00:05:38.215
+The effect is small, but it isn't zero. This
+is a
+
+91
+00:05:38.215 --> 00:05:40.897
+classical answer, and not yet a quantum one.
+
+92
+00:05:43.433 --> 00:05:46.205
+In the draft, moving the points of a flat
+crystal costs
+
+93
+00:05:46.205 --> 00:05:48.773
+nothing, and long waves follow Einstein's law.
+
+94
+00:05:49.973 --> 00:05:52.910
+Regge's law was already known, and also the
+two different
+
+95
+00:05:52.910 --> 00:05:56.045
+speeds, on the points of this crystal without
+the holes.
+
+96
+00:05:57.245 --> 00:05:59.674
+We assume the law of Regge and the new term.
+
+97
+00:05:59.674 --> 00:06:02.465
+Newton's constant and lambda are free numbers.
+
+98
+00:06:03.665 --> 00:06:08.177
+The quantum theory of these rods is open, and
+so is the reason for one half.
+
+99
+00:06:10.733 --> 00:06:15.189
+Six rods make a tetrahedron, and four more
+rods make a room of space.
+
+100
+00:06:16.389 --> 00:06:19.948
+If the rods can change, the crystal itself can
+be the field. But
+
+101
+00:06:19.948 --> 00:06:23.089
+where it's curved, the symmetry is only
+approximate.
+
+102
+00:06:24.289 --> 00:06:28.279
+It never says where things are. It only says
+how far they are from each other.

@@ -1,0 +1,725 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.494
+The electron and the tau have the same charge
+and the same spin, and they feel the
+
+2
+00:00:05.494 --> 00:00:10.002
+same forces. Yet the tau is about three
+thousand five hundred times heavier.
+
+3
+00:00:11.252 --> 00:00:13.919
+Among the quarks the gap is even wider. The
+top is more
+
+4
+00:00:13.919 --> 00:00:16.595
+than a hundred thousand times heavier than the
+up.
+
+5
+00:00:17.845 --> 00:00:20.303
+No one knows why. In the Standard Model, these
+
+6
+00:00:20.303 --> 00:00:22.797
+masses are simply numbers that we measure.
+
+7
+00:00:24.047 --> 00:00:26.489
+Can a tetrahedron say anything about them? And
+
+8
+00:00:26.489 --> 00:00:28.597
+how would we know if it were wrong?
+
+9
+00:00:37.933 --> 00:00:40.577
+This is the last of three films about the book
+called
+
+10
+00:00:40.577 --> 00:00:43.072
+“From Platonic Solids to the Standard Model”.
+
+11
+00:00:44.322 --> 00:00:47.345
+So far we have three families, from the
+differences of
+
+12
+00:00:47.345 --> 00:00:50.338
+four marks, and a crystal on which they can
+move.
+
+13
+00:00:51.588 --> 00:00:54.605
+From here on, most steps are hypotheses. What
+makes them
+
+14
+00:00:54.605 --> 00:00:57.980
+interesting is that they can be compared with
+experiments.
+
+15
+00:01:00.333 --> 00:01:03.518
+Let us begin with the simplest idea. Give each
+of the four
+
+16
+00:01:03.518 --> 00:01:06.679
+corners its own weight, and ask for the three
+masses.
+
+17
+00:01:07.929 --> 00:01:10.983
+Draw a curve that crosses zero at the four
+weights. The three
+
+18
+00:01:10.983 --> 00:01:13.837
+masses are exactly the turning points of that
+curve.
+
+19
+00:01:15.087 --> 00:01:19.274
+It is a beautiful theorem, but look at what it
+allows. Slide the horizontal line up or
+
+20
+00:01:19.274 --> 00:01:23.029
+down, and the four weights change, while the
+three masses stay the same.
+
+21
+00:01:24.279 --> 00:01:27.991
+And there is worse. If the weights sit only on
+the corners, the two
+
+22
+00:01:27.991 --> 00:01:32.008
+heaviest quarks cannot mix by the amount we
+observe. The idea fails.
+
+23
+00:01:34.367 --> 00:01:37.630
+So we look at the edges. A regular tetrahedron
+treats its corners
+
+24
+00:01:37.630 --> 00:01:40.792
+equally. For different masses, that symmetry
+has to break.
+
+25
+00:01:42.042 --> 00:01:45.218
+Put an arrow on each of the six edges, and let
+every face forbid
+
+26
+00:01:45.218 --> 00:01:48.149
+its three arrows from chasing one another in a
+circle.
+
+27
+00:01:49.399 --> 00:01:52.959
+There are sixty-four ways to choose the
+arrows. Only twenty-four have
+
+28
+00:01:52.959 --> 00:01:56.305
+no cycles, and each of them is an order of the
+four corners.
+
+29
+00:01:57.555 --> 00:02:01.162
+First, second, third, fourth. The tetrahedron
+has chosen a
+
+30
+00:02:01.162 --> 00:02:04.834
+path, with a first edge, a middle edge and a
+last edge.
+
+31
+00:02:07.200 --> 00:02:10.911
+How much has this explained? Less than it
+seems. Once the order is
+
+32
+00:02:10.911 --> 00:02:14.647
+chosen, a cubic formula can still produce any
+masses you like.
+
+33
+00:02:15.897 --> 00:02:19.412
+So we need a definite rule for how a
+disturbance travels along the path.
+
+34
+00:02:19.412 --> 00:02:22.542
+A definite rule can fail, and that is exactly
+what we want.
+
+35
+00:02:24.900 --> 00:02:28.369
+Here is the proposed rule. The six edges are
+springs with the same
+
+36
+00:02:28.369 --> 00:02:31.720
+stiffness, and only the middle edge transmits
+a difference.
+
+37
+00:02:32.970 --> 00:02:36.887
+A signal starts at the last corner, crosses
+the middle edge, and comes
+
+38
+00:02:36.887 --> 00:02:40.886
+back. This fixes two directions in the space
+of the three families.
+
+39
+00:02:42.136 --> 00:02:45.410
+Now put in the measured masses of the
+electron, the muon and
+
+40
+00:02:45.410 --> 00:02:48.388
+the tau, and compute the stiffness of the
+springs.
+
+41
+00:02:49.638 --> 00:02:53.546
+The answer is about 0.992. It is close to one,
+but it is not one,
+
+42
+00:02:53.546 --> 00:02:57.103
+and the data are precise enough to tell the
+difference.
+
+43
+00:02:59.467 --> 00:03:02.504
+A number becomes interesting when you can use
+it twice. So
+
+44
+00:03:02.504 --> 00:03:05.215
+we carry the same stiffness over to the
+quarks.
+
+45
+00:03:06.465 --> 00:03:09.871
+Put a field on the eight corners of a cube,
+and push it along
+
+46
+00:03:09.871 --> 00:03:12.856
+one axis. A rigid cube answers with eight
+thirds.
+
+47
+00:03:14.106 --> 00:03:18.437
+If the average is also free to move, the
+answer grows to about 2.73.
+
+48
+00:03:18.437 --> 00:03:22.126
+The stiffness fixes it, and nothing is left to
+adjust.
+
+49
+00:03:24.467 --> 00:03:28.258
+Now the quark masses. Along the path there is
+a small coupling, called r,
+
+50
+00:03:28.258 --> 00:03:31.573
+and the first direction is reached only
+through its square.
+
+51
+00:03:32.823 --> 00:03:36.369
+The heaviest quark has a mass of order one.
+The middle one is
+
+52
+00:03:36.369 --> 00:03:40.282
+proportional to r. And the lightest is
+proportional to r cubed.
+
+53
+00:03:41.532 --> 00:03:45.145
+If r is one hundredth, then r cubed is one
+millionth. A small
+
+54
+00:03:45.145 --> 00:03:48.593
+number has become a tiny one, and a hierarchy
+appears.
+
+55
+00:03:50.933 --> 00:03:54.184
+One detail matters before we compare. The mass
+of a quark is not a
+
+56
+00:03:54.184 --> 00:03:57.241
+fixed number. It depends on the energy at
+which you look.
+
+57
+00:03:58.491 --> 00:04:02.523
+A quark is wrapped in a cloud of gluons. The
+higher the energy, the less
+
+58
+00:04:02.523 --> 00:04:06.076
+of the cloud you include, and the smaller the
+mass appears.
+
+59
+00:04:07.326 --> 00:04:10.960
+So all the masses must be taken at the same
+energy. Here it is the
+
+60
+00:04:10.960 --> 00:04:14.569
+mass of the Z particle, about ninety one giga
+electron volts.
+
+61
+00:04:15.819 --> 00:04:18.555
+At that energy the bottom quark has only about
+two
+
+62
+00:04:18.555 --> 00:04:21.158
+thirds of the mass it has at its own scale.
+
+63
+00:04:23.500 --> 00:04:26.321
+Does it work? Put the measured masses and
+mixings of the
+
+64
+00:04:26.321 --> 00:04:29.344
+quarks on one side, and the model on the
+other. With a rigid
+
+65
+00:04:29.344 --> 00:04:31.760
+cube the total mismatch is about sixty-two.
+
+66
+00:04:33.010 --> 00:04:36.373
+With the moving cube the mismatch falls to
+about six, almost
+
+67
+00:04:36.373 --> 00:04:39.258
+as low as if that strength were free to
+choose.
+
+68
+00:04:40.508 --> 00:04:43.700
+But the law was chosen by someone who knew the
+problem it had to
+
+69
+00:04:43.700 --> 00:04:46.793
+solve. So this is encouraging, and it is not a
+discovery.
+
+70
+00:04:49.133 --> 00:04:53.326
+Masses are only half of the story. When a
+quark feels the weak force it can
+
+71
+00:04:53.326 --> 00:04:57.098
+change family, and the amplitudes form a table
+of nine numbers.
+
+72
+00:04:58.348 --> 00:05:02.252
+In the model the table is not chosen by hand.
+The up quarks and the down quarks
+
+73
+00:05:02.252 --> 00:05:06.356
+follow the same path with different couplings,
+and the table compares the two.
+
+74
+00:05:07.606 --> 00:05:11.744
+Most of it lies close to the diagonal. A top
+quark almost always becomes a bottom
+
+75
+00:05:11.744 --> 00:05:15.774
+quark, and changing family is rare. The
+computed table has the same shape.
+
+76
+00:05:18.133 --> 00:05:22.219
+Quarks also turn into one another, and the
+amplitudes close a triangle. Its
+
+77
+00:05:22.219 --> 00:05:26.065
+area measures how differently nature treats
+matter and antimatter.
+
+78
+00:05:27.315 --> 00:05:30.049
+Hide this information from the calculation,
+and use
+
+79
+00:05:30.049 --> 00:05:32.712
+only six other numbers. Two solutions remain.
+
+80
+00:05:33.962 --> 00:05:38.103
+One of them gives 0.75 for the sine of twice
+this angle.
+
+81
+00:05:38.103 --> 00:05:42.865
+Experiments give about 0.74. The other
+solution is ruled out.
+
+82
+00:05:44.115 --> 00:05:47.482
+Not everything fits so well. Another ratio
+misses one of its
+
+83
+00:05:47.482 --> 00:05:50.426
+two measurements by about three standard
+errors.
+
+84
+00:05:52.767 --> 00:05:56.119
+Then there are the neutrinos. A neutrino born
+with one identity
+
+85
+00:05:56.119 --> 00:05:59.084
+can be detected with another. It changes in
+flight.
+
+86
+00:06:00.334 --> 00:06:03.047
+This happens because three waves with slightly
+different
+
+87
+00:06:03.047 --> 00:06:05.865
+masses travel together, and slowly drift out
+of step.
+
+88
+00:06:07.115 --> 00:06:09.972
+From the rhythm of this change we can measure
+differences
+
+89
+00:06:09.972 --> 00:06:12.528
+between masses, but not the masses themselves.
+
+90
+00:06:14.867 --> 00:06:18.567
+Neutrinos are millions of times lighter than
+the electron. For them
+
+91
+00:06:18.567 --> 00:06:22.076
+another solid enters, the dodecahedron, with
+its pentagons.
+
+92
+00:06:23.326 --> 00:06:26.900
+Put a phase on each corner of a pentagon, and
+ask neighbours to be
+
+93
+00:06:26.900 --> 00:06:30.020
+opposite. Five is odd, so the wish cannot be
+granted.
+
+94
+00:06:31.270 --> 00:06:34.220
+The best compromise is a star. The phase
+advances
+
+95
+00:06:34.220 --> 00:06:36.758
+by two fifths of a turn at every step.
+
+96
+00:06:38.008 --> 00:06:42.211
+Use this phase between two heavy sources. One
+neutrino is then massless,
+
+97
+00:06:42.211 --> 00:06:46.022
+in this approximation. The heaviest is taken
+from experiment.
+
+98
+00:06:47.272 --> 00:06:50.086
+And the middle one comes out near nine
+thousandths of an
+
+99
+00:06:50.086 --> 00:06:52.597
+electron volt, in agreement with observation.
+
+100
+00:06:54.933 --> 00:06:58.558
+Three angles describe how neutrinos mix. The
+model lands close to two of
+
+101
+00:06:58.558 --> 00:07:02.132
+them, and the third falls inside the range
+allowed by experiments.
+
+102
+00:07:03.382 --> 00:07:06.872
+It also says something about the total. The
+three masses add up
+
+103
+00:07:06.872 --> 00:07:10.003
+to about fifty-nine thousandths of an electron
+volt.
+
+104
+00:07:11.253 --> 00:07:14.303
+This is close to the smallest total that the
+known oscillations
+
+105
+00:07:14.303 --> 00:07:17.071
+permit, so the study of the sky could
+contradict it.
+
+106
+00:07:18.321 --> 00:07:21.511
+And a very rare nuclear decay, the one that
+would release two
+
+107
+00:07:21.511 --> 00:07:24.899
+electrons and no neutrinos, should be
+extremely hard to see.
+
+108
+00:07:27.233 --> 00:07:31.227
+Not every idea succeeds, and the monograph
+keeps its failures in view.
+
+109
+00:07:32.477 --> 00:07:36.225
+The cube also suggests simple ratios between
+the strengths of the three
+
+110
+00:07:36.225 --> 00:07:40.170
+forces. Compared with the measured values, the
+simplest version fails.
+
+111
+00:07:41.420 --> 00:07:44.751
+The same model gives a limit on the excess of
+matter left over from
+
+112
+00:07:44.751 --> 00:07:47.935
+the hot early universe. The limit is below
+what we observe.
+
+113
+00:07:50.300 --> 00:07:53.228
+And gravity? Four flashes of light, arriving
+from four
+
+114
+00:07:53.228 --> 00:07:56.623
+directions, are enough to measure the geometry
+around you.
+
+115
+00:07:57.873 --> 00:08:00.755
+Multiply the signals in opposite pairs, and
+you get three
+
+116
+00:08:00.755 --> 00:08:03.586
+numbers. Space and time have the right
+signature exactly
+
+117
+00:08:03.586 --> 00:08:06.212
+when these numbers are the sides of a
+triangle.
+
+118
+00:08:07.462 --> 00:08:10.929
+If all matter shares one geometry, and the law
+is as simple as
+
+119
+00:08:10.929 --> 00:08:13.918
+possible, the result is the equation of
+Einstein.
+
+120
+00:08:15.168 --> 00:08:18.933
+But if you try to obtain gravity from the
+vacuum of one simple field
+
+121
+00:08:18.933 --> 00:08:22.450
+on the crystal, masses repel each other. The
+sign is wrong.
+
+122
+00:08:24.800 --> 00:08:28.112
+A failure like this is useful. The usual hope
+is that gravity
+
+123
+00:08:28.112 --> 00:08:31.512
+could be a side effect of quantum matter,
+almost for free.
+
+124
+00:08:32.762 --> 00:08:36.200
+On this crystal, with this field, you can
+compute the effect
+
+125
+00:08:36.200 --> 00:08:40.116
+completely. And no choice of the remaining
+constants repairs it.
+
+126
+00:08:41.366 --> 00:08:44.665
+So gravity has to be added by hand, with a
+strength taken
+
+127
+00:08:44.665 --> 00:08:47.404
+from experiment. The theory says so openly.
+
+128
+00:08:49.767 --> 00:08:53.359
+Finally, an experiment that can say no. In two
+very rare
+
+129
+00:08:53.359 --> 00:08:56.881
+decays, a kaon turns into a pion and two
+neutrinos.
+
+130
+00:08:58.131 --> 00:09:01.733
+For the charged kaon, this happens about once
+in ten billion
+
+131
+00:09:01.733 --> 00:09:04.745
+decays. Its rate fixes the radius of a circle.
+
+132
+00:09:05.995 --> 00:09:09.886
+The decay of the neutral kaon measures a
+height in the same picture. And the
+
+133
+00:09:09.886 --> 00:09:13.363
+theory allows only two directions, starting
+from a fixed point.
+
+134
+00:09:14.613 --> 00:09:18.392
+So once the first rate is known, the second
+has only two narrow places to be.
+
+135
+00:09:18.392 --> 00:09:22.273
+Between them, for a wide range of first rates,
+there is a forbidden strip.
+
+136
+00:09:23.523 --> 00:09:27.227
+If a measurement falls inside that strip,
+these mass laws are wrong. The neutral
+
+137
+00:09:27.227 --> 00:09:31.041
+decay has not been seen yet, so the question
+is still waiting for its answer.
+
+138
+00:09:33.400 --> 00:09:37.657
+So where do we stand? The geometry is a set of
+theorems. The mass laws
+
+139
+00:09:37.657 --> 00:09:41.374
+are hypotheses that match several numbers and
+miss a few.
+
+140
+00:09:42.624 --> 00:09:45.416
+The strength of the forces, the excess of
+matter and
+
+141
+00:09:45.416 --> 00:09:47.814
+the origin of gravity are not explained.
+
+142
+00:09:49.064 --> 00:09:51.433
+And the common origin of all these laws in the
+
+143
+00:09:51.433 --> 00:09:53.537
+regular solids remains a conjecture.
+
+144
+00:09:55.900 --> 00:09:59.014
+Remember the room with four rulers. Their
+readings were perfect.
+
+145
+00:09:59.014 --> 00:10:01.794
+The only mistake was in what we concluded from
+them.
+
+146
+00:10:03.044 --> 00:10:06.962
+A fifth ruler, along one edge, would have
+shown at once that a wall had moved.
+
+147
+00:10:08.212 --> 00:10:11.919
+That is the spirit of this theory. Start with
+an object you can hold, ask what
+
+148
+00:10:11.919 --> 00:10:15.497
+its symmetry hides, and look for the
+measurement that would reveal it.

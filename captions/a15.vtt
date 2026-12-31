@@ -1,0 +1,464 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:05.578
+Every child knows six directions. Up, down,
+front, back, right and left.
+
+2
+00:00:06.386 --> 00:00:08.642
+But we say that space has three dimensions,
+
+3
+00:00:08.642 --> 00:00:10.834
+because the directions come in pairs.
+
+4
+00:00:11.642 --> 00:00:15.153
+Why three? Let's pretend that we don't know
+about the pairs.
+
+5
+00:00:15.961 --> 00:00:18.996
+We take six points, all alike, and we try to
+build a
+
+6
+00:00:18.996 --> 00:00:21.463
+world. We follow a recent draft paper.
+
+7
+00:00:30.300 --> 00:00:33.337
+Here are the six points. Each of them is
+linked to
+
+8
+00:00:33.337 --> 00:00:36.138
+all the others, with fifteen links in all.
+
+9
+00:00:36.946 --> 00:00:41.775
+No point is special. Mathematicians call this
+figure the complete graph K6.
+
+10
+00:00:42.583 --> 00:00:45.160
+Now give the points the names of the
+directions, and
+
+11
+00:00:45.160 --> 00:00:47.492
+draw them as the corners of an octahedron.
+
+12
+00:00:50.433 --> 00:00:54.412
+Think of the graph as a room, and of its
+points as six doors.
+
+13
+00:00:55.220 --> 00:00:57.742
+Take many copies. Glue the right door of each
+
+14
+00:00:57.742 --> 00:01:00.122
+room to the left door of the next one.
+
+15
+00:01:00.930 --> 00:01:04.542
+Do the same with back and front, and then with
+up and down.
+
+16
+00:01:05.350 --> 00:01:09.813
+Two doors glued together are one point, and
+this point belongs to two rooms.
+
+17
+00:01:12.667 --> 00:01:17.057
+How big is this world? Stand on one point, and
+count the points nearby.
+
+18
+00:01:17.865 --> 00:01:20.766
+In one step you reach the other five doors of
+two
+
+19
+00:01:20.766 --> 00:01:23.621
+rooms. With your own point, they are eleven.
+
+20
+00:01:24.429 --> 00:01:29.965
+With two steps you have 57 points. With three
+steps, 163.
+
+21
+00:01:32.800 --> 00:01:35.729
+How do we read a dimension from a count?
+Double the size of
+
+22
+00:01:35.729 --> 00:01:38.213
+a line, and it contains two copies of itself.
+
+23
+00:01:39.021 --> 00:01:43.632
+Double a square, and it contains four. Double
+a cube, and it contains eight.
+
+24
+00:01:44.440 --> 00:01:47.465
+Our points follow an exact law. When the
+distance R is
+
+25
+00:01:47.465 --> 00:01:50.517
+large, there are about four times R cubed of
+them.
+
+26
+00:01:51.325 --> 00:01:54.736
+So if we double a large distance, the count
+grows about
+
+27
+00:01:54.736 --> 00:01:57.715
+eight times. This graph has dimension three.
+
+28
+00:02:00.667 --> 00:02:03.125
+But let's be honest. To put the rooms in
+place,
+
+29
+00:02:03.125 --> 00:02:05.257
+we used three numbers for each room.
+
+30
+00:02:06.065 --> 00:02:08.843
+The three was already there, hidden in the
+labels.
+
+31
+00:02:08.843 --> 00:02:11.093
+Did we find only what we had put in?
+
+32
+00:02:11.901 --> 00:02:14.822
+So let's take the labels away. We keep the
+rooms, the
+
+33
+00:02:14.822 --> 00:02:17.883
+doors, and a rule that says which door meets
+which.
+
+34
+00:02:20.833 --> 00:02:23.524
+What do we ask of this rule? First, no door is
+
+35
+00:02:23.524 --> 00:02:26.407
+special. All six are treated in the same way.
+
+36
+00:02:27.215 --> 00:02:30.731
+Second, right and then up leads to the same
+room as up and
+
+37
+00:02:30.731 --> 00:02:34.195
+then right. Paths meet only when this forces
+them to.
+
+38
+00:02:35.003 --> 00:02:37.659
+Third, the world is endless. Nobody has spoken
+
+39
+00:02:37.659 --> 00:02:39.988
+of pairs, and nobody has said three.
+
+40
+00:02:42.833 --> 00:02:45.771
+Now a door can meet a different door, or it
+can meet
+
+41
+00:02:45.771 --> 00:02:48.224
+itself. Suppose that right meets right.
+
+42
+00:02:49.032 --> 00:02:51.930
+You go out through the right door, and you
+come in through a
+
+43
+00:02:51.930 --> 00:02:54.546
+right door. Take it again, and you are back
+home.
+
+44
+00:02:55.354 --> 00:02:57.949
+And since no door is special, either all six
+doors
+
+45
+00:02:57.949 --> 00:03:00.172
+meet themselves, or none of them does.
+
+46
+00:03:00.980 --> 00:03:04.580
+If they all do, using a door twice is like not
+using it.
+
+47
+00:03:04.580 --> 00:03:07.723
+Two choices for each door give only 64 rooms.
+
+48
+00:03:08.531 --> 00:03:13.234
+But the world is endless, so this case is out.
+The doors must come in pairs.
+
+49
+00:03:14.042 --> 00:03:17.613
+Every pair of doors opens one line, and three
+is half of six.
+
+50
+00:03:20.567 --> 00:03:23.280
+Do we really need the second request? Keep the
+three
+
+51
+00:03:23.280 --> 00:03:26.034
+pairs, but let no two different paths ever
+meet.
+
+52
+00:03:26.842 --> 00:03:32.362
+Then every new room opens five more. Six
+rooms, then thirty, then 150.
+
+53
+00:03:33.170 --> 00:03:37.200
+This world is a tree. It grows too fast to
+have any finite dimension.
+
+54
+00:03:40.133 --> 00:03:43.090
+Here is another world, where the order of the
+steps
+
+55
+00:03:43.090 --> 00:03:45.891
+matters. The rooms are triangles on a sheet.
+
+56
+00:03:46.699 --> 00:03:49.582
+To cross a side, make a half turn around its
+middle
+
+57
+00:03:49.582 --> 00:03:51.923
+point. Do it twice, and you are back.
+
+58
+00:03:52.731 --> 00:03:55.800
+So right and left lead to the same room. There
+are still
+
+59
+00:03:55.800 --> 00:03:58.351
+six doors, and the world is still endless.
+
+60
+00:03:59.159 --> 00:04:02.099
+But the rooms form a flat honeycomb, and the
+dimension
+
+61
+00:04:02.099 --> 00:04:04.744
+is two. Six directions alone are not enough.
+
+62
+00:04:07.600 --> 00:04:10.855
+Now go back to the six points, before the
+pairs. We can
+
+63
+00:04:10.855 --> 00:04:14.360
+shuffle them in 720 ways, and the graph stays
+the same.
+
+64
+00:04:15.168 --> 00:04:18.787
+The graph doesn't know who is opposite to
+whom. So we choose.
+
+65
+00:04:19.595 --> 00:04:22.850
+The first point has five possible partners.
+The next free
+
+66
+00:04:22.850 --> 00:04:25.898
+point has three, and the last two have no
+choice.
+
+67
+00:04:26.706 --> 00:04:31.285
+Five times three is fifteen. There are fifteen
+ways to make the pairs.
+
+68
+00:04:34.133 --> 00:04:37.441
+Pick one of them. Which shuffles still respect
+the pairs?
+
+69
+00:04:37.441 --> 00:04:40.245
+We can exchange the three pairs in six ways.
+
+70
+00:04:41.053 --> 00:04:46.369
+And we can flip each pair, or leave it. Six
+times two times two times two is 48.
+
+71
+00:04:47.177 --> 00:04:51.206
+A cube has exactly 48 symmetries, and they are
+the same ones.
+
+72
+00:04:52.014 --> 00:04:54.683
+The six points are the centres of its faces,
+and
+
+73
+00:04:54.683 --> 00:04:56.991
+the corners of the octahedron inside.
+
+74
+00:04:57.799 --> 00:05:00.647
+So a single choice does two things. It opens
+three
+
+75
+00:05:00.647 --> 00:05:04.258
+dimensions, and it leaves the symmetry of a
+Platonic solid.
+
+76
+00:05:05.066 --> 00:05:08.096
+The three dimensions and the solid are born
+together.
+
+77
+00:05:11.333 --> 00:05:13.835
+Does this world look like our space? If you
+
+78
+00:05:13.835 --> 00:05:16.237
+measure by counting steps, not quite.
+
+79
+00:05:17.045 --> 00:05:19.546
+The rooms that you reach with a given number
+of steps
+
+80
+00:05:19.546 --> 00:05:22.014
+form an octahedron, and it never becomes
+round.
+
+81
+00:05:22.822 --> 00:05:26.145
+Along the diagonal of a cube, you need 73%
+more steps
+
+82
+00:05:26.145 --> 00:05:28.902
+than along an edge, for the same length.
+
+83
+00:05:31.767 --> 00:05:34.322
+Now drop a stone into the same graph, and let
+a
+
+84
+00:05:34.322 --> 00:05:36.474
+long wave spread from room to room.
+
+85
+00:05:37.282 --> 00:05:40.140
+The wave is round. For long waves, the
+symmetry of the
+
+86
+00:05:40.140 --> 00:05:42.930
+cube allows a single law, and that law is
+round.
+
+87
+00:05:43.738 --> 00:05:46.924
+If a wave is about sixty rooms long, its speed
+changes with
+
+88
+00:05:46.924 --> 00:05:49.875
+the direction by only three parts in ten
+thousand.
+
+89
+00:05:50.683 --> 00:05:53.883
+Steps see an octahedron, and long waves see a
+sphere. Light
+
+90
+00:05:53.883 --> 00:05:56.683
+is a wave, and we measure our space with
+light.
+
+91
+00:05:59.633 --> 00:06:03.508
+The dimension of a graph and the symmetries of
+the cube are classical ideas.
+
+92
+00:06:04.316 --> 00:06:06.633
+The draft proves the count, and it proves that
+
+93
+00:06:06.633 --> 00:06:08.646
+the three requests force the pairs.
+
+94
+00:06:09.454 --> 00:06:13.761
+It assumes that the order of the steps doesn't
+matter, and it assumes six doors.
+
+95
+00:06:14.569 --> 00:06:17.673
+Why six? This is not explained. We have found
+a relation
+
+96
+00:06:17.673 --> 00:06:20.640
+between two numbers, and not the reason for
+them.
+
+97
+00:06:23.600 --> 00:06:27.521
+A child knows that there are six directions,
+and that they come in pairs.
+
+98
+00:06:28.329 --> 00:06:31.066
+This is almost all we need for the three
+dimensions
+
+99
+00:06:31.066 --> 00:06:33.517
+of space, and for the symmetry of a cube.

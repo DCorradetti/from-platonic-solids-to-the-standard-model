@@ -1,0 +1,148 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.172
+Take a crystal, and give each of its points
+one of four labels.
+
+2
+00:00:04.522 --> 00:00:08.470
+There is a single law. Two neighbours must
+never have the same label.
+
+3
+00:00:08.820 --> 00:00:11.567
+In how many ways can we do it? In the crystal
+of this
+
+4
+00:00:11.567 --> 00:00:14.099
+film there is only one, apart from the names.
+
+5
+00:00:15.400 --> 00:00:18.311
+Here is a sheet of points, where each one has
+six
+
+6
+00:00:18.311 --> 00:00:20.888
+neighbours. Let's try with three labels.
+
+7
+00:00:21.238 --> 00:00:25.082
+Choose freely the labels of one small
+triangle. One, two and three.
+
+8
+00:00:25.432 --> 00:00:29.210
+Now look at the next point. It touches a two
+and a three, so it must be one.
+
+9
+00:00:29.560 --> 00:00:32.463
+The next point is forced too, and so are all
+the
+
+10
+00:00:32.463 --> 00:00:35.384
+others. One triangle decides the whole sheet.
+
+11
+00:00:35.734 --> 00:00:39.717
+Now put a mirror across a link, so that its
+two ends change places.
+
+12
+00:00:40.067 --> 00:00:43.228
+On the whole sheet, every one lands on a two,
+and every two
+
+13
+00:00:43.228 --> 00:00:45.893
+lands on a one. The label three is left alone.
+
+14
+00:00:47.200 --> 00:00:50.382
+Our crystal lives in four dimensions, three of
+space and
+
+15
+00:00:50.382 --> 00:00:52.968
+one of time. Each point has 24 neighbours.
+
+16
+00:00:53.318 --> 00:00:56.570
+Look at a cube of space. At one instant, four
+of its corners are
+
+17
+00:00:56.570 --> 00:00:59.767
+points of the crystal. At the next instant,
+the other four.
+
+18
+00:01:00.117 --> 00:01:02.570
+The first four are all neighbours of each
+other,
+
+19
+00:01:02.570 --> 00:01:04.558
+so they need four different labels.
+
+20
+00:01:04.908 --> 00:01:07.690
+A new corner touches three of the first ones,
+all but the
+
+21
+00:01:07.690 --> 00:01:10.769
+opposite corner. So it must take the label of
+its opposite.
+
+22
+00:01:11.119 --> 00:01:14.223
+The four labels are the four diagonals of the
+cube. And
+
+23
+00:01:14.223 --> 00:01:17.132
+from cube to cube, the whole crystal is
+decided.
+
+24
+00:01:18.433 --> 00:01:21.304
+Here too, the mirror of a link exchanges the
+labels of
+
+25
+00:01:21.304 --> 00:01:23.897
+its two ends, and leaves the other two alone.
+
+26
+00:01:24.247 --> 00:01:27.387
+Four labels make six pairs, so there are six
+kinds of
+
+27
+00:01:27.387 --> 00:01:30.550
+links. We draw them as the edges of a
+tetrahedron.
+
+28
+00:01:30.900 --> 00:01:34.272
+Exchange two labels at a time, again and
+again, and
+
+29
+00:01:34.272 --> 00:01:36.984
+you reach all the possible orders, 24.
+
+30
+00:01:37.334 --> 00:01:41.653
+They are also the 24 rotations of the cube,
+seen on its four diagonals.
+
+31
+00:01:42.003 --> 00:01:46.520
+So a mirror is like a switch for the light.
+Either you use it, or you don't.

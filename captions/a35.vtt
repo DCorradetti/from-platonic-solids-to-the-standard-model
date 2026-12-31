@@ -1,0 +1,481 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.893
+Mark four points on a sheet of paper. Between
+any two of
+
+2
+00:00:03.893 --> 00:00:06.387
+them you can draw a line, or leave it out.
+
+3
+00:00:07.257 --> 00:00:10.109
+There are six possible lines, each one like a
+
+4
+00:00:10.109 --> 00:00:13.147
+switch, on or off. So there are 64 drawings.
+
+5
+00:00:14.017 --> 00:00:16.903
+A child can make all of them in an afternoon.
+Could they
+
+6
+00:00:16.903 --> 00:00:19.574
+have something to do with quarks and
+electrons?
+
+7
+00:00:20.445 --> 00:00:23.403
+One family of matter has sixteen components,
+if we count a
+
+8
+00:00:23.403 --> 00:00:26.101
+right-handed neutrino. Let's look for them
+here.
+
+9
+00:00:34.867 --> 00:00:37.993
+Four points and six lines are the corners and
+the edges of a
+
+10
+00:00:37.993 --> 00:00:41.421
+tetrahedron. A recent draft paper puts matter
+on these edges.
+
+11
+00:00:42.291 --> 00:00:47.128
+This is an assumption. First, let's sort the
+drawings by the number of edges.
+
+12
+00:00:47.999 --> 00:00:50.978
+One is empty. Then come six with one edge,
+fifteen,
+
+13
+00:00:50.978 --> 00:00:53.740
+twenty, fifteen, six, and one that is full.
+
+14
+00:00:54.610 --> 00:00:56.978
+In the quantum world we can also add drawings
+
+15
+00:00:56.978 --> 00:00:59.754
+together, each one with its own number in
+front.
+
+16
+00:01:02.500 --> 00:01:05.916
+Now we need a rule. The boundary of a drawing
+is what we get
+
+17
+00:01:05.916 --> 00:01:09.012
+when we take away one edge at a time, with a
+sign.
+
+18
+00:01:09.883 --> 00:01:12.442
+For a corner made of two edges, one edge
+remains
+
+19
+00:01:12.442 --> 00:01:14.825
+with a plus, and the other with a minus.
+
+20
+00:01:15.696 --> 00:01:19.546
+Take the three corners of a face, all in the
+same sense. Each edge
+
+21
+00:01:19.546 --> 00:01:23.238
+appears twice, with opposite signs, and
+everything cancels.
+
+22
+00:01:24.108 --> 00:01:27.755
+So this one has no boundary, and we keep only
+those like it. Then
+
+23
+00:01:27.755 --> 00:01:31.147
+the constant pattern, equal on all the edges,
+is absent.
+
+24
+00:01:32.017 --> 00:01:35.448
+How many are independent? One without edges,
+then five,
+
+25
+00:01:35.448 --> 00:01:38.568
+ten, ten, five, and one. Together they are 32.
+
+26
+00:01:41.333 --> 00:01:45.184
+Now take those with an even number of edges.
+One, ten and five
+
+27
+00:01:45.184 --> 00:01:48.725
+make sixteen, with exactly the charges of one
+family.
+
+28
+00:01:49.596 --> 00:01:52.315
+Physicists write them all as left-handed, so
+some
+
+29
+00:01:52.315 --> 00:01:55.451
+particles enter as antiparticles, like the
+positron.
+
+30
+00:01:56.322 --> 00:02:00.314
+The empty drawing is the neutrino without
+charge. Two edges give the quarks,
+
+31
+00:02:00.314 --> 00:02:03.979
+the up antiquarks and the positron, and four
+edges give the rest.
+
+32
+00:02:04.849 --> 00:02:08.196
+The other sixteen have an odd number of edges,
+and the opposite
+
+33
+00:02:08.196 --> 00:02:11.473
+charges. They're the conjugate family, the
+antiparticles.
+
+34
+00:02:14.233 --> 00:02:17.039
+What if we drop the rule of the boundary? Then
+the even
+
+35
+00:02:17.039 --> 00:02:20.043
+drawings are 32, a family together with its
+conjugate.
+
+36
+00:02:20.914 --> 00:02:23.736
+Every drawing has a complement, made of the
+missing
+
+37
+00:02:23.736 --> 00:02:26.642
+edges. If one has two edges, the other has
+four.
+
+38
+00:02:27.512 --> 00:02:30.602
+A mass joins a drawing with its complement.
+Now everybody
+
+39
+00:02:30.602 --> 00:02:33.345
+has a partner, and nothing keeps matter light.
+
+40
+00:02:34.215 --> 00:02:37.115
+With the rule, the six modes become five. The
+partner of
+
+41
+00:02:37.115 --> 00:02:39.748
+an even set is odd, so it's not in the family.
+
+42
+00:02:40.618 --> 00:02:43.967
+This is a picture, not a reason. The opposite
+rule would keep the
+
+43
+00:02:43.967 --> 00:02:46.897
+conjugate family, and nothing here chooses the
+hand.
+
+44
+00:02:49.633 --> 00:02:52.653
+The hypercharge says how a particle feels one
+of the
+
+45
+00:02:52.653 --> 00:02:55.458
+forces. On the edges, it's a rule of motion.
+
+46
+00:02:56.328 --> 00:02:59.438
+An edge jumps to the opposite one with weight
+two, and to each
+
+47
+00:02:59.438 --> 00:03:02.196
+of its four neighbours with weight minus one
+half.
+
+48
+00:03:03.067 --> 00:03:06.540
+Try an edge minus its opposite. The neighbours
+cancel, and
+
+49
+00:03:06.540 --> 00:03:09.424
+we get back the same thing, times minus two.
+
+50
+00:03:10.295 --> 00:03:13.661
+We count in sixths, so the charge is minus one
+third. The
+
+51
+00:03:13.661 --> 00:03:16.982
+three pairs of opposite edges are the three
+colours.
+
+52
+00:03:17.852 --> 00:03:21.177
+One pair minus another gives plus one half, in
+two independent
+
+53
+00:03:21.177 --> 00:03:24.590
+ways. All the charges of the family are sums
+of these five.
+
+54
+00:03:25.461 --> 00:03:28.342
+But a single drawing has no charge of its own.
+Only a
+
+55
+00:03:28.342 --> 00:03:31.310
+superposition can, and the empty drawing has
+zero.
+
+56
+00:03:34.067 --> 00:03:37.193
+The most beautiful portrait is the positron.
+Remember the
+
+57
+00:03:37.193 --> 00:03:40.021
+face, with its three corners in the same
+sense.
+
+58
+00:03:40.892 --> 00:03:44.174
+Now open the tetrahedron, and take all the
+four faces.
+
+59
+00:03:44.174 --> 00:03:47.402
+Twelve corners, and a hypercharge of exactly
+one.
+
+60
+00:03:50.167 --> 00:03:53.837
+But where is this tetrahedron? In the draft
+there is a crystal, with
+
+61
+00:03:53.837 --> 00:03:57.218
+points of four kinds, and neighbours are
+always different.
+
+62
+00:03:58.088 --> 00:04:01.456
+From one point only three classes of links
+leave, towards the
+
+63
+00:04:01.456 --> 00:04:04.687
+other three kinds. Half of the tetrahedron is
+missing.
+
+64
+00:04:05.557 --> 00:04:08.753
+Look instead at a hole, an empty place of the
+crystal.
+
+65
+00:04:08.753 --> 00:04:12.021
+Around it there are eight points, two of each
+kind.
+
+66
+00:04:12.891 --> 00:04:16.414
+24 links join them, four for each class. Now
+all the
+
+67
+00:04:16.414 --> 00:04:19.239
+six edges are here, with equal rights.
+
+68
+00:04:20.109 --> 00:04:23.739
+At a point the six edges are a hypothesis, but
+at a hole they
+
+69
+00:04:23.739 --> 00:04:27.083
+are geometry. And matter can be placed on the
+holes.
+
+70
+00:04:29.833 --> 00:04:32.647
+When can the forces tell a family from its
+conjugate?
+
+71
+00:04:33.518 --> 00:04:37.260
+The difference is a product of five factors,
+one for each mode. If a
+
+72
+00:04:37.260 --> 00:04:41.198
+single mode stays still, its factor is zero,
+and so is the product.
+
+73
+00:04:42.068 --> 00:04:45.345
+Each edge carries its own small motion. Let's
+open only some of
+
+74
+00:04:45.345 --> 00:04:48.456
+the edges, and look for a combination that
+stays still.
+
+75
+00:04:49.327 --> 00:04:52.679
+If the open edges leave a point alone, or
+split the points in two
+
+76
+00:04:52.679 --> 00:04:55.610
+pairs, there is one. The two families look the
+same.
+
+77
+00:04:56.481 --> 00:05:00.227
+If they connect all the four points, nothing
+stays still, and the forces
+
+78
+00:05:00.227 --> 00:05:03.755
+see the difference. Three edges are enough,
+but not a triangle.
+
+79
+00:05:06.500 --> 00:05:10.642
+The same product does another job. In a
+consistent quantum theory the sum
+
+80
+00:05:10.642 --> 00:05:14.297
+of the charges must vanish, and also the sum
+of their cubes.
+
+81
+00:05:15.168 --> 00:05:18.545
+Count in sixths, and take the cubes. The
+positive
+
+82
+00:05:18.545 --> 00:05:21.759
+ones give 246, and so do the negative ones.
+
+83
+00:05:22.630 --> 00:05:25.457
+It looks like an accident. But all the odd
+sums are
+
+84
+00:05:25.457 --> 00:05:28.756
+contained in a single product, again with five
+factors.
+
+85
+00:05:29.626 --> 00:05:33.271
+Five small factors begin with the fifth power.
+So the first and
+
+86
+00:05:33.271 --> 00:05:36.645
+the third sum vanish, without looking at any
+particle.
+
+87
+00:05:39.400 --> 00:05:43.558
+Does this select the tetrahedron? No. The cube
+passes the test as well, but
+
+88
+00:05:43.558 --> 00:05:47.688
+with more than a thousand components. The
+tetrahedron is the smallest.
+
+89
+00:05:50.433 --> 00:05:53.829
+The draft proves the sixteen combinations, the
+rule of the jumps,
+
+90
+00:05:53.829 --> 00:05:56.952
+the connected edges, and the six classes
+around a hole.
+
+91
+00:05:57.823 --> 00:06:01.647
+That a family comes from five modes is known,
+from Georgi and Glashow
+
+92
+00:06:01.647 --> 00:06:05.056
+to Baez and Huerta. The drawings are a new
+picture of it.
+
+93
+00:06:05.926 --> 00:06:08.450
+Two things are assumed. Matter is made of
+
+94
+00:06:08.450 --> 00:06:11.654
+combinations of edges, and its boundary is
+zero.
+
+95
+00:06:12.525 --> 00:06:16.050
+Why it should be so is open, and so are the
+masses. Nature also
+
+96
+00:06:16.050 --> 00:06:19.321
+has three families, and they must come from
+elsewhere.
+
+97
+00:06:22.067 --> 00:06:25.371
+Four points and six switches. The even
+combinations
+
+98
+00:06:25.371 --> 00:06:28.407
+without boundary make one family of matter.
+
+99
+00:06:29.277 --> 00:06:33.585
+Even the empty sheet has its place. It's a
+neutrino without any charge.

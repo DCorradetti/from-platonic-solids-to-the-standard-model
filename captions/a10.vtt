@@ -1,0 +1,496 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.065
+Put a ball on the top of a hill, with four
+equal valleys
+
+2
+00:00:04.065 --> 00:00:07.254
+around it. The landscape has no favourite
+direction.
+
+3
+00:00:08.086 --> 00:00:12.133
+But the ball can't stay there. It rolls down,
+and it ends in one valley.
+
+4
+00:00:12.965 --> 00:00:16.682
+The symmetry was in the landscape. The choice
+was made by the ball.
+
+5
+00:00:17.513 --> 00:00:20.797
+Empty space may be like this ball. A recent
+draft paper asks
+
+6
+00:00:20.797 --> 00:00:23.565
+which valleys are possible, and at what price.
+
+7
+00:00:32.100 --> 00:00:34.519
+Imagine an arrow at every point of space,
+
+8
+00:00:34.519 --> 00:00:37.600
+everywhere the same. Physicists call it a
+field.
+
+9
+00:00:38.432 --> 00:00:41.540
+Each arrow costs some energy. Empty space
+takes the
+
+10
+00:00:41.540 --> 00:00:44.716
+cheapest one, and we call this state the
+vacuum.
+
+11
+00:00:45.547 --> 00:00:48.596
+Now give the energy the symmetry of a cube. If
+we turn
+
+12
+00:00:48.596 --> 00:00:51.443
+the arrow like the cube, the cost is the same.
+
+13
+00:00:52.274 --> 00:00:55.472
+So the cheapest arrow is never alone. If one
+corner is
+
+14
+00:00:55.472 --> 00:00:58.092
+a valley, all eight corners are valleys.
+
+15
+00:01:00.633 --> 00:01:03.392
+A cube has three special kinds of directions,
+towards a
+
+16
+00:01:03.392 --> 00:01:05.748
+corner, a face, and the middle of an edge.
+
+17
+00:01:06.579 --> 00:01:09.481
+Which directions can be the bottom of a
+landscape?
+
+18
+00:01:10.313 --> 00:01:12.986
+With a complicated formula, any of them. So we
+
+19
+00:01:12.986 --> 00:01:15.212
+ask how simple the formula can be.
+
+20
+00:01:16.043 --> 00:01:19.186
+We count how many components of the arrow are
+multiplied
+
+21
+00:01:19.186 --> 00:01:22.746
+together, at most. This is the degree, and it
+is our price.
+
+22
+00:01:25.300 --> 00:01:28.443
+Degree two can't see the cube. It only sees
+the length of
+
+23
+00:01:28.443 --> 00:01:31.065
+the arrow, as in the theorem of Pythagoras.
+
+24
+00:01:31.896 --> 00:01:35.219
+With degree four there is one new ingredient.
+Multiply the
+
+25
+00:01:35.219 --> 00:01:37.990
+squares of the components in pairs, and add.
+
+26
+00:01:38.822 --> 00:01:41.962
+Take arrows of length one. Towards a face this
+number is zero,
+
+27
+00:01:41.962 --> 00:01:45.048
+towards an edge one quarter, towards a corner
+one third.
+
+28
+00:01:45.880 --> 00:01:49.681
+So a formula of degree four is a slope along
+this line. The ball
+
+29
+00:01:49.681 --> 00:01:52.900
+rolls to one end or the other, a face or a
+corner.
+
+30
+00:01:53.731 --> 00:01:57.142
+The edge is inside the line, and the ball
+never stops there.
+
+31
+00:01:59.700 --> 00:02:03.962
+With degree six there is a second number, the
+product of the three squares.
+
+32
+00:02:04.794 --> 00:02:07.794
+Now the line opens, and every direction is a
+point
+
+33
+00:02:07.794 --> 00:02:10.385
+on a map. The map is a curved triangle.
+
+34
+00:02:11.216 --> 00:02:15.231
+At its three tips we find a face, an edge and
+a corner of the cube.
+
+35
+00:02:16.062 --> 00:02:18.721
+A formula of degree six can tilt this table as
+it
+
+36
+00:02:18.721 --> 00:02:21.196
+likes, and the ball always runs to a tip.
+
+37
+00:02:22.028 --> 00:02:25.723
+So the edge becomes possible, and its price is
+six.
+
+38
+00:02:28.267 --> 00:02:30.601
+And an ordinary direction, in the middle of
+the
+
+39
+00:02:30.601 --> 00:02:32.788
+table? No tilt can hold the ball there.
+
+40
+00:02:33.619 --> 00:02:36.592
+We need a bowl, and a bowl is made of squares.
+The second
+
+41
+00:02:36.592 --> 00:02:39.710
+number has degree six, so its square has
+degree twelve.
+
+42
+00:02:40.542 --> 00:02:44.204
+Four for corners and faces, six for edges,
+twelve for an ordinary
+
+43
+00:02:44.204 --> 00:02:47.777
+direction. For the cube, this list was known
+from crystals.
+
+44
+00:02:50.333 --> 00:02:53.917
+The icosahedron has its own map, and there is
+a surprise.
+
+45
+00:02:54.749 --> 00:02:56.964
+Two sides bend inwards, one of them very
+
+46
+00:02:56.964 --> 00:02:59.484
+little. But the third one bends outwards.
+
+47
+00:03:00.315 --> 00:03:03.364
+Tilt the table, and the ball can rest on that
+side. Change
+
+48
+00:03:03.364 --> 00:03:06.138
+the tilt a little, and the ball slides along
+it.
+
+49
+00:03:06.969 --> 00:03:09.793
+So at the price of ten, the vacuum can take
+any
+
+50
+00:03:09.793 --> 00:03:12.567
+direction on a whole arc between two axes.
+
+51
+00:03:15.133 --> 00:03:18.220
+A low price is not enough. If small
+corrections deform the
+
+52
+00:03:18.220 --> 00:03:20.866
+landscape, does the valley stay in its place?
+
+53
+00:03:21.697 --> 00:03:24.294
+Suppose that the ball lies on the axis of a
+corner,
+
+54
+00:03:24.294 --> 00:03:26.479
+and that something pushes it sideways.
+
+55
+00:03:27.311 --> 00:03:29.925
+Now turn everything by a third of a turn. The
+cube
+
+56
+00:03:29.925 --> 00:03:32.580
+looks the same, but the push points elsewhere.
+
+57
+00:03:33.411 --> 00:03:36.341
+The same landscape can't push in two
+directions, so
+
+58
+00:03:36.341 --> 00:03:39.003
+there is no push at all. The axis is safe.
+
+59
+00:03:39.834 --> 00:03:42.439
+Away from the axes there is no such
+protection,
+
+60
+00:03:42.439 --> 00:03:44.906
+and a small correction moves the valley.
+
+61
+00:03:47.467 --> 00:03:50.438
+Some models of particles need two arrows, one
+for the
+
+62
+00:03:50.438 --> 00:03:53.828
+electron and its heavier sisters, one for the
+neutrinos.
+
+63
+00:03:54.659 --> 00:03:57.459
+In the draft, the first one points to a
+corner, and
+
+64
+00:03:57.459 --> 00:04:00.125
+the second one to an edge, at a right angle.
+
+65
+00:04:00.956 --> 00:04:03.812
+Each of them alone is on a safe axis. But
+which turns
+
+66
+00:04:03.812 --> 00:04:06.164
+of the cube leave both arrows in place?
+
+67
+00:04:06.995 --> 00:04:09.723
+Out of 24, only the turn that does nothing.
+
+68
+00:04:09.723 --> 00:04:12.953
+Together, the two arrows have no symmetry
+left.
+
+69
+00:04:15.500 --> 00:04:18.836
+Look at the cube along its diagonal. The
+second arrow can
+
+70
+00:04:18.836 --> 00:04:21.778
+go around a circle, and we want it on an edge.
+
+71
+00:04:22.610 --> 00:04:25.605
+Our budget is degree four, and we ask that the
+second
+
+72
+00:04:25.605 --> 00:04:28.229
+arrow and its opposite have the same cost.
+
+73
+00:04:29.060 --> 00:04:32.961
+Take zero, one, minus one, which is an edge.
+The squares add up
+
+74
+00:04:32.961 --> 00:04:36.245
+to two, and the fourth powers also add up to
+two.
+
+75
+00:04:37.077 --> 00:04:40.223
+Take minus one, two, minus one, halfway
+between two
+
+76
+00:04:40.223 --> 00:04:42.817
+edges. Now they give six and eighteen.
+
+77
+00:04:43.648 --> 00:04:46.590
+Two is half of two squared, and eighteen is
+half of
+
+78
+00:04:46.590 --> 00:04:49.378
+six squared. It is the same rule all around.
+
+79
+00:04:50.210 --> 00:04:52.964
+So the circle is flat. With degree four,
+nothing
+
+80
+00:04:52.964 --> 00:04:55.222
+tells the arrow to choose the edge.
+
+81
+00:04:57.767 --> 00:05:00.996
+But we kept the first arrow fixed. What if it
+can react?
+
+82
+00:05:01.828 --> 00:05:04.818
+There is a formula of degree four where the
+arrows compete.
+
+83
+00:05:04.818 --> 00:05:07.703
+Where the second is long, the first becomes
+shorter.
+
+84
+00:05:08.535 --> 00:05:11.127
+So the first arrow leaves the diagonal. It
+tilts by
+
+85
+00:05:11.127 --> 00:05:13.715
+about one degree, in the example of the draft.
+
+86
+00:05:14.547 --> 00:05:19.005
+And the circle is not flat any more. Six
+valleys appear, at the six edges.
+
+87
+00:05:19.836 --> 00:05:22.411
+The second arrow falls exactly along an edge,
+and
+
+88
+00:05:22.411 --> 00:05:24.499
+the first one has paid with a tilt.
+
+89
+00:05:27.033 --> 00:05:29.875
+There is another price. The new valleys are
+shallow,
+
+90
+00:05:29.875 --> 00:05:32.584
+and a ball in a shallow valley swings slowly.
+
+91
+00:05:33.416 --> 00:05:36.861
+In quantum physics, a slow swing is a light
+particle. For small
+
+92
+00:05:36.861 --> 00:05:40.283
+tilts, the square of its mass is proportional
+to the tilt.
+
+93
+00:05:41.114 --> 00:05:43.835
+If there is no tilt, there is no mass at all.
+
+94
+00:05:44.667 --> 00:05:47.974
+In the example, this particle is almost ten
+times lighter than
+
+95
+00:05:47.974 --> 00:05:51.159
+the next one. It would be the signature of
+this vacuum.
+
+96
+00:05:53.700 --> 00:05:59.216
+What is known? The safety of the axes is a
+theorem of Louis Michel, from 1971.
+
+97
+00:06:00.047 --> 00:06:03.113
+The draft proves the prices for all the
+Platonic solids,
+
+98
+00:06:03.113 --> 00:06:05.772
+the flat circle, and the vacuum with a tilt.
+
+99
+00:06:06.604 --> 00:06:09.054
+But the directions are obtained, not derived.
+We
+
+100
+00:06:09.054 --> 00:06:11.551
+wrote the formula, and its numbers are free.
+
+101
+00:06:12.383 --> 00:06:15.858
+So the light particle has no predicted mass.
+The tilt can repair
+
+102
+00:06:15.858 --> 00:06:19.095
+one angle of the neutrinos, but it does not
+predict it.
+
+103
+00:06:21.633 --> 00:06:24.586
+In this landscape there are 48 valleys, all
+equal,
+
+104
+00:06:24.586 --> 00:06:27.199
+and empty space would be in one of them.
+
+105
+00:06:28.031 --> 00:06:30.679
+The symmetry writes the list of the valleys.
+The
+
+106
+00:06:30.679 --> 00:06:33.522
+vacuum chooses one, and pays with a small
+tilt.

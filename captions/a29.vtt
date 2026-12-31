@@ -1,0 +1,488 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.123
+Take a cube and turn it. Then turn it again,
+in another
+
+2
+00:00:04.123 --> 00:00:07.126
+way. The result is one more motion of the
+cube.
+
+3
+00:00:08.061 --> 00:00:12.590
+This is how we usually combine two motions. We
+make them one after the other.
+
+4
+00:00:13.525 --> 00:00:16.718
+But we can ask a different question, almost a
+childish one.
+
+5
+00:00:16.718 --> 00:00:19.892
+What happens if we add two motions, as we add
+numbers?
+
+6
+00:00:20.826 --> 00:00:24.538
+And if we add again and again, without end?
+Four of the five
+
+7
+00:00:24.538 --> 00:00:28.004
+Platonic solids give dust. Only one gives a
+crystal.
+
+8
+00:00:36.567 --> 00:00:39.110
+Let's start with a walk. Every step is one
+metre
+
+9
+00:00:39.110 --> 00:00:41.691
+long, and it goes in one of four directions.
+
+10
+00:00:42.625 --> 00:00:46.355
+After any number of steps you are at a
+crossing of a grid. With
+
+11
+00:00:46.355 --> 00:00:49.802
+six directions there is a grid too, made of
+triangles.
+
+12
+00:00:50.736 --> 00:00:53.406
+Now take eight directions. They are as regular
+
+13
+00:00:53.406 --> 00:00:55.687
+as before, but the grid disappears.
+
+14
+00:00:56.621 --> 00:00:59.272
+The places that you can reach come closer and
+closer
+
+15
+00:00:59.272 --> 00:01:02.172
+together. In the end they are everywhere, like
+dust.
+
+16
+00:01:04.733 --> 00:01:08.189
+In a recent draft paper, the steps of the walk
+are the motions of a
+
+17
+00:01:08.189 --> 00:01:11.225
+solid. To add them, we write a motion as four
+numbers.
+
+18
+00:01:12.159 --> 00:01:15.554
+The first number says how much of the motion
+is doing nothing. The
+
+19
+00:01:15.554 --> 00:01:18.479
+other three are an arrow along the axis of the
+turn.
+
+20
+00:01:19.414 --> 00:01:22.495
+So doing nothing is one, and then three zeros.
+A half
+
+21
+00:01:22.495 --> 00:01:25.419
+turn is zero, and then an arrow of length one.
+
+22
+00:01:26.353 --> 00:01:28.770
+A third of a turn around a diagonal is very
+
+23
+00:01:28.770 --> 00:01:31.493
+balanced. All its four numbers are one half.
+
+24
+00:01:32.427 --> 00:01:36.000
+Now add doing nothing and the three half
+turns. You find one,
+
+25
+00:01:36.000 --> 00:01:39.355
+four times. It's a third of a turn, with
+double size.
+
+26
+00:01:41.900 --> 00:01:44.855
+So the sum of two motions is again a motion,
+except
+
+27
+00:01:44.855 --> 00:01:47.308
+for its size. This is a rare property.
+
+28
+00:01:48.242 --> 00:01:50.979
+The draft proves that only one way of writing
+the turns has
+
+29
+00:01:50.979 --> 00:01:53.595
+it, the one that describes the spin of an
+electron.
+
+30
+00:01:54.530 --> 00:01:57.693
+And there the sums live in four dimensions.
+Three are
+
+31
+00:01:57.693 --> 00:02:00.449
+for turning, and one is for doing nothing.
+
+32
+00:02:03.000 --> 00:02:06.587
+Take the tetrahedron. It can do nothing, or
+make three half
+
+33
+00:02:06.587 --> 00:02:10.302
+turns, or eight turns by a third. In all,
+twelve motions.
+
+34
+00:02:11.237 --> 00:02:14.337
+Each one can be written with two signs. So we
+
+35
+00:02:14.337 --> 00:02:16.999
+have 24 points, in four dimensions.
+
+36
+00:02:17.933 --> 00:02:21.264
+Around a single axis, the half turns give four
+directions, and
+
+37
+00:02:21.264 --> 00:02:24.360
+the thirds give six. These are the grids of
+our walk.
+
+38
+00:02:25.295 --> 00:02:28.380
+Now add all the motions, in all the ways. The
+sums stop
+
+39
+00:02:28.380 --> 00:02:31.155
+at clean and separate points. It's a crystal.
+
+40
+00:02:32.089 --> 00:02:36.516
+Each point has 24 neighbours, one for each
+motion of the tetrahedron.
+
+41
+00:02:39.067 --> 00:02:41.905
+Then try the cube. It has quarter turns too,
+and
+
+42
+00:02:41.905 --> 00:02:44.698
+around their axis we find eight directions.
+
+43
+00:02:45.632 --> 00:02:48.463
+We know this walk. No place stays empty, and
+the sums
+
+44
+00:02:48.463 --> 00:02:51.063
+fill the space of four dimensions like dust.
+
+45
+00:02:51.997 --> 00:02:55.498
+The icosahedron has fifths of a turn, and it
+makes dust too.
+
+46
+00:02:55.498 --> 00:02:58.724
+The last two solids have the same motions as
+these.
+
+47
+00:03:01.267 --> 00:03:04.834
+Why? The reason is simple. Add a motion and
+its reverse. The
+
+48
+00:03:04.834 --> 00:03:07.878
+two arrows cancel, and a single number
+remains.
+
+49
+00:03:08.812 --> 00:03:11.672
+For a half turn this number is zero. For a
+third of
+
+50
+00:03:11.672 --> 00:03:14.165
+a turn it's one. They are whole numbers.
+
+51
+00:03:15.100 --> 00:03:17.826
+For a quarter turn it's the square root of
+two. For
+
+52
+00:03:17.826 --> 00:03:20.215
+a fifth of a turn it's the golden ratio.
+
+53
+00:03:21.149 --> 00:03:24.351
+Now make three steps forward of length one,
+and two steps
+
+54
+00:03:24.351 --> 00:03:27.410
+back of length √2. You are very near to the
+start.
+
+55
+00:03:28.344 --> 00:03:31.371
+Repeat the trick, and you come as near as you
+want. There
+
+56
+00:03:31.371 --> 00:03:33.958
+is no smallest step, so there is no crystal.
+
+57
+00:03:34.892 --> 00:03:38.267
+Only turns by a half or by a third have whole
+numbers. And
+
+58
+00:03:38.267 --> 00:03:41.484
+only one solid has no other turns, the
+tetrahedron.
+
+59
+00:03:44.033 --> 00:03:47.257
+Now look at the 24 motions along the first
+number. At the
+
+60
+00:03:47.257 --> 00:03:49.940
+top there is the motion that moves nothing.
+
+61
+00:03:50.874 --> 00:03:53.815
+This direction is special. It's the only one
+that can be
+
+62
+00:03:53.815 --> 00:03:57.059
+exchanged with every motion, without changing
+the result.
+
+63
+00:03:57.994 --> 00:04:01.027
+Is it the direction of time? The draft reads
+it in this
+
+64
+00:04:01.027 --> 00:04:03.815
+way. But it's a choice, and not a consequence.
+
+65
+00:04:04.749 --> 00:04:08.136
+With this choice, the mirror of time sends
+every turn to its
+
+66
+00:04:08.136 --> 00:04:11.264
+reverse. It's like a film that is played
+backwards.
+
+67
+00:04:13.800 --> 00:04:17.213
+And now the second surprise. For two turns the
+order matters.
+
+68
+00:04:17.213 --> 00:04:20.092
+What remains, if we decide to forget the
+order?
+
+69
+00:04:21.027 --> 00:04:24.720
+Two half turns, in the two orders, differ only
+by a sign. So
+
+70
+00:04:24.720 --> 00:04:28.171
+plus and minus become the same, as for even
+and odd.
+
+71
+00:04:29.105 --> 00:04:32.275
+For the cube and the icosahedron, nothing
+survives.
+
+72
+00:04:32.275 --> 00:04:35.136
+For the tetrahedron, four numbers survive.
+
+73
+00:04:36.071 --> 00:04:40.608
+One is zero. The 24 motions fall on the other
+three, in three classes of eight.
+
+74
+00:04:41.542 --> 00:04:44.762
+The two facts have one reason. The draft
+proves that a solid
+
+75
+00:04:44.762 --> 00:04:47.749
+that makes a crystal must have these three
+classes.
+
+76
+00:04:50.300 --> 00:04:52.991
+Each class gives a wave on the crystal. It's
+up at zero
+
+77
+00:04:52.991 --> 00:04:55.590
+and on its own class, and down on the other
+two.
+
+78
+00:04:56.525 --> 00:04:59.402
+In this cut of the crystal the waves are
+stripes. And
+
+79
+00:04:59.402 --> 00:05:01.986
+they are exactly three, one for each class.
+
+80
+00:05:02.920 --> 00:05:05.547
+In the earlier papers of the series, these are
+the waves
+
+81
+00:05:05.547 --> 00:05:07.860
+where the three families of matter can live.
+
+82
+00:05:10.400 --> 00:05:13.626
+What survives of all this, when we choose a
+time? Now matter must
+
+83
+00:05:13.626 --> 00:05:16.656
+live only on the even points, the ones that
+became zero.
+
+84
+00:05:17.590 --> 00:05:20.717
+They form the same crystal, a little larger.
+And there each
+
+85
+00:05:20.717 --> 00:05:23.457
+wave belongs to one of the three axes of
+space.
+
+86
+00:05:24.392 --> 00:05:27.808
+The tetrahedron can still turn in space, and
+time doesn't
+
+87
+00:05:27.808 --> 00:05:31.114
+notice. A half turn leaves every wave in its
+place.
+
+88
+00:05:32.048 --> 00:05:35.587
+But a third of a turn moves the first axis to
+the second, and the
+
+89
+00:05:35.587 --> 00:05:38.776
+second to the third. The three families are
+exchanged.
+
+90
+00:05:41.333 --> 00:05:44.537
+The solid gives the waves, but not yet the
+particles. For them we
+
+91
+00:05:44.537 --> 00:05:47.696
+need a rule of motion, with a number chosen in
+an interval.
+
+92
+00:05:50.233 --> 00:05:54.220
+The draft proves that only the tetrahedron
+makes a crystal, why it has
+
+93
+00:05:54.220 --> 00:05:57.659
+three classes, and that its turns exchange the
+families.
+
+94
+00:05:58.593 --> 00:06:01.805
+The crystal itself is known since Hurwitz,
+more than a century
+
+95
+00:06:01.805 --> 00:06:04.957
+ago, and so are the groups of motions that can
+make one.
+
+96
+00:06:05.891 --> 00:06:09.049
+We assume that motions can be added, that
+doing nothing is
+
+97
+00:06:09.049 --> 00:06:11.857
+time, and that matter lives on the even
+points.
+
+98
+00:06:12.792 --> 00:06:17.781
+The reasons for these choices are open. And no
+mass of a particle is predicted.
+
+99
+00:06:20.333 --> 00:06:24.014
+The other solids also have quarters or fifths
+of a turn, and their
+
+100
+00:06:24.014 --> 00:06:27.499
+sums fill everything. This one has only halves
+and thirds.
+
+101
+00:06:28.434 --> 00:06:30.860
+For this reason it can build a crystal, with a
+
+102
+00:06:30.860 --> 00:06:33.536
+direction that moves nothing, and three waves.

@@ -1,0 +1,469 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.707
+Turn a cube by a quarter, and it looks the
+same.
+
+2
+00:00:03.707 --> 00:00:06.004
+Now draw one arrow from its centre.
+
+3
+00:00:07.058 --> 00:00:09.234
+The arrow points to one place and not to the
+
+4
+00:00:09.234 --> 00:00:11.611
+others. It breaks the symmetry of the cube.
+
+5
+00:00:12.664 --> 00:00:15.195
+But suppose that everything we measure is
+computed
+
+6
+00:00:15.195 --> 00:00:17.672
+from the arrow, by a rule made for the cube.
+
+7
+00:00:18.726 --> 00:00:21.911
+Then the cube is not lost at once. It is
+forgotten step by
+
+8
+00:00:21.911 --> 00:00:24.797
+step, and a recent draft paper counts the
+steps.
+
+9
+00:00:33.433 --> 00:00:37.431
+Why should a physicist care? Because matter
+comes in three families.
+
+10
+00:00:37.431 --> 00:00:41.091
+The electron has two heavier copies, the muon
+and the tau.
+
+11
+00:00:42.145 --> 00:00:46.368
+Their masses come from a table of nine
+numbers, three rows and three columns.
+
+12
+00:00:47.421 --> 00:00:50.186
+In many models this table is computed from an
+arrow,
+
+13
+00:00:50.186 --> 00:00:52.669
+the value of a field that fills all space.
+
+14
+00:00:53.723 --> 00:00:56.221
+And the rule that computes it must respect
+some
+
+15
+00:00:56.221 --> 00:00:58.544
+symmetry. Here, the symmetry of a cube.
+
+16
+00:01:01.200 --> 00:01:04.248
+What does it mean, to respect the cube? Take
+the arrow
+
+17
+00:01:04.248 --> 00:01:06.813
+(1, 2, 3), and the table of its products.
+
+18
+00:01:07.867 --> 00:01:10.796
+Turn the arrow around a corner of the cube, by
+a third
+
+19
+00:01:10.796 --> 00:01:13.325
+of a turn. Its three numbers change place.
+
+20
+00:01:14.379 --> 00:01:17.049
+The table must follow. Every row and every
+column
+
+21
+00:01:17.049 --> 00:01:19.696
+moves by one step, and nothing else happens.
+
+22
+00:01:20.750 --> 00:01:25.111
+Arrow and table turn together. This property
+is called equivariance.
+
+23
+00:01:27.867 --> 00:01:31.067
+A mirror of the cube changes the sign of the
+first number.
+
+24
+00:01:31.067 --> 00:01:34.187
+Then the first row and the first column change
+sign.
+
+25
+00:01:35.240 --> 00:01:37.661
+The number in the corner belongs to both. It
+
+26
+00:01:37.661 --> 00:01:40.167
+changes sign twice, so it stays the same.
+
+27
+00:01:41.221 --> 00:01:44.590
+So on the diagonal we find only even powers,
+and outside it
+
+28
+00:01:44.590 --> 00:01:47.752
+only odd powers of the two numbers that meet
+there.
+
+29
+00:01:50.400 --> 00:01:53.400
+Let's build all the tables, from the cheapest.
+Without the
+
+30
+00:01:53.400 --> 00:01:56.391
+arrow there is only one, the same number three
+times.
+
+31
+00:01:57.445 --> 00:02:00.784
+With two powers of the arrow we can add the
+squares and the
+
+32
+00:02:00.784 --> 00:02:03.638
+products. Three free numbers, for nine places.
+
+33
+00:02:04.692 --> 00:02:07.164
+Look outside the diagonal. The numbers are
+
+34
+00:02:07.164 --> 00:02:09.828
+always in the proportion two, three, six.
+
+35
+00:02:10.882 --> 00:02:14.331
+Nine places minus three free numbers leave six
+relations. They
+
+36
+00:02:14.331 --> 00:02:17.474
+are predictions, and they are the voice of the
+cube.
+
+37
+00:02:20.233 --> 00:02:24.456
+Can we use more powers? Yes, but every power
+has a price.
+
+38
+00:02:25.509 --> 00:02:28.240
+If the arrow is one tenth long, two powers are
+worth one
+
+39
+00:02:28.240 --> 00:02:30.734
+hundredth, and four powers one ten-thousandth.
+
+40
+00:02:31.788 --> 00:02:34.631
+The long rules exist, but they only whisper.
+How long
+
+41
+00:02:34.631 --> 00:02:37.349
+must they be, before every prediction is gone?
+
+42
+00:02:40.000 --> 00:02:43.009
+Let's go down the stairs. Eight predictions
+with
+
+43
+00:02:43.009 --> 00:02:45.391
+no power, and six with two powers.
+
+44
+00:02:46.444 --> 00:02:50.225
+With four powers three are left, and with six
+powers only one.
+
+45
+00:02:51.279 --> 00:02:54.298
+With eight powers there is nothing left to
+predict. Every
+
+46
+00:02:54.298 --> 00:02:56.932
+table is possible, and the cube is forgotten.
+
+47
+00:02:57.986 --> 00:03:01.121
+Why eight? The answer is hidden in the arrow.
+
+48
+00:03:03.867 --> 00:03:06.912
+From one arrow we can make others, still
+respecting the cube.
+
+49
+00:03:06.912 --> 00:03:09.857
+Raise each number to the third power, or to
+the fifth.
+
+50
+00:03:10.911 --> 00:03:14.789
+The second power is not allowed, because a
+square loses the sign.
+
+51
+00:03:15.843 --> 00:03:18.390
+And three arrows are enough, since they fill
+the
+
+52
+00:03:18.390 --> 00:03:21.081
+space. The seventh power is a mixture of them.
+
+53
+00:03:22.135 --> 00:03:27.040
+One, three and five. Mathematicians call them
+the exponents of the cube.
+
+54
+00:03:29.800 --> 00:03:33.011
+The mirrors know these numbers. A cube has
+nine mirrors, three
+
+55
+00:03:33.011 --> 00:03:35.850
+parallel to the faces and six along the
+diagonals.
+
+56
+00:03:36.904 --> 00:03:39.785
+When the arrow falls into a mirror, the other
+two fall with
+
+57
+00:03:39.785 --> 00:03:42.280
+it, and the box of the three arrows goes flat.
+
+58
+00:03:43.334 --> 00:03:46.830
+So the volume of the box has nine factors, one
+for each
+
+59
+00:03:46.830 --> 00:03:49.940
+mirror. And one plus three plus five is nine.
+
+60
+00:03:52.700 --> 00:03:55.714
+The other solids do the same. The tetrahedron
+has the
+
+61
+00:03:55.714 --> 00:03:58.807
+exponents one, two, three, and it has six
+mirrors.
+
+62
+00:03:59.861 --> 00:04:03.609
+The icosahedron has one, five, nine, and
+fifteen mirrors.
+
+63
+00:04:03.609 --> 00:04:06.686
+Each of them cuts it into two equal halves.
+
+64
+00:04:09.433 --> 00:04:12.515
+Now we can read the price. Two arrows make a
+table,
+
+65
+00:04:12.515 --> 00:04:15.182
+and its cost is the sum of their powers.
+
+66
+00:04:16.236 --> 00:04:19.257
+The last arrow with itself is not needed,
+because cheaper tables
+
+67
+00:04:19.257 --> 00:04:22.103
+do the same work. We need the last with the
+one before.
+
+68
+00:04:23.157 --> 00:04:26.216
+Three plus five is eight. This is the end of
+our stairs.
+
+69
+00:04:27.270 --> 00:04:30.002
+For the tetrahedron, two plus three is five.
+For the
+
+70
+00:04:30.002 --> 00:04:32.353
+icosahedron, five plus nine is fourteen.
+
+71
+00:04:33.407 --> 00:04:36.623
+The rule holds for every group made by
+mirrors. For
+
+72
+00:04:36.623 --> 00:04:39.458
+E8, in eight dimensions, the price is 52.
+
+73
+00:04:42.200 --> 00:04:45.933
+These exponents have a second life. Every
+particle has a left side and a
+
+74
+00:04:45.933 --> 00:04:49.191
+right side. Suppose that only the left one
+feels the cube.
+
+75
+00:04:50.244 --> 00:04:53.725
+Then every column of the table is a mixture of
+our three arrows, and
+
+76
+00:04:53.725 --> 00:04:56.892
+when the arrow is short they have very
+different lengths.
+
+77
+00:04:57.946 --> 00:05:01.358
+With one tenth, the three masses are about one
+tenth, one
+
+78
+00:05:01.358 --> 00:05:04.421
+thousandth, and one part in a hundred
+thousand.
+
+79
+00:05:05.475 --> 00:05:09.224
+In all these solids the exponents are equally
+spaced. So the middle
+
+80
+00:05:09.224 --> 00:05:12.439
+mass should be halfway, if we count in powers
+of ten.
+
+81
+00:05:15.200 --> 00:05:20.150
+Now the real masses. Every row is one kind of
+particle, and the mark is halfway.
+
+82
+00:05:21.204 --> 00:05:25.252
+Up, charm and top. The charm misses the mark
+by a factor
+
+83
+00:05:25.252 --> 00:05:28.682
+1.4. For down, strange and bottom it is 1.6.
+
+84
+00:05:29.736 --> 00:05:32.623
+The electron, the muon and the tau do worse.
+The
+
+85
+00:05:32.623 --> 00:05:35.340
+muon is three and a half times too heavy.
+
+86
+00:05:38.100 --> 00:05:40.861
+We shouldn't read too much in this picture.
+Any three
+
+87
+00:05:40.861 --> 00:05:43.559
+equal steps would do the same, without a
+solid.
+
+88
+00:05:44.613 --> 00:05:47.446
+And the three rows ask for three different
+arrows. It
+
+89
+00:05:47.446 --> 00:05:49.994
+is an order of magnitude, not a prediction.
+
+90
+00:05:51.048 --> 00:05:55.129
+There is also a tension. Where the cube gives
+exact relations, the masses are
+
+91
+00:05:55.129 --> 00:05:59.196
+almost equal. Where the masses are different,
+no exact relation is left.
+
+92
+00:06:01.933 --> 00:06:04.816
+What is proved in the draft? The number of
+predictions at
+
+93
+00:06:04.816 --> 00:06:07.393
+every step, and the order of the three masses.
+
+94
+00:06:08.447 --> 00:06:10.737
+The exponents, and the tables that we build
+with
+
+95
+00:06:10.737 --> 00:06:12.991
+them, are classical results about mirrors.
+
+96
+00:06:14.045 --> 00:06:16.948
+That nature uses a solid, with a short arrow
+outside of
+
+97
+00:06:16.948 --> 00:06:19.520
+the mirrors, is assumed. The reason is open.
+
+98
+00:06:22.267 --> 00:06:25.453
+A broken symmetry does not disappear at once.
+The cube goes on
+
+99
+00:06:25.453 --> 00:06:28.375
+speaking, softer and softer, up to the eighth
+power.
+
+100
+00:06:29.429 --> 00:06:33.566
+And the numbers that count its mirrors also
+tell how long it is remembered.

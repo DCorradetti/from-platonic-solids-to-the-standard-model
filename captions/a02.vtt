@@ -1,0 +1,496 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.299
+Here is an electron. And here is a muon, with
+the
+
+2
+00:00:04.299 --> 00:00:06.977
+same charge, but 207 times heavier.
+
+3
+00:00:07.695 --> 00:00:10.276
+And here is the tau, the same once more, and
+about
+
+4
+00:00:10.276 --> 00:00:12.591
+three and a half thousand times heavier.
+
+5
+00:00:13.309 --> 00:00:17.950
+When the muon was understood, the physicist
+Isidor Rabi asked, who ordered that?
+
+6
+00:00:18.668 --> 00:00:22.995
+Today we can ask a little more. Why three? We
+follow a recent draft paper.
+
+7
+00:00:31.733 --> 00:00:35.153
+Ordinary matter needs four kinds of particles.
+The electron,
+
+8
+00:00:35.153 --> 00:00:38.196
+its neutrino, and two quarks, called up and
+down.
+
+9
+00:00:38.915 --> 00:00:43.494
+Together they form a family. And nature has
+printed this family three times.
+
+10
+00:00:44.212 --> 00:00:48.000
+The charges are the same in every copy. The
+masses are not.
+
+11
+00:00:48.718 --> 00:00:51.559
+On this scale every step is a factor of ten,
+and
+
+12
+00:00:51.559 --> 00:00:54.059
+the neutrinos are far off to the left.
+
+13
+00:00:56.500 --> 00:00:59.116
+Could there be a fourth copy that we have not
+seen?
+
+14
+00:00:59.116 --> 00:01:01.520
+One particle keeps the count, the Z boson.
+
+15
+00:01:02.238 --> 00:01:05.027
+It can decay into every kind of light
+neutrino.
+
+16
+00:01:05.027 --> 00:01:07.711
+Each kind makes its peak lower and wider.
+
+17
+00:01:08.429 --> 00:01:11.689
+These curves are computed for two, three and
+four kinds.
+
+18
+00:01:11.689 --> 00:01:14.618
+The measured peak sits on the curve for three.
+
+19
+00:01:15.336 --> 00:01:18.183
+But the theory would work with other numbers
+too. So
+
+20
+00:01:18.183 --> 00:01:20.623
+three is a fact, not yet an explanation.
+
+21
+00:01:23.067 --> 00:01:26.478
+The forces do not see which copy is which. We
+can mix them,
+
+22
+00:01:26.478 --> 00:01:29.504
+like turning three arrows, and no force
+notices.
+
+23
+00:01:30.222 --> 00:01:32.607
+Now comes an assumption. Suppose that this
+
+24
+00:01:32.607 --> 00:01:35.128
+mixing follows the rotations of a solid.
+
+25
+00:01:35.846 --> 00:01:38.706
+We ask for two things. No smaller set of
+copies stays
+
+26
+00:01:38.706 --> 00:01:41.222
+apart, and every rotation moves something.
+
+27
+00:01:43.667 --> 00:01:46.465
+Take the simplest solid, the tetrahedron. It
+has
+
+28
+00:01:46.465 --> 00:01:49.164
+four corners, and none of them is special.
+
+29
+00:01:49.882 --> 00:01:52.245
+Turn it by one third around a corner, and the
+
+30
+00:01:52.245 --> 00:01:54.437
+other three corners move in a circle.
+
+31
+00:01:55.155 --> 00:01:57.949
+Or take an axis through the middles of two
+opposite
+
+32
+00:01:57.949 --> 00:02:00.938
+edges. Half a turn swaps the corners in two
+pairs.
+
+33
+00:02:01.656 --> 00:02:06.044
+In all there are twelve rotations, and they
+can bring any corner to any other.
+
+34
+00:02:08.500 --> 00:02:13.028
+Now write a number on each corner. Take five,
+one, two and zero.
+
+35
+00:02:13.746 --> 00:02:16.229
+Their sum is eight. Every rotation leaves it
+at
+
+36
+00:02:16.229 --> 00:02:18.540
+eight, so the sum tells us nothing new.
+
+37
+00:02:19.258 --> 00:02:22.268
+What remains is to compare. Put two corners
+against the
+
+38
+00:02:22.268 --> 00:02:24.872
+other two, and take half of the difference.
+
+39
+00:02:25.590 --> 00:02:28.959
+There are exactly three ways to split four
+corners into
+
+40
+00:02:28.959 --> 00:02:31.965
+two pairs. Here they give two, three and one.
+
+41
+00:02:32.683 --> 00:02:36.102
+Together with the sum, these three numbers
+give back all the
+
+42
+00:02:36.102 --> 00:02:39.543
+corners. Four points have three independent
+differences.
+
+43
+00:02:42.200 --> 00:02:44.789
+Now rotate again, and watch the three numbers.
+One
+
+44
+00:02:44.789 --> 00:02:47.472
+third of a turn passes them around in a
+circle.
+
+45
+00:02:48.190 --> 00:02:51.990
+Half a turn changes the sign of two of them,
+and leaves the third one alone.
+
+46
+00:02:52.708 --> 00:02:56.013
+So the three differences behave like three
+perpendicular
+
+47
+00:02:56.013 --> 00:02:59.154
+axes. If you have one of them, you need them
+all.
+
+48
+00:02:59.872 --> 00:03:02.667
+In this picture the three families are the
+differences.
+
+49
+00:03:02.667 --> 00:03:05.001
+The four objects behind them stay hidden.
+
+50
+00:03:07.467 --> 00:03:10.460
+But could the same tetrahedron act on two
+copies,
+
+51
+00:03:10.460 --> 00:03:13.032
+or on five? A classical count says no.
+
+52
+00:03:13.750 --> 00:03:16.635
+The number of rotations is always a sum of
+squares,
+
+53
+00:03:16.635 --> 00:03:19.148
+one square for each basic way of acting.
+
+54
+00:03:19.866 --> 00:03:22.723
+Twelve is one, plus one, plus one, plus nine.
+The
+
+55
+00:03:22.723 --> 00:03:25.539
+three small ones do not feel the half turns.
+
+56
+00:03:26.257 --> 00:03:29.489
+Only the nine is left, and nine is three times
+three. With our
+
+57
+00:03:29.489 --> 00:03:32.867
+assumption and our two conditions, the copies
+must be three.
+
+58
+00:03:35.333 --> 00:03:38.561
+Could a smaller symmetry do the same? It must
+hold a nine and
+
+59
+00:03:38.561 --> 00:03:41.456
+at least a one, so it needs at least ten
+elements.
+
+60
+00:03:42.174 --> 00:03:46.665
+And their number must be a multiple of three.
+The first possibility is twelve.
+
+61
+00:03:47.383 --> 00:03:50.927
+There are five symmetries with twelve
+elements, and only
+
+62
+00:03:50.927 --> 00:03:54.026
+one contains the nine. It is the tetrahedron.
+
+63
+00:03:56.467 --> 00:04:00.101
+What about the other solids? The cube and the
+octahedron share
+
+64
+00:04:00.101 --> 00:04:03.164
+the same 24 rotations, and they too force
+three.
+
+65
+00:04:03.882 --> 00:04:06.831
+The icosahedron and the dodecahedron leave
+more
+
+66
+00:04:06.831 --> 00:04:09.590
+freedom. They allow three, four or five.
+
+67
+00:04:10.308 --> 00:04:12.867
+So two symmetries leave no choice. The price
+is
+
+68
+00:04:12.867 --> 00:04:15.076
+to assume that one of them is there.
+
+69
+00:04:17.533 --> 00:04:20.944
+Have we explained the number three? Not from
+nothing. The
+
+70
+00:04:20.944 --> 00:04:24.007
+question has moved, from why three to why
+four.
+
+71
+00:04:24.725 --> 00:04:27.741
+There is a hint. In three dimensions, at most
+four points
+
+72
+00:04:27.741 --> 00:04:30.531
+can all be at the same distance from each
+other.
+
+73
+00:04:31.249 --> 00:04:34.367
+Perhaps the families and the dimensions of
+space have a
+
+74
+00:04:34.367 --> 00:04:37.395
+common origin. It is a suggestion, not a
+theorem.
+
+75
+00:04:39.833 --> 00:04:43.152
+There is a more famous road. Lifted to four
+dimensions, the
+
+76
+00:04:43.152 --> 00:04:45.990
+rotations of the tetrahedron become 24 points.
+
+77
+00:04:46.708 --> 00:04:49.653
+They are the skeleton of a larger symmetry,
+called
+
+78
+00:04:49.653 --> 00:04:52.613
+Spin(8), with three spaces of dimension eight.
+
+79
+00:04:53.331 --> 00:04:56.588
+A special symmetry, called triality, exchanges
+the
+
+80
+00:04:56.588 --> 00:04:59.444
+three. Could they be the three families?
+
+81
+00:05:00.162 --> 00:05:04.077
+For the strong force it looks perfect. Each
+space holds a quark
+
+82
+00:05:04.077 --> 00:05:07.559
+in three colours, a lepton, and their
+antiparticles.
+
+83
+00:05:10.000 --> 00:05:12.913
+Now the electric charge. The draft shows that
+the
+
+84
+00:05:12.913 --> 00:05:15.660
+three quark charges always add up to zero.
+
+85
+00:05:16.378 --> 00:05:19.612
+But three copies must have equal charges, and
+three
+
+86
+00:05:19.612 --> 00:05:22.461
+equal numbers with sum zero are all zero.
+
+87
+00:05:23.179 --> 00:05:27.066
+Now put in the real charges. Two thirds, minus
+one third, minus
+
+88
+00:05:27.066 --> 00:05:30.586
+one third. That is one up quark and two of
+type down.
+
+89
+00:05:31.304 --> 00:05:34.245
+And the leptons get the differences. Zero,
+minus
+
+90
+00:05:34.245 --> 00:05:36.763
+one, and one. They are whole numbers.
+
+91
+00:05:37.481 --> 00:05:40.267
+A beautiful pattern, but triality exchanges
+
+92
+00:05:40.267 --> 00:05:42.913
+kinds of particles, and not families.
+
+93
+00:05:45.567 --> 00:05:49.297
+The first road has its own puzzle. With an
+exact symmetry, acting on
+
+94
+00:05:49.297 --> 00:05:52.838
+left and right parts alike, the three masses
+would be equal.
+
+95
+00:05:53.556 --> 00:05:56.291
+They are not, so the symmetry must be broken.
+
+96
+00:05:56.291 --> 00:05:58.668
+How it breaks is the next question.
+
+97
+00:06:01.133 --> 00:06:04.002
+How sure are we? The sum of squares, the
+symmetries of
+
+98
+00:06:04.002 --> 00:06:06.643
+the solids and triality itself are classical.
+
+99
+00:06:07.361 --> 00:06:10.177
+The table of possible numbers and the rule for
+the charges
+
+100
+00:06:10.177 --> 00:06:12.806
+are proved in the draft, and checked by
+computer.
+
+101
+00:06:13.524 --> 00:06:17.086
+That nature uses a solid is an assumption. No
+experiment tests
+
+102
+00:06:17.086 --> 00:06:20.093
+it directly, and the four objects are not
+known.
+
+103
+00:06:22.733 --> 00:06:25.900
+Four equal points, and three differences
+between them. It is
+
+104
+00:06:25.900 --> 00:06:28.895
+the smallest picture in which three is not a
+choice.
+
+105
+00:06:29.613 --> 00:06:32.062
+Whether nature has drawn it, only the masses
+and
+
+106
+00:06:32.062 --> 00:06:34.149
+the mixing of the families can tell.

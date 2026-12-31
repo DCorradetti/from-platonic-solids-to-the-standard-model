@@ -1,0 +1,493 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.361
+Take a square with side one. Put a point in
+its
+
+2
+00:00:03.361 --> 00:00:06.124
+centre, and measure how far it is from a
+corner.
+
+3
+00:00:07.092 --> 00:00:10.030
+It is less than one. In a cube it is still too
+near,
+
+4
+00:00:10.030 --> 00:00:12.767
+and in dimension five it is already too far.
+
+5
+00:00:13.735 --> 00:00:16.081
+But there is one dimension where the centre is
+
+6
+00:00:16.081 --> 00:00:18.065
+exactly as far as the next corner.
+
+7
+00:00:19.034 --> 00:00:22.574
+A recent draft paper asks if our world could
+be built in this way.
+
+8
+00:00:31.133 --> 00:00:33.821
+Fill the plane with squares, and stand on a
+corner. You
+
+9
+00:00:33.821 --> 00:00:36.515
+have four neighbours, right and left, up and
+down.
+
+10
+00:00:37.483 --> 00:00:41.959
+Now add a point in the centre of every square.
+This is our only idea.
+
+11
+00:00:42.928 --> 00:00:45.681
+The centres are now the nearest neighbours.
+They draw a
+
+12
+00:00:45.681 --> 00:00:48.134
+smaller grid, turned by an eighth of a turn.
+
+13
+00:00:49.102 --> 00:00:51.895
+Can we still find the old directions? Yes,
+because the
+
+14
+00:00:51.895 --> 00:00:54.214
+old arrows are longer than the new ones.
+
+15
+00:00:55.182 --> 00:00:59.236
+Your point had eight symmetries, turns and
+mirrors, and it still has eight.
+
+16
+00:01:01.800 --> 00:01:04.769
+Now fill space with cubes, and do the same.
+The nearest
+
+17
+00:01:04.769 --> 00:01:07.989
+neighbours are eight, the corners of a cube
+around you.
+
+18
+00:01:08.957 --> 00:01:13.301
+This crystal exists. The atoms of iron are
+arranged in this way.
+
+19
+00:01:14.269 --> 00:01:18.115
+The old directions are still there. They go
+through the faces of this cube.
+
+20
+00:01:19.083 --> 00:01:24.063
+The symmetries were 48, and they are still 48.
+Again, nothing new.
+
+21
+00:01:26.600 --> 00:01:29.852
+How far is the centre? Walk half a step along
+each direction.
+
+22
+00:01:29.852 --> 00:01:32.714
+In the square, it is half the square root of
+two.
+
+23
+00:01:33.682 --> 00:01:36.170
+In the cube there is one more half step, and
+it
+
+24
+00:01:36.170 --> 00:01:38.167
+is half the square root of three.
+
+25
+00:01:39.135 --> 00:01:41.525
+With a fourth direction, it is half the square
+
+26
+00:01:41.525 --> 00:01:43.750
+root of four. And this is exactly one.
+
+27
+00:01:44.718 --> 00:01:46.910
+The fifth half step goes beyond. Only in
+
+28
+00:01:46.910 --> 00:01:49.352
+dimension four do the two lengths agree.
+
+29
+00:01:51.900 --> 00:01:54.683
+We cannot see four dimensions, but we can
+count. Along
+
+30
+00:01:54.683 --> 00:01:57.200
+the four axes, a point has eight neighbours.
+
+31
+00:01:58.168 --> 00:02:01.958
+Now add the centres. They are sixteen, at the
+same distance.
+
+32
+00:02:02.926 --> 00:02:05.693
+Together they are the corners of a regular
+
+33
+00:02:05.693 --> 00:02:08.513
+solid, the 24-cell. This is its shadow.
+
+34
+00:02:09.481 --> 00:02:11.793
+Which ones were the old neighbours? The
+crystal
+
+35
+00:02:11.793 --> 00:02:14.256
+cannot tell. It has forgotten our directions.
+
+36
+00:02:16.800 --> 00:02:23.004
+The hypercube has 384 symmetries. This solid
+has 1152.
+
+37
+00:02:23.972 --> 00:02:27.925
+It is exactly three times as many. Where does
+this three come from?
+
+38
+00:02:28.893 --> 00:02:31.596
+Take any neighbour as your first direction,
+and look
+
+39
+00:02:31.596 --> 00:02:33.821
+for the others at a right angle to it.
+
+40
+00:02:34.789 --> 00:02:38.042
+They are only six, on three perpendicular
+lines. With the
+
+41
+00:02:38.042 --> 00:02:41.373
+first line, we have a complete set of four
+directions.
+
+42
+00:02:42.341 --> 00:02:45.512
+Start again from a point that is left. The 24
+points
+
+43
+00:02:45.512 --> 00:02:48.262
+divide into three sets, all equally good.
+
+44
+00:02:49.230 --> 00:02:51.838
+So there are three ways to choose the
+directions. In
+
+45
+00:02:51.838 --> 00:02:54.143
+every other dimension, there is only one.
+
+46
+00:02:56.700 --> 00:02:59.443
+Each choice builds its own grid. Write plus on
+the
+
+47
+00:02:59.443 --> 00:03:02.382
+points of this grid, and minus on all the
+others.
+
+48
+00:03:03.350 --> 00:03:06.937
+This pattern is a wave. Three choices give
+three waves. On a
+
+49
+00:03:06.937 --> 00:03:10.057
+flat slice they are stripes in three
+directions.
+
+50
+00:03:11.025 --> 00:03:14.425
+Matter comes in three copies too. The
+electron, the muon and
+
+51
+00:03:14.425 --> 00:03:17.509
+the tau have the same charge and different
+masses.
+
+52
+00:03:18.477 --> 00:03:21.736
+The draft reads the three waves as these three
+families. The
+
+53
+00:03:21.736 --> 00:03:24.864
+crystal exchanges them like the three axes of
+a cube.
+
+54
+00:03:27.400 --> 00:03:29.946
+One direction must be time. Could it point to
+a
+
+55
+00:03:29.946 --> 00:03:31.984
+neighbour? Another draft says no.
+
+56
+00:03:32.952 --> 00:03:37.013
+Two equal steps in time must give something
+positive, like a number
+
+57
+00:03:37.013 --> 00:03:40.536
+times itself. Here two of the three waves
+change sign.
+
+58
+00:03:41.504 --> 00:03:43.947
+So we point time at a hole, the emptiest place
+
+59
+00:03:43.947 --> 00:03:46.640
+nearby. After two steps, no wave changes sign.
+
+60
+00:03:47.609 --> 00:03:51.990
+Now watch the 24 neighbours go by. First come
+six, an octahedron.
+
+61
+00:03:52.958 --> 00:03:55.395
+At your own moment there are twelve, the
+middle
+
+62
+00:03:55.395 --> 00:03:58.030
+points of the edges of a cube. Then six again.
+
+63
+00:04:00.567 --> 00:04:03.548
+And the three choices? Each takes one axis of
+space,
+
+64
+00:04:03.548 --> 00:04:06.436
+with two points before and the same two after.
+
+65
+00:04:07.404 --> 00:04:10.673
+At your own moment it has a square, at a right
+angle to
+
+66
+00:04:10.673 --> 00:04:13.657
+its axis. Three axes of space, three families.
+
+67
+00:04:14.625 --> 00:04:17.935
+The octahedron of Plato is before and after
+you. At any
+
+68
+00:04:17.935 --> 00:04:21.074
+moment, octahedra and tetrahedra fill the
+space.
+
+69
+00:04:22.042 --> 00:04:25.206
+The cube gives the rotations that exchange the
+families.
+
+70
+00:04:25.206 --> 00:04:28.167
+The other two solids fit in no crystal of
+space.
+
+71
+00:04:30.733 --> 00:04:33.891
+What follows for physics? Here we rely on
+other drafts of
+
+72
+00:04:33.891 --> 00:04:36.579
+the same series, with their own assumptions.
+
+73
+00:04:37.547 --> 00:04:41.192
+Put a particle on this crystal, with a wall in
+a fifth direction. In
+
+74
+00:04:41.192 --> 00:04:44.498
+a suitable window, exactly three copies live
+on the wall.
+
+75
+00:04:45.466 --> 00:04:49.174
+And because time takes part in the symmetry,
+long waves do not feel
+
+76
+00:04:49.174 --> 00:04:52.356
+the crystal. The three families share one
+light cone.
+
+77
+00:04:54.900 --> 00:04:58.293
+What does not follow? The charges. In the
+solid every corner
+
+78
+00:04:58.293 --> 00:05:01.484
+has an opposite one, and matter is not so
+symmetric.
+
+79
+00:05:02.452 --> 00:05:05.396
+The weak force acts only on left-handed
+particles, and it is
+
+80
+00:05:05.396 --> 00:05:08.001
+not known in general how to put it on a
+crystal.
+
+81
+00:05:08.969 --> 00:05:11.681
+The masses. With a perfect symmetry, the three
+
+82
+00:05:11.681 --> 00:05:13.936
+families would have the same mass.
+
+83
+00:05:14.904 --> 00:05:17.744
+The standard model with massive neutrinos has
+28 free
+
+84
+00:05:17.744 --> 00:05:20.458
+numbers. This crystal determines none of them.
+
+85
+00:05:21.426 --> 00:05:24.062
+And in the theory of gravity space can bend,
+while
+
+86
+00:05:24.062 --> 00:05:26.685
+this crystal is rigid. Something has to give.
+
+87
+00:05:29.233 --> 00:05:31.950
+How could this idea fail? A fourth family of
+the same
+
+88
+00:05:31.950 --> 00:05:34.506
+kind, even a very heavy one, would be enough.
+
+89
+00:05:35.474 --> 00:05:38.052
+Or two particles with different limiting
+speeds, if the
+
+90
+00:05:38.052 --> 00:05:40.365
+difference does not fade away at low energy.
+
+91
+00:05:41.333 --> 00:05:44.232
+Or a violation of relativity that grows in
+proportion to
+
+92
+00:05:44.232 --> 00:05:46.657
+the energy. The crystal does not allow it.
+
+93
+00:05:47.625 --> 00:05:50.579
+One angle of the neutrinos is also predicted,
+with more
+
+94
+00:05:50.579 --> 00:05:53.192
+assumptions. Today the data lean against it.
+
+95
+00:05:55.733 --> 00:05:58.132
+The 24-cell is classical, and other authors
+
+96
+00:05:58.132 --> 00:06:00.502
+have connected it with three families.
+
+97
+00:06:01.470 --> 00:06:04.254
+The draft proves that only dimension four
+forgets the
+
+98
+00:06:04.254 --> 00:06:07.182
+directions, and that the choices are exactly
+three.
+
+99
+00:06:08.150 --> 00:06:10.560
+It assumes the points in the centres, and a
+time
+
+100
+00:06:10.560 --> 00:06:12.868
+that points to a hole. These are choices.
+
+101
+00:06:13.836 --> 00:06:16.988
+The forces and the masses are open. Ordinary
+time comes
+
+102
+00:06:16.988 --> 00:06:19.588
+back only for free particles, at a price.
+
+103
+00:06:22.133 --> 00:06:24.903
+A point in the centre of a square changes
+little. In a
+
+104
+00:06:24.903 --> 00:06:27.923
+hypercube, it makes the crystal forget its
+directions.
+
+105
+00:06:28.891 --> 00:06:31.477
+Four dimensions and three families, from a
+
+106
+00:06:31.477 --> 00:06:34.128
+single question. How far is the centre?

@@ -1,0 +1,163 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.905
+A cube has flat faces, sharp edges and eight
+
+2
+00:00:02.905 --> 00:00:05.564
+corners. It does not look like a ball at all.
+
+3
+00:00:05.914 --> 00:00:08.274
+Only twenty-four rotations bring it back onto
+
+4
+00:00:08.274 --> 00:00:10.781
+itself, while a ball accepts every rotation.
+
+5
+00:00:11.131 --> 00:00:13.330
+And yet there are measurements for which the
+
+6
+00:00:13.330 --> 00:00:15.379
+cube is exactly as round as the ball.
+
+7
+00:00:16.667 --> 00:00:20.627
+Take a solid cube of wood, and spin it around
+an axis through its centre.
+
+8
+00:00:20.977 --> 00:00:25.074
+The axis can go through two faces, through two
+edges, or through two corners.
+
+9
+00:00:25.424 --> 00:00:28.473
+Which of the three cubes is the hardest to set
+in motion?
+
+10
+00:00:28.823 --> 00:00:31.543
+None of them. Every axis through the centre
+gives
+
+11
+00:00:31.543 --> 00:00:33.964
+the same resistance, just as for a ball.
+
+12
+00:00:35.267 --> 00:00:38.367
+To see why, put an arrow of length one inside
+the cube,
+
+13
+00:00:38.367 --> 00:00:41.161
+and look at its three shadows along the edges.
+
+14
+00:00:41.511 --> 00:00:44.550
+Square the shadows and add them. By Pythagoras
+the
+
+15
+00:00:44.550 --> 00:00:47.060
+sum is one, wherever the arrow points.
+
+16
+00:00:47.410 --> 00:00:52.272
+Now try fourth powers. When the arrow lies
+along an edge, the sum is still one.
+
+17
+00:00:52.622 --> 00:00:55.410
+Along the long diagonal each squared shadow is
+one
+
+18
+00:00:55.410 --> 00:00:58.231
+third. Three times one ninth is only one
+third.
+
+19
+00:00:58.581 --> 00:01:02.129
+Second powers do not notice the cube. Fourth
+powers do.
+
+20
+00:01:03.433 --> 00:01:06.420
+Let's draw this in space. In every direction,
+we mark
+
+21
+00:01:06.420 --> 00:01:08.818
+a point at a distance equal to the sum.
+
+22
+00:01:09.168 --> 00:01:12.896
+With second powers we get a perfect sphere,
+made by a cube.
+
+23
+00:01:13.246 --> 00:01:16.145
+With fourth powers six bumps remain towards
+the faces,
+
+24
+00:01:16.145 --> 00:01:18.654
+and eight hollows open towards the corners.
+
+25
+00:01:19.967 --> 00:01:23.124
+Now build a grainy space. Put masses on a
+cubic grid, and
+
+26
+00:01:23.124 --> 00:01:25.983
+tie each one to its six neighbours with
+springs.
+
+27
+00:01:26.333 --> 00:01:29.232
+A wave crosses the grid. Can it run at the
+same speed
+
+28
+00:01:29.232 --> 00:01:31.619
+along the edges and along the diagonals?
+
+29
+00:01:31.969 --> 00:01:34.423
+Each of the three directions of the grid adds
+its
+
+30
+00:01:34.423 --> 00:01:36.626
+own part to the square of the frequency.
+
+31
+00:01:36.976 --> 00:01:39.670
+When the wave is long, each part is a squared
+shadow.
+
+32
+00:01:39.670 --> 00:01:42.462
+Pythagoras adds them, and the direction
+disappears.
+
+33
+00:01:42.812 --> 00:01:45.979
+What remains is the wave equation, with one
+speed.
+
+34
+00:01:47.267 --> 00:01:51.623
+So a cube can pass for a ball, as long as we
+only ask questions of low degree.
+
+35
+00:01:51.973 --> 00:01:55.670
+From far enough away, twenty-four rotations
+are as good as all of them.

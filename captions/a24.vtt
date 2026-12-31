@@ -1,0 +1,482 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.383
+Imagine a city with shops and squares, where
+every
+
+2
+00:00:03.383 --> 00:00:05.719
+road that leaves a shop leads to a square.
+
+3
+00:00:06.610 --> 00:00:09.475
+To visit a neighbour you always have two
+roads, and each
+
+4
+00:00:09.475 --> 00:00:11.874
+of them passes through a different square.
+
+5
+00:00:12.765 --> 00:00:15.925
+Now suppose that this city is space and time.
+The matter
+
+6
+00:00:15.925 --> 00:00:19.165
+lives in the shops, and the forces live on the
+roads.
+
+7
+00:00:20.056 --> 00:00:23.174
+Why should the roads pass through the squares?
+Because time
+
+8
+00:00:23.174 --> 00:00:25.908
+needs a mirror. We follow a recent draft
+paper.
+
+9
+00:00:34.767 --> 00:00:39.285
+Here is the map. Shops and squares alternate,
+like the colours of a chessboard.
+
+10
+00:00:40.177 --> 00:00:42.999
+The road from a shop to a square is called a
+half step.
+
+11
+00:00:42.999 --> 00:00:45.661
+With two half steps you can visit another
+shop.
+
+12
+00:00:46.553 --> 00:00:49.486
+The real crystal has four dimensions, and it
+works in the
+
+13
+00:00:49.486 --> 00:00:52.360
+same way. Around each shop there are eight
+squares.
+
+14
+00:00:53.252 --> 00:00:56.359
+Behind them there are 24 neighbours. They are
+the
+
+15
+00:00:56.359 --> 00:00:59.146
+corners of a regular solid, the 24-cell.
+
+16
+00:01:02.100 --> 00:01:05.282
+Let's count the walks of two half steps. Eight
+
+17
+00:01:05.282 --> 00:01:08.299
+choices, and then eight again. 64 walks.
+
+18
+00:01:09.191 --> 00:01:12.882
+Eight of them turn back at once, and in this
+model they cancel.
+
+19
+00:01:13.773 --> 00:01:17.578
+Eight go straight on through a square, and
+they reach a shop twice as far.
+
+20
+00:01:18.470 --> 00:01:21.466
+The other 48 turn at the square. The
+neighbours are
+
+21
+00:01:21.466 --> 00:01:24.300
+24, so each of them is reached by two roads.
+
+22
+00:01:25.192 --> 00:01:29.204
+One simple rule, two half steps, gives all the
+hops of matter.
+
+23
+00:01:32.167 --> 00:01:36.741
+And what is a force, in this city? Imagine
+that every place has its own compass.
+
+24
+00:01:37.633 --> 00:01:40.370
+Each half step has a rule, that turns the
+compass of
+
+25
+00:01:40.370 --> 00:01:42.620
+one end into the compass of the other.
+
+26
+00:01:43.512 --> 00:01:46.443
+Now carry the same compass along the two
+roads. It
+
+27
+00:01:46.443 --> 00:01:48.920
+can arrive in two different positions.
+
+28
+00:01:49.812 --> 00:01:52.268
+This difference is the force. It is the
+
+29
+00:01:52.268 --> 00:01:55.289
+classical idea of gauge theory on a lattice.
+
+30
+00:01:58.233 --> 00:02:03.436
+Quantum mechanics has a strict request. A
+probability can never be negative.
+
+31
+00:02:04.327 --> 00:02:07.274
+To test a theory, we cut time with a mirror.
+Below there
+
+32
+00:02:07.274 --> 00:02:09.787
+is the past, and above there is the future.
+
+33
+00:02:10.678 --> 00:02:13.776
+Take two histories on each side. A table says
+how
+
+34
+00:02:13.776 --> 00:02:16.808
+strongly each past is joined to each future.
+
+35
+00:02:17.699 --> 00:02:22.125
+Look at this one. All its numbers are
+positive, and it seems innocent.
+
+36
+00:02:23.017 --> 00:02:26.486
+But quantum mechanics can also take the
+difference of two
+
+37
+00:02:26.486 --> 00:02:29.535
+histories. One minus two, minus two, plus one.
+
+38
+00:02:30.427 --> 00:02:34.971
+The result is minus two, a negative
+probability. This table is forbidden.
+
+39
+00:02:37.933 --> 00:02:41.019
+When is a table safe? Think of a letter that
+must cross a
+
+40
+00:02:41.019 --> 00:02:43.705
+border, with a station exactly on the border.
+
+41
+00:02:44.596 --> 00:02:47.279
+One courier leaves the letter there, and
+another one
+
+42
+00:02:47.279 --> 00:02:49.695
+takes it. Each knows only his own country.
+
+43
+00:02:50.587 --> 00:02:53.090
+Then each history sends just one number to the
+
+44
+00:02:53.090 --> 00:02:55.897
+station, and the table contains their
+products.
+
+45
+00:02:56.789 --> 00:03:00.063
+Take the difference again. One minus two,
+minus two, plus
+
+46
+00:03:00.063 --> 00:03:03.013
+four. It makes one, and it is a perfect
+square.
+
+47
+00:03:05.967 --> 00:03:08.835
+Back to the city, with time going up. The
+mirror
+
+48
+00:03:08.835 --> 00:03:11.176
+lies on a row of shops and squares.
+
+49
+00:03:12.068 --> 00:03:15.208
+The straight road from the past to the future
+meets the
+
+50
+00:03:15.208 --> 00:03:18.199
+mirror exactly at a square. Here is our
+station.
+
+51
+00:03:19.091 --> 00:03:21.935
+The lower half belongs to the past, and the
+upper half to the
+
+52
+00:03:21.935 --> 00:03:24.517
+future. They fit together, whatever the forces
+do.
+
+53
+00:03:25.408 --> 00:03:28.145
+Other roads run along the mirror before they
+leave it. They
+
+54
+00:03:28.145 --> 00:03:30.900
+pull down, so the straight road must be strong
+enough.
+
+55
+00:03:33.833 --> 00:03:37.214
+How strong? Let's compute. Each curve is a
+different field of
+
+56
+00:03:37.214 --> 00:03:40.236
+forces, and the lowest value must not be
+negative.
+
+57
+00:03:41.127 --> 00:03:43.817
+Raise the strength of the straight road. The
+curves
+
+58
+00:03:43.817 --> 00:03:46.546
+climb, and they cross zero one after the
+other.
+
+59
+00:03:47.438 --> 00:03:51.036
+The last one is a special field, where the
+force is locked to the
+
+60
+00:03:51.036 --> 00:03:54.109
+spin of the particle. It gives the exact
+threshold.
+
+61
+00:03:55.001 --> 00:03:58.542
+If the strength is at least three halves, the
+draft proves that no
+
+62
+00:03:58.542 --> 00:04:02.332
+probability is negative, with the Higgs field
+and moderate masses.
+
+63
+00:04:05.267 --> 00:04:09.017
+Now let's build direct roads, from shop to
+shop. It looks simpler.
+
+64
+00:04:09.909 --> 00:04:13.092
+But the straight road has lost its station. It
+must agree with roads
+
+65
+00:04:13.092 --> 00:04:16.011
+of the past and of the future, and these are
+independent.
+
+66
+00:04:16.903 --> 00:04:20.351
+Take the simplest force, a single angle, and
+let it wind
+
+67
+00:04:20.351 --> 00:04:23.927
+faster and faster. Here is a bound on the
+probability.
+
+68
+00:04:24.818 --> 00:04:27.999
+After a few turns it falls below zero. For
+this force,
+
+69
+00:04:27.999 --> 00:04:30.958
+the draft proves that these direct roads fail.
+
+70
+00:04:33.900 --> 00:04:36.905
+So here is the whole model on one page. Matter
+in the shops,
+
+71
+00:04:36.905 --> 00:04:39.909
+forces on the half steps, a mirror through the
+squares.
+
+72
+00:04:40.800 --> 00:04:43.722
+Then a Higgs field, a field that separates the
+families,
+
+73
+00:04:43.722 --> 00:04:46.372
+and a fifth direction with a wall at each end.
+
+74
+00:04:47.263 --> 00:04:50.520
+What does it have, all at once? On one wall
+there are three
+
+75
+00:04:50.520 --> 00:04:53.640
+families, three waves that the crystal can
+exchange.
+
+76
+00:04:54.532 --> 00:04:56.962
+It has the group of the known forces, because
+the
+
+77
+00:04:56.962 --> 00:04:59.047
+paper assumes a rule that selects it.
+
+78
+00:04:59.939 --> 00:05:03.040
+It has a Higgs field that gives masses. And
+its quantum
+
+79
+00:05:03.040 --> 00:05:06.392
+mechanics is positive, with all the forces
+switched on.
+
+80
+00:05:09.333 --> 00:05:13.323
+And now, with the same force, what it fails.
+If the field stays inside its
+
+81
+00:05:13.323 --> 00:05:17.346
+range, the heaviest mass can't exceed twice
+the second plus the first.
+
+82
+00:05:18.238 --> 00:05:22.439
+The true mass of the tau is far above this
+limit. And at the edge of the
+
+83
+00:05:22.439 --> 00:05:26.191
+range, one field can't fit both leptons and
+quarks. Refuted.
+
+84
+00:05:27.082 --> 00:05:30.408
+Then the strength of the forces. With a single
+dial for all,
+
+85
+00:05:30.408 --> 00:05:33.208
+the weak mixing angle is wrong by ten percent.
+
+86
+00:05:34.099 --> 00:05:37.334
+The hardest problem is the second wall. It
+carries three more
+
+87
+00:05:37.334 --> 00:05:40.077
+families, the mirror images of the first
+three.
+
+88
+00:05:40.969 --> 00:05:44.806
+In nature, the weak force acts only on
+left-handed particles. Here
+
+89
+00:05:44.806 --> 00:05:48.195
+left and right are equal. And gravity is not
+included.
+
+90
+00:05:51.133 --> 00:05:54.874
+So these are the accounts. The rule of the
+hops, the positivity with its
+
+91
+00:05:54.874 --> 00:05:58.293
+threshold, and the failure of these direct
+roads are derived.
+
+92
+00:05:59.185 --> 00:06:01.867
+The crystal, the fifth direction, the matter
+and the
+
+93
+00:06:01.867 --> 00:06:04.232
+rule that selects the forces are assumed.
+
+94
+00:06:05.123 --> 00:06:07.795
+The simplest masses, and the single strength
+for
+
+95
+00:06:07.795 --> 00:06:10.272
+all the forces, are refuted by the data.
+
+96
+00:06:11.164 --> 00:06:14.794
+The mirror families, the three waves when the
+forces are on, the speed
+
+97
+00:06:14.794 --> 00:06:17.948
+of light when the families differ, and gravity
+are open.
+
+98
+00:06:21.000 --> 00:06:24.676
+This is not the theory of nature. It is a city
+where matter, forces
+
+99
+00:06:24.676 --> 00:06:27.944
+and time live together, and no probability is
+negative.
+
+100
+00:06:28.836 --> 00:06:31.394
+And the reason is simple. Every road between
+the past
+
+101
+00:06:31.394 --> 00:06:33.526
+and the future passes through a square.

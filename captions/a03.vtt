@@ -1,0 +1,485 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.568
+The electron has two heavier copies, the muon
+and the tau. They
+
+2
+00:00:04.568 --> 00:00:07.846
+have the same charge, and they feel the same
+forces.
+
+3
+00:00:08.805 --> 00:00:11.610
+Only the masses are different. If the electron
+
+4
+00:00:11.610 --> 00:00:14.177
+weighs one, the muon weighs about 207.
+
+5
+00:00:15.136 --> 00:00:17.998
+And the tau weighs almost 3500.
+
+6
+00:00:18.957 --> 00:00:21.761
+How can a law that treats all three alike give
+three
+
+7
+00:00:21.761 --> 00:00:24.654
+different masses? And how complicated must it
+be?
+
+8
+00:00:33.400 --> 00:00:35.998
+Here is the standard picture. A marble rests
+at
+
+9
+00:00:35.998 --> 00:00:38.294
+the centre of a perfectly round bowl.
+
+10
+00:00:39.253 --> 00:00:41.604
+Now push up the middle. The centre becomes a
+
+11
+00:00:41.604 --> 00:00:43.884
+hill, and the marble has to roll away.
+
+12
+00:00:44.843 --> 00:00:48.267
+The bowl is still round, but the marble has
+chosen a place.
+
+13
+00:00:48.267 --> 00:00:51.186
+The law is symmetric, and its solution is not.
+
+14
+00:00:52.145 --> 00:00:54.760
+We follow a recent draft paper, which asks
+what happens
+
+15
+00:00:54.760 --> 00:00:56.959
+when the bowl has the symmetry of a cube.
+
+16
+00:00:59.900 --> 00:01:02.691
+First we need a dictionary. A point in space
+has three
+
+17
+00:01:02.691 --> 00:01:05.680
+coordinates, and we read their sizes as three
+masses.
+
+18
+00:01:06.639 --> 00:01:09.466
+This is an assumption, and it is the simplest
+one. The
+
+19
+00:01:09.466 --> 00:01:11.916
+point is the place where the marble stops.
+
+20
+00:01:12.875 --> 00:01:15.921
+Let's keep its distance from the centre fixed,
+so that it
+
+21
+00:01:15.921 --> 00:01:18.950
+lives on a sphere. When it moves, the masses
+change.
+
+22
+00:01:19.909 --> 00:01:23.635
+Swap two coordinates, or flip a sign, and the
+masses only
+
+23
+00:01:23.635 --> 00:01:27.284
+change order. These are the 48 symmetries of a
+cube.
+
+24
+00:01:30.233 --> 00:01:33.150
+A cube has nine mirrors. Three of them are
+parallel to
+
+25
+00:01:33.150 --> 00:01:35.777
+its faces, and there one coordinate is zero.
+
+26
+00:01:36.736 --> 00:01:40.462
+So on these three circles, one of the masses
+vanishes.
+
+27
+00:01:41.422 --> 00:01:44.497
+The other six cut the cube along diagonals,
+and there two
+
+28
+00:01:44.497 --> 00:01:47.608
+coordinates have the same size. Two masses are
+equal.
+
+29
+00:01:48.567 --> 00:01:52.169
+So three different masses, none of them zero,
+mean one thing.
+
+30
+00:01:52.169 --> 00:01:55.195
+The marble must stop away from all the
+mirrors.
+
+31
+00:01:58.033 --> 00:02:02.165
+Now we need a landscape on the sphere, with
+all the symmetries of the cube.
+
+32
+00:02:03.124 --> 00:02:07.302
+Degree two sees only the distance from the
+centre, so the sphere stays flat.
+
+33
+00:02:08.261 --> 00:02:11.437
+At degree four, hills and valleys appear.
+Square the
+
+34
+00:02:11.437 --> 00:02:14.436
+coordinates, multiply them in pairs, and add.
+
+35
+00:02:15.395 --> 00:02:18.362
+You can check it by hand. Above the centre of
+a face the
+
+36
+00:02:18.362 --> 00:02:21.366
+value is zero, and towards a corner it is one
+third.
+
+37
+00:02:22.326 --> 00:02:25.287
+Let the marbles go. They all roll to the six
+face
+
+38
+00:02:25.287 --> 00:02:28.498
+points, where one mass is large and two are
+zero.
+
+39
+00:02:29.457 --> 00:02:32.155
+Turn the landscape upside down, and they roll
+to the
+
+40
+00:02:32.155 --> 00:02:34.791
+eight corners. Now the three masses are equal.
+
+41
+00:02:37.633 --> 00:02:40.818
+Why never something in between? The nine
+mirrors cut the
+
+42
+00:02:40.818 --> 00:02:43.570
+sphere into 48 triangles, all copies of one.
+
+43
+00:02:44.529 --> 00:02:47.451
+A single triangle already contains every
+pattern of
+
+44
+00:02:47.451 --> 00:02:50.279
+masses. So let's take it out, and flatten it.
+
+45
+00:02:51.238 --> 00:02:54.381
+Across, we read the quantity of degree four.
+Upwards, one
+
+46
+00:02:54.381 --> 00:02:57.278
+of degree six, the product of the three
+squares.
+
+47
+00:02:58.237 --> 00:03:01.216
+The corners are one heavy mass, two equal
+masses
+
+48
+00:03:01.216 --> 00:03:03.699
+with a zero, and three equal masses.
+
+49
+00:03:04.658 --> 00:03:08.849
+The sides are the mirrors. Three different
+masses live only inside.
+
+50
+00:03:11.700 --> 00:03:14.453
+On this map, every potential up to degree six
+is a
+
+51
+00:03:14.453 --> 00:03:17.455
+straight push, with the same direction
+everywhere.
+
+52
+00:03:18.414 --> 00:03:21.042
+A straight push can't stop a marble in the
+open.
+
+53
+00:03:21.042 --> 00:03:23.481
+The marble slides until it meets a side.
+
+54
+00:03:24.440 --> 00:03:27.361
+One side is straight and the other two bend
+inwards, so it
+
+55
+00:03:27.361 --> 00:03:29.977
+can't settle there either. It ends in a
+corner.
+
+56
+00:03:30.936 --> 00:03:33.903
+Turn the push slowly around. The resting place
+jumps from
+
+57
+00:03:33.903 --> 00:03:36.443
+corner to corner, and it never stays inside.
+
+58
+00:03:39.300 --> 00:03:43.204
+To stop a marble on a road, a slope is not
+enough. We need a valley.
+
+59
+00:03:44.163 --> 00:03:46.745
+A slope is a first power. A valley needs a
+square,
+
+60
+00:03:46.745 --> 00:03:49.216
+like a spring that pulls towards one point.
+
+61
+00:03:50.175 --> 00:03:53.313
+Our map has two directions, so we need two
+springs.
+
+62
+00:03:54.273 --> 00:03:57.095
+The square of the first quantity has degree
+eight. The
+
+63
+00:03:57.095 --> 00:03:59.593
+square of the second one has degree twelve.
+
+64
+00:04:00.553 --> 00:04:03.966
+With both springs, the marble stops wherever
+we like. On the
+
+65
+00:04:03.966 --> 00:04:07.061
+sphere there are 48 valleys, one in each
+triangle.
+
+66
+00:04:09.900 --> 00:04:14.547
+So every pattern has a price, the lowest
+degree that can hold a marble there.
+
+67
+00:04:15.506 --> 00:04:19.405
+One heavy family costs four. Three equal
+masses, again
+
+68
+00:04:19.405 --> 00:04:22.760
+four. Two equal masses and a zero cost six.
+
+69
+00:04:23.719 --> 00:04:26.475
+Two different masses and a zero cost eight,
+and so
+
+70
+00:04:26.475 --> 00:04:28.985
+do two equal masses with a different one.
+
+71
+00:04:29.944 --> 00:04:32.177
+Three different masses cost twelve. And this
+is
+
+72
+00:04:32.177 --> 00:04:34.042
+the pattern that we see in nature.
+
+73
+00:04:35.001 --> 00:04:39.920
+This list was found in 2001 by Vanderbilt and
+Cohen, who were studying crystals.
+
+74
+00:04:42.767 --> 00:04:46.023
+Why twelve? All the symmetric polynomials of
+the cube are
+
+75
+00:04:46.023 --> 00:04:49.300
+built from three blocks, of degree two, four
+and six.
+
+76
+00:04:50.259 --> 00:04:53.416
+The largest degree, six, is called the Coxeter
+number. A
+
+77
+00:04:53.416 --> 00:04:56.203
+spring on the last block costs twice as much.
+
+78
+00:04:57.163 --> 00:05:00.177
+The draft proves this rule for every finite
+kaleidoscope that
+
+79
+00:05:00.177 --> 00:05:03.442
+doesn't split. It's the price of breaking the
+whole symmetry.
+
+80
+00:05:04.401 --> 00:05:07.390
+For the tetrahedron the price is eight, for
+the cube it is
+
+81
+00:05:07.390 --> 00:05:09.958
+twelve, and for the icosahedron it is twenty.
+
+82
+00:05:10.918 --> 00:05:14.125
+The mirrors are essential. With rotations
+only, the
+
+83
+00:05:14.125 --> 00:05:16.954
+price goes down to six, nine and fifteen.
+
+84
+00:05:19.800 --> 00:05:23.292
+There is a tempting idea. In the simplest
+theories the potential
+
+85
+00:05:23.292 --> 00:05:26.542
+has degree four, and one heavy family is
+already there.
+
+86
+00:05:27.501 --> 00:05:31.585
+Perhaps small extra terms could give the two
+light families their small masses.
+
+87
+00:05:32.545 --> 00:05:35.420
+But the marble sits on four mirrors at once,
+and a small
+
+88
+00:05:35.420 --> 00:05:38.238
+symmetric change pulls it equally from both
+sides.
+
+89
+00:05:39.197 --> 00:05:42.534
+Here is the second mass, while the extra term
+grows. It
+
+90
+00:05:42.534 --> 00:05:45.879
+stays exactly zero, until the old valley gives
+way.
+
+91
+00:05:46.838 --> 00:05:49.874
+So a small mass is not a small correction. It
+needs a
+
+92
+00:05:49.874 --> 00:05:52.531
+fine balance between low and high degrees.
+
+93
+00:05:55.367 --> 00:05:58.560
+What do we know? The price list was known. The
+draft adds the
+
+94
+00:05:58.560 --> 00:06:01.899
+general rule, twice the Coxeter number, with a
+short proof.
+
+95
+00:06:02.858 --> 00:06:06.260
+Two things are assumed. Each mass is the size
+of one coordinate,
+
+96
+00:06:06.260 --> 00:06:09.540
+and the law respects the mirrors, not only the
+rotations.
+
+97
+00:06:10.499 --> 00:06:13.798
+And the masses are not predicted. At degree
+twelve there are
+
+98
+00:06:13.798 --> 00:06:16.797
+22 free numbers, and only three masses to
+explain.
+
+99
+00:06:19.633 --> 00:06:23.130
+So this is not a theory of the masses. It
+tells us how complicated
+
+100
+00:06:23.130 --> 00:06:26.294
+such a theory must be, if one marble does all
+the work.
+
+101
+00:06:27.253 --> 00:06:30.413
+To make one family heavy, a push is enough. To
+make all
+
+102
+00:06:30.413 --> 00:06:33.477
+three different, the landscape has to bend
+twice.

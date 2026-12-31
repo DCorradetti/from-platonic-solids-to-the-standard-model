@@ -1,0 +1,143 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.885
+Odd plus odd is even, and odd times odd is
+odd. So two
+
+2
+00:00:03.885 --> 00:00:06.844
+words are enough to make a small arithmetic.
+
+3
+00:00:07.194 --> 00:00:10.060
+A chessboard is its picture. One step is odd,
+so it
+
+4
+00:00:10.060 --> 00:00:12.508
+always changes the colour of the square.
+
+5
+00:00:12.858 --> 00:00:17.159
+Is there also an arithmetic with only four
+numbers? And what is its picture?
+
+6
+00:00:17.509 --> 00:00:21.833
+There is one, and its picture is a
+tetrahedron, with one number on each corner.
+
+7
+00:00:23.133 --> 00:00:26.831
+The four numbers are zero, one, omega and
+omega squared.
+
+8
+00:00:27.181 --> 00:00:30.426
+The sum has a simple rule. Each number plus
+itself is
+
+9
+00:00:30.426 --> 00:00:33.198
+zero, and one plus omega is omega squared.
+
+10
+00:00:33.548 --> 00:00:37.227
+Now add one to everybody. Zero and one change
+places, and so
+
+11
+00:00:37.227 --> 00:00:40.248
+do the other two. The solid makes half a turn.
+
+12
+00:00:40.598 --> 00:00:44.054
+Multiply by omega instead. Zero stays in its
+place, and the
+
+13
+00:00:44.054 --> 00:00:47.007
+other three go around. It is a third of a
+turn.
+
+14
+00:00:47.357 --> 00:00:50.209
+Combine sums and products in all the ways, and
+you get
+
+15
+00:00:50.209 --> 00:00:52.522
+the twelve rotations of the tetrahedron.
+
+16
+00:00:53.833 --> 00:00:56.336
+Let's paint a crystal with these numbers. We
+start
+
+17
+00:00:56.336 --> 00:00:58.538
+from zero, and look in three directions.
+
+18
+00:00:58.888 --> 00:01:01.718
+A step this way adds one, a step this way adds
+omega,
+
+19
+00:01:01.718 --> 00:01:04.001
+and a step this way adds omega squared.
+
+20
+00:01:04.351 --> 00:01:07.060
+Now the whole sheet is painted, and two
+neighbours are
+
+21
+00:01:07.060 --> 00:01:09.368
+never equal, because a step is never zero.
+
+22
+00:01:09.718 --> 00:01:12.043
+This sheet is a slice of a crystal in four
+
+23
+00:01:12.043 --> 00:01:14.844
+dimensions, where each point has 24
+neighbours.
+
+24
+00:01:15.194 --> 00:01:18.611
+Eight steps add one, eight add omega, and
+eight add omega
+
+25
+00:01:18.611 --> 00:01:21.568
+squared. It is a chessboard with four colours.
+
+26
+00:01:22.867 --> 00:01:25.947
+Now the edges. A tetrahedron has six of them.
+Let's add
+
+27
+00:01:25.947 --> 00:01:28.443
+the two numbers at the ends of each edge.
+
+28
+00:01:28.793 --> 00:01:31.872
+Zero plus one is one. Omega plus omega squared
+is
+
+29
+00:01:31.872 --> 00:01:34.773
+also one. Opposite edges have the same sum.
+
+30
+00:01:36.067 --> 00:01:39.083
+Two numbers paint a chessboard. Four numbers,
+with a few
+
+31
+00:01:39.083 --> 00:01:41.707
+assumptions, lead to the group of the forces.

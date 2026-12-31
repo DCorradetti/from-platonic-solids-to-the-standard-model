@@ -1,0 +1,456 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.348
+In 2015 we heard two black holes merge. Three
+times the
+
+2
+00:00:04.348 --> 00:00:07.168
+mass of the Sun left as waves of gravity.
+
+3
+00:00:08.368 --> 00:00:13.692
+So a wave of gravity carries energy. But
+energy is also a source of gravity.
+
+4
+00:00:14.892 --> 00:00:18.126
+Then the wave must act on itself, and this
+changes the wave.
+
+5
+00:00:19.326 --> 00:00:21.205
+How many laws can do this without a
+
+6
+00:00:21.205 --> 00:00:23.924
+contradiction? We follow a recent draft paper.
+
+7
+00:00:32.867 --> 00:00:36.133
+Start with weak waves. They meet, they add up,
+and each
+
+8
+00:00:36.133 --> 00:00:38.877
+one goes on as if the other did not exist.
+
+9
+00:00:40.077 --> 00:00:44.010
+This law is called linear gravity. In an
+earlier draft it was chosen
+
+10
+00:00:44.010 --> 00:00:47.384
+by the symmetry of a regular solid in four
+dimensions.
+
+11
+00:00:48.584 --> 00:00:51.321
+But real waves of gravity feel each other. We
+need the
+
+12
+00:00:51.321 --> 00:00:53.852
+next term of the law, where waves meet waves.
+
+13
+00:00:55.052 --> 00:00:57.507
+We hoped that the solid would choose this term
+
+14
+00:00:57.507 --> 00:00:59.891
+too. It turns out that nobody is needed.
+
+15
+00:01:03.033 --> 00:01:06.106
+The argument starts from one assumption.
+Coordinates are only
+
+16
+00:01:06.106 --> 00:01:09.177
+names, and we may rename the points of space
+as we like.
+
+17
+00:01:10.377 --> 00:01:13.101
+When the names move, the numbers that describe
+a
+
+18
+00:01:13.101 --> 00:01:15.507
+wave change. The wave itself does not.
+
+19
+00:01:16.707 --> 00:01:19.703
+It is like the map of a city. With another
+grid every address
+
+20
+00:01:19.703 --> 00:01:22.261
+changes, and the streets remain where they
+are.
+
+21
+00:01:23.461 --> 00:01:28.181
+A good law cannot notice the renaming.
+Physicists call this a gauge symmetry.
+
+22
+00:01:31.233 --> 00:01:34.190
+Take a flat and empty sheet with a square
+grid, and move
+
+23
+00:01:34.190 --> 00:01:36.657
+its points a little. Here is a first move.
+
+24
+00:01:37.857 --> 00:01:39.931
+Each point goes up by its distance to the
+
+25
+00:01:39.931 --> 00:01:42.154
+right, and it goes right by its height.
+
+26
+00:01:43.354 --> 00:01:46.294
+Add the two slopes. One plus one is two. The
+squares
+
+27
+00:01:46.294 --> 00:01:49.032
+are deformed, and linear gravity takes note.
+
+28
+00:01:50.232 --> 00:01:53.147
+In the second move the points still go up on
+the right, but
+
+29
+00:01:53.147 --> 00:01:55.966
+they go left when they are high. It is a small
+turn.
+
+30
+00:01:57.166 --> 00:02:00.056
+Now one minus one is zero. No length has
+changed,
+
+31
+00:02:00.056 --> 00:02:02.725
+and linear gravity takes note of nothing.
+
+32
+00:02:03.925 --> 00:02:06.513
+In an empty linear world this rotation does
+nothing
+
+33
+00:02:06.513 --> 00:02:08.640
+at all. Let us say that it is asleep.
+
+34
+00:02:11.800 --> 00:02:15.181
+Now let gravity act on itself. The renamings
+are no longer added
+
+35
+00:02:15.181 --> 00:02:18.496
+like numbers. They become movements, and the
+order counts.
+
+36
+00:02:19.696 --> 00:02:22.120
+Take a step to the right, and then a quarter
+
+37
+00:02:22.120 --> 00:02:24.464
+turn around the centre. You end above.
+
+38
+00:02:25.664 --> 00:02:29.654
+Take the quarter turn first, and then the
+step. You end on the right.
+
+39
+00:02:30.854 --> 00:02:33.772
+The draft looks at every possible rule to
+combine such
+
+40
+00:02:33.772 --> 00:02:36.941
+movements. Only this one survives, up to its
+strength.
+
+41
+00:02:40.000 --> 00:02:42.428
+Here is a wave on our sheet. Let us turn the
+
+42
+00:02:42.428 --> 00:02:44.719
+names of the points by a small angle.
+
+43
+00:02:45.919 --> 00:02:50.293
+In the linear world the wave stays as it is,
+because the rotation is asleep.
+
+44
+00:02:51.493 --> 00:02:54.349
+But when gravity acts on itself, the same
+rotation
+
+45
+00:02:54.349 --> 00:02:56.940
+wakes up. It takes the wave and turns it.
+
+46
+00:02:58.140 --> 00:03:00.944
+It is still only a renaming, and the law
+cannot notice
+
+47
+00:03:00.944 --> 00:03:03.582
+it. So the turned wave must obey the same law.
+
+48
+00:03:04.782 --> 00:03:08.324
+Turn again, and again. No direction is
+special. The law
+
+49
+00:03:08.324 --> 00:03:11.343
+must be round, and nobody had asked for it.
+
+50
+00:03:14.500 --> 00:03:17.498
+Let us see what this forbids. On a square
+lattice,
+
+51
+00:03:17.498 --> 00:03:20.327
+short waves run faster along the diagonals.
+
+52
+00:03:21.527 --> 00:03:24.616
+This is the computed front for waves of four
+steps.
+
+53
+00:03:24.616 --> 00:03:27.350
+It looks like a square with soft corners.
+
+54
+00:03:28.550 --> 00:03:30.980
+Linear gravity accepts this shape. But turn it
+a
+
+55
+00:03:30.980 --> 00:03:33.103
+little, and it no longer fits itself.
+
+56
+00:03:34.303 --> 00:03:37.301
+Only a circle fits itself after every turn. So
+when the
+
+57
+00:03:37.301 --> 00:03:40.169
+wave acts on itself, the front must be a
+circle.
+
+58
+00:03:43.333 --> 00:03:46.477
+What if the linear law starts with a stretched
+ruler? In four
+
+59
+00:03:46.477 --> 00:03:50.128
+dimensions it hides ten numbers, and they draw
+a stretched sphere.
+
+60
+00:03:51.328 --> 00:03:55.369
+Then the turns run along the ellipse, and they
+carry it onto itself.
+
+61
+00:03:56.569 --> 00:03:59.523
+Change the units along the axes, and the
+ellipse is a
+
+62
+00:03:59.523 --> 00:04:02.281
+circle again. The stretching was only a name.
+
+63
+00:04:03.481 --> 00:04:06.328
+And if one direction is time, the same turns
+become
+
+64
+00:04:06.328 --> 00:04:08.979
+the changes of speed of special relativity.
+
+65
+00:04:12.033 --> 00:04:15.750
+All this can be checked without any idea.
+Write every possible
+
+66
+00:04:15.750 --> 00:04:19.058
+first interaction, and assume no symmetry of
+space.
+
+67
+00:04:20.258 --> 00:04:24.653
+In four dimensions there are 6220 independent
+terms.
+
+68
+00:04:25.853 --> 00:04:29.072
+A computer looks for the combinations that
+respect the
+
+69
+00:04:29.072 --> 00:04:31.707
+renaming. 551 independent ones are left.
+
+70
+00:04:32.907 --> 00:04:36.087
+550 of them are the linear law in disguise.
+Only
+
+71
+00:04:36.087 --> 00:04:38.590
+the name of the field has changed.
+
+72
+00:04:39.790 --> 00:04:44.326
+One is left. It is the first interaction of
+Einstein's general relativity.
+
+73
+00:04:47.467 --> 00:04:51.254
+Then the interaction acts on itself again, and
+the next terms come.
+
+74
+00:04:51.254 --> 00:04:54.839
+The draft follows them all, with one more
+usual hypothesis.
+
+75
+00:04:56.039 --> 00:04:59.525
+At every step there is no new choice. The
+whole sum is Einstein's
+
+76
+00:04:59.525 --> 00:05:02.617
+theory, where gravity is the shape of space
+and time.
+
+77
+00:05:05.767 --> 00:05:10.558
+For our solid there is a price. In the linear
+world it can leave small traces.
+
+78
+00:05:11.758 --> 00:05:14.259
+With the 24-cell, two waves that vibrate in
+
+79
+00:05:14.259 --> 00:05:17.126
+different ways could run at different speeds.
+
+80
+00:05:18.326 --> 00:05:22.170
+If gravity acts on itself, is alone, and has
+the exact symmetry,
+
+81
+00:05:22.170 --> 00:05:25.543
+these traces are forbidden, at least at first
+order.
+
+82
+00:05:26.743 --> 00:05:29.441
+A space that moves cannot have fixed axes. So
+the
+
+83
+00:05:29.441 --> 00:05:32.004
+waves of gravity cannot show us the solid.
+
+84
+00:05:33.204 --> 00:05:36.274
+If we saw such a trace one day, the symmetry
+would be only
+
+85
+00:05:36.274 --> 00:05:39.224
+approximate, or another field would carry the
+axes.
+
+86
+00:05:42.367 --> 00:05:44.879
+And matter? Take a simple field without spin,
+and
+
+87
+00:05:44.879 --> 00:05:47.025
+let it start with a speed of its own.
+
+88
+00:05:48.225 --> 00:05:51.632
+If this field feels gravity, its movements
+must fit those
+
+89
+00:05:51.632 --> 00:05:54.751
+of gravity. Then the two cones must be the
+same.
+
+90
+00:05:57.800 --> 00:06:01.220
+Since the 1970s it is known that gravity
+acting on itself
+
+91
+00:06:01.220 --> 00:06:04.590
+leads to Einstein, if special relativity is
+assumed.
+
+92
+00:06:05.790 --> 00:06:08.866
+The draft assumes no rotation, and it finds
+the rotations at
+
+93
+00:06:08.866 --> 00:06:11.474
+the end. The terms were counted by a computer.
+
+94
+00:06:12.674 --> 00:06:15.979
+The gauge symmetry is assumed, and we do not
+know its origin. The
+
+95
+00:06:15.979 --> 00:06:19.382
+strength of gravity and the cosmological
+constant remain free.
+
+96
+00:06:22.533 --> 00:06:26.675
+We looked for a solid that could make gravity
+round. Gravity does it alone.
+
+97
+00:06:27.875 --> 00:06:30.246
+It is enough that a wave feels its own weight,
+
+98
+00:06:30.246 --> 00:06:32.248
+and every direction becomes equal.

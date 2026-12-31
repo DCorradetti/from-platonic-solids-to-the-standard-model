@@ -1,0 +1,502 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.285
+Odd plus odd is even, and odd times odd is
+odd. So two
+
+2
+00:00:04.285 --> 00:00:07.294
+words are enough to make a small arithmetic.
+
+3
+00:00:08.146 --> 00:00:11.012
+A chessboard is its picture. One step is odd,
+so it
+
+4
+00:00:11.012 --> 00:00:13.510
+always changes the colour of the square.
+
+5
+00:00:14.363 --> 00:00:18.714
+Is there also an arithmetic with only four
+numbers? And what is its picture?
+
+6
+00:00:19.566 --> 00:00:23.940
+There is one, and its picture is a
+tetrahedron, with one number on each corner.
+
+7
+00:00:24.792 --> 00:00:27.201
+Its six edges lead to two numbers that belong
+to
+
+8
+00:00:27.201 --> 00:00:29.257
+the forces of nature, three and two.
+
+9
+00:00:38.000 --> 00:00:40.938
+We follow a recent draft paper. The four
+numbers
+
+10
+00:00:40.938 --> 00:00:43.575
+are zero, one, omega and omega squared.
+
+11
+00:00:44.427 --> 00:00:47.673
+The sum has a simple rule. Each number plus
+itself is
+
+12
+00:00:47.673 --> 00:00:50.494
+zero, and one plus omega is omega squared.
+
+13
+00:00:51.346 --> 00:00:55.026
+Now add one to everybody. Zero and one change
+places, and so
+
+14
+00:00:55.026 --> 00:00:58.097
+do the other two. The solid makes half a turn.
+
+15
+00:00:58.950 --> 00:01:02.405
+Multiply by omega instead. Zero stays in its
+place, and the
+
+16
+00:01:02.405 --> 00:01:05.408
+other three go around. It is a third of a
+turn.
+
+17
+00:01:06.261 --> 00:01:09.113
+Combine sums and products in all the ways, and
+you get
+
+18
+00:01:09.113 --> 00:01:11.475
+the twelve rotations of the tetrahedron.
+
+19
+00:01:14.233 --> 00:01:16.736
+Let's paint a crystal with these numbers. We
+start
+
+20
+00:01:16.736 --> 00:01:18.988
+from zero, and look in three directions.
+
+21
+00:01:19.840 --> 00:01:22.670
+A step this way adds one, a step this way adds
+omega,
+
+22
+00:01:22.670 --> 00:01:25.003
+and a step this way adds omega squared.
+
+23
+00:01:25.855 --> 00:01:28.565
+Now the whole sheet is painted, and two
+neighbours are
+
+24
+00:01:28.565 --> 00:01:30.922
+never equal, because a step is never zero.
+
+25
+00:01:31.775 --> 00:01:34.099
+This sheet is a slice of a crystal in four
+
+26
+00:01:34.099 --> 00:01:36.951
+dimensions, where each point has 24
+neighbours.
+
+27
+00:01:37.803 --> 00:01:41.220
+Eight steps add one, eight add omega, and
+eight add omega
+
+28
+00:01:41.220 --> 00:01:44.227
+squared. It is a chessboard with four colours.
+
+29
+00:01:45.079 --> 00:01:47.744
+The draft proves that no other arithmetic fits
+this
+
+30
+00:01:47.744 --> 00:01:50.658
+crystal, if the order of a product must not
+matter.
+
+31
+00:01:53.400 --> 00:01:56.480
+Now the edges. A tetrahedron has six of them.
+Let's add
+
+32
+00:01:56.480 --> 00:01:59.027
+the two numbers at the ends of each edge.
+
+33
+00:01:59.879 --> 00:02:02.958
+Zero plus one is one. Omega plus omega squared
+is
+
+34
+00:02:02.958 --> 00:02:05.909
+also one. Opposite edges have the same sum.
+
+35
+00:02:08.667 --> 00:02:11.555
+Now we write patterns on the edges, and we let
+the
+
+36
+00:02:11.555 --> 00:02:14.058
+arithmetic choose them. First, the sum.
+
+37
+00:02:14.910 --> 00:02:17.614
+Give a sign to each number, so that when two
+numbers
+
+38
+00:02:17.614 --> 00:02:19.841
+are added, their signs are multiplied.
+
+39
+00:02:20.693 --> 00:02:23.722
+Apart from all plus, there are only three
+ways.
+
+40
+00:02:23.722 --> 00:02:26.292
+Each one has two plus and two minus.
+
+41
+00:02:27.145 --> 00:02:30.377
+On the edges, each way lights one edge with a
+plus, and the
+
+42
+00:02:30.377 --> 00:02:33.913
+opposite edge with a minus. So the sum gives
+three patterns.
+
+43
+00:02:36.667 --> 00:02:40.137
+Then, the product. Put one, omega and omega
+squared on
+
+44
+00:02:40.137 --> 00:02:43.151
+a clock, a third of a turn from each other.
+
+45
+00:02:44.003 --> 00:02:47.469
+When two numbers are multiplied, their angles
+are added. The
+
+46
+00:02:47.469 --> 00:02:50.492
+clock can go in two ways, forwards or
+backwards.
+
+47
+00:02:51.344 --> 00:02:54.469
+Each edge takes the hand of its own sum, so
+opposite
+
+48
+00:02:54.469 --> 00:02:57.604
+edges are equal. The product gives two
+patterns.
+
+49
+00:02:58.456 --> 00:03:02.039
+Three, two, and the constant pattern make six,
+as many as the
+
+50
+00:03:02.039 --> 00:03:05.226
+edges. The two counts agree only for four
+numbers.
+
+51
+00:03:06.078 --> 00:03:08.660
+In the draft, the three patterns are the
+colours of the
+
+52
+00:03:08.660 --> 00:03:11.304
+strong force, and the two belong to the weak
+force.
+
+53
+00:03:14.067 --> 00:03:18.488
+But why should three and two stay together?
+The answer comes from another solid.
+
+54
+00:03:19.340 --> 00:03:22.332
+In our arithmetic we can also divide. Only one
+over zero is
+
+55
+00:03:22.332 --> 00:03:25.371
+missing, so we add a fifth point, and call it
+infinity.
+
+56
+00:03:28.133 --> 00:03:30.857
+These five points have a classical picture.
+They
+
+57
+00:03:30.857 --> 00:03:33.434
+are the five cubes inside a dodecahedron.
+
+58
+00:03:34.286 --> 00:03:37.590
+Turn the dodecahedron, and the cubes change
+places. For this
+
+59
+00:03:37.590 --> 00:03:40.428
+solid, our five patterns are one single
+object.
+
+60
+00:03:41.281 --> 00:03:43.986
+Now choose one cube, and call it infinity. Its
+
+61
+00:03:43.986 --> 00:03:46.353
+four diagonals are our four numbers.
+
+62
+00:03:47.205 --> 00:03:49.905
+The other twelve corners are the six edges of
+the
+
+63
+00:03:49.905 --> 00:03:53.075
+tetrahedron. Each edge is a pair of opposite
+corners.
+
+64
+00:03:53.927 --> 00:03:57.304
+With one cube chosen, five splits into three
+plus two.
+
+65
+00:03:57.304 --> 00:04:00.305
+Robert Wilson described this choice in 2021.
+
+66
+00:04:03.067 --> 00:04:05.719
+Atoms do the same. When an atom is alone, five
+
+67
+00:04:05.719 --> 00:04:08.102
+of its orbitals have the same energy.
+
+68
+00:04:08.954 --> 00:04:12.095
+Put it in a cube of other atoms. The
+directions are no
+
+69
+00:04:12.095 --> 00:04:14.962
+longer equal, and five becomes three and two.
+
+70
+00:04:15.815 --> 00:04:18.769
+The strong and the weak force share the number
+five in the
+
+71
+00:04:18.769 --> 00:04:21.362
+same way. But our crystal knows only the cube.
+
+72
+00:04:24.100 --> 00:04:27.222
+Now let's move. Exchange the two ends of an
+edge, as in
+
+73
+00:04:27.222 --> 00:04:29.856
+a mirror, and look at the five directions.
+
+74
+00:04:30.708 --> 00:04:33.329
+Two of them are reversed, one among the three
+and
+
+75
+00:04:33.329 --> 00:04:35.772
+one among the two. The others don't move.
+
+76
+00:04:36.624 --> 00:04:39.053
+Is there a smooth road from doing nothing to
+this
+
+77
+00:04:39.053 --> 00:04:41.831
+exchange, if we respect the rotations of the
+solid?
+
+78
+00:04:44.567 --> 00:04:47.549
+It depends on a question. Seen from its other
+end, is an
+
+79
+00:04:47.549 --> 00:04:50.249
+edge the same edge, or does it carry an arrow?
+
+80
+00:04:51.101 --> 00:04:53.910
+With an arrow, real numbers are enough. The
+two reversed
+
+81
+00:04:53.910 --> 00:04:56.919
+directions make a plane, and we turn it by
+half a turn.
+
+82
+00:04:57.771 --> 00:05:01.170
+But these roads mix the three with the two.
+They give the
+
+83
+00:05:01.170 --> 00:05:04.699
+rotations in five dimensions, and not the
+known forces.
+
+84
+00:05:07.433 --> 00:05:10.590
+Without an arrow, the two directions can't
+mix. Each
+
+85
+00:05:10.590 --> 00:05:13.450
+one goes alone, from plus one to minus one.
+
+86
+00:05:14.302 --> 00:05:17.547
+Real numbers of size one have nothing in
+between. Complex
+
+87
+00:05:17.547 --> 00:05:20.587
+numbers have a circle, and half a turn is
+enough.
+
+88
+00:05:21.439 --> 00:05:24.202
+The shortest roads are four. If we also ask to
+keep the
+
+89
+00:05:24.202 --> 00:05:27.115
+volume, two remain, and there the turns are
+opposite.
+
+90
+00:05:29.867 --> 00:05:32.805
+Now use the roads of all six edges, one after
+the
+
+91
+00:05:32.805 --> 00:05:35.814
+other. How many independent motions do we get?
+
+92
+00:05:36.666 --> 00:05:39.928
+Twelve. Eight move the three, three move the
+two, and one
+
+93
+00:05:39.928 --> 00:05:43.040
+moves both. This is the group of the known
+forces.
+
+94
+00:05:43.893 --> 00:05:47.164
+And with five equal cubes, no shortest road of
+this kind
+
+95
+00:05:47.164 --> 00:05:49.868
+keeps the volume. One cube must be chosen.
+
+96
+00:05:52.633 --> 00:05:55.832
+The draft proves that this commutative
+arithmetic is the only
+
+97
+00:05:55.832 --> 00:05:58.809
+one, and finds the groups of the two kinds of
+roads.
+
+98
+00:05:59.661 --> 00:06:02.284
+The field with four elements, the five cubes
+and the
+
+99
+00:06:02.284 --> 00:06:05.005
+splitting of five were known from the
+literature.
+
+100
+00:06:05.857 --> 00:06:08.718
+It is assumed that matter lives on the edges,
+and that the
+
+101
+00:06:08.718 --> 00:06:11.533
+roads are smooth, have no arrow and keep the
+volume.
+
+102
+00:06:12.386 --> 00:06:15.553
+Why matter should live on the edges is open.
+So are the
+
+103
+00:06:15.553 --> 00:06:18.682
+masses, and the difference between left and
+right.
+
+104
+00:06:21.433 --> 00:06:24.450
+Four numbers on four corners. The sum sees
+three
+
+105
+00:06:24.450 --> 00:06:27.025
+directions, and the product sees two.
+
+106
+00:06:27.877 --> 00:06:30.893
+Two numbers paint a chessboard. Four numbers,
+with a few
+
+107
+00:06:30.893 --> 00:06:33.567
+assumptions, lead to the group of the forces.

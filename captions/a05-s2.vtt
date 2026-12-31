@@ -1,0 +1,133 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.490
+Inside a cube, take all the arrows that lean
+forty-five degrees from the long
+
+2
+00:00:04.490 --> 00:00:08.940
+diagonal. They form a cone. Does an arrow with
+whole number coordinates lie on it?
+
+3
+00:00:09.290 --> 00:00:12.399
+Take one, one and eight. The sum of the
+squares is
+
+4
+00:00:12.399 --> 00:00:16.144
+sixty-six. The sum is ten, and its square is
+one hundred.
+
+5
+00:00:16.494 --> 00:00:21.229
+Sixty-six hundredths is very close to two
+thirds, but it is not two thirds.
+
+6
+00:00:21.579 --> 00:00:24.175
+Larger numbers come closer and closer. Does
+one
+
+7
+00:00:24.175 --> 00:00:26.474
+of them ever land exactly on the cone?
+
+8
+00:00:27.767 --> 00:00:31.726
+Never. And the proof needs only remainders
+after division by three.
+
+9
+00:00:32.076 --> 00:00:35.980
+Build the arrow from three steps at right
+angles. Take x steps
+
+10
+00:00:35.980 --> 00:00:39.265
+along the diagonal, then y and z steps across
+it.
+
+11
+00:00:39.615 --> 00:00:42.542
+The two parts have equal length when three x
+squared
+
+12
+00:00:42.542 --> 00:00:44.994
+equals two y squared plus six z squared.
+
+13
+00:00:45.344 --> 00:00:48.990
+Suppose a whole number arrow does this. After
+rescaling, x,
+
+14
+00:00:48.990 --> 00:00:52.156
+y and z are whole numbers with no common
+factor.
+
+15
+00:00:53.467 --> 00:00:56.442
+Two of the terms are multiples of three, so
+the other
+
+16
+00:00:56.442 --> 00:00:59.000
+one is too. This forces three to divide y.
+
+17
+00:00:59.350 --> 00:01:02.125
+Write y as three times w, divide everything by
+
+18
+00:01:02.125 --> 00:01:04.798
+three, and this simpler equation is left.
+
+19
+00:01:05.148 --> 00:01:07.955
+Now arrange some squares in rows of three.
+What
+
+20
+00:01:07.955 --> 00:01:10.423
+remains is zero or one, and never two.
+
+21
+00:01:10.773 --> 00:01:15.573
+So x squared leaves zero or one. But twice z
+squared leaves zero or two.
+
+22
+00:01:15.923 --> 00:01:20.024
+They can agree only at zero, and then x and z
+are multiples of three as well.
+
+23
+00:01:20.374 --> 00:01:23.204
+But we had removed every common factor. This
+is a
+
+24
+00:01:23.204 --> 00:01:25.772
+contradiction, so there is no such arrow.
+
+25
+00:01:27.067 --> 00:01:29.631
+The cone slips through the infinite cubic
+grid, and
+
+26
+00:01:29.631 --> 00:01:31.943
+touches no point of it except its own tip.
+
+27
+00:01:32.293 --> 00:01:35.651
+A recent draft paper cares about this cone,
+because a strange formula
+
+28
+00:01:35.651 --> 00:01:38.771
+puts the masses of the electron, the muon and
+the tau on it.

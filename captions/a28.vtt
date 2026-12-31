@@ -1,0 +1,495 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.422
+Sixteen real numbers can become eight complex
+ones. It sounds
+
+2
+00:00:04.422 --> 00:00:07.905
+like a change of notation, but there is a
+choice inside.
+
+3
+00:00:08.903 --> 00:00:12.405
+Put the numbers in pairs. Each pair is a point
+on a clock
+
+4
+00:00:12.405 --> 00:00:15.420
+face, and multiplying by i is a quarter turn.
+
+5
+00:00:16.418 --> 00:00:19.155
+But which way does each clock turn? For quarks
+and
+
+6
+00:00:19.155 --> 00:00:21.486
+leptons, there are two honest answers.
+
+7
+00:00:22.484 --> 00:00:25.221
+The first gives matter that balances its
+books, but
+
+8
+00:00:25.221 --> 00:00:27.671
+it leaves too much freedom to the forces.
+
+9
+00:00:28.670 --> 00:00:31.658
+The second gives exactly the known forces, but
+its
+
+10
+00:00:31.658 --> 00:00:34.658
+books don't balance. Why do we never get both?
+
+11
+00:00:43.400 --> 00:00:45.923
+A recent draft paper looks for the reason.
+Matter
+
+12
+00:00:45.923 --> 00:00:48.541
+lives here in a space with sixteen dimensions.
+
+13
+00:00:49.540 --> 00:00:53.003
+Under the known forces, this space splits in
+two parts. Twelve
+
+14
+00:00:53.003 --> 00:00:55.990
+numbers for the quarks, and four for the
+leptons.
+
+15
+00:00:56.988 --> 00:01:00.572
+So there are six clocks for the quarks, in
+three colours and
+
+16
+00:01:00.572 --> 00:01:03.808
+two weak versions, and two clocks for the
+leptons.
+
+17
+00:01:04.807 --> 00:01:08.286
+The forces mix the quarks among themselves, so
+their six clocks
+
+18
+00:01:08.286 --> 00:01:11.684
+must turn together. The same is true for the
+two leptons.
+
+19
+00:01:12.683 --> 00:01:16.004
+Only one question remains. Do the lepton
+clocks turn
+
+20
+00:01:16.004 --> 00:01:18.745
+with the quark clocks, or against them?
+
+21
+00:01:21.500 --> 00:01:24.415
+Every particle has a hypercharge. It says how
+fast a
+
+22
+00:01:24.415 --> 00:01:27.188
+certain force turns its clock, and which way.
+
+23
+00:01:28.186 --> 00:01:31.681
+When the clocks agree, each colour has one
+sixth, and the
+
+24
+00:01:31.681 --> 00:01:34.567
+lepton has minus one half. The sum is zero.
+
+25
+00:01:35.565 --> 00:01:38.480
+This sum must vanish, or the quantum theory is
+not
+
+26
+00:01:38.480 --> 00:01:41.703
+consistent. Physicists call the failure an
+anomaly.
+
+27
+00:01:42.701 --> 00:01:45.505
+Now reverse the lepton clock. The motion is
+the same,
+
+28
+00:01:45.505 --> 00:01:48.188
+but on a reversed clock we read plus one half.
+
+29
+00:01:49.187 --> 00:01:51.674
+The sum is now one. The lepton has become an
+
+30
+00:01:51.674 --> 00:01:54.184
+antilepton, and the books don't balance.
+
+31
+00:01:56.933 --> 00:01:59.494
+Is the first choice better, then? Let's look
+at the
+
+32
+00:01:59.494 --> 00:02:02.355
+forces, and put the matter on the corners of a
+cube.
+
+33
+00:02:03.353 --> 00:02:06.639
+In the first choice, the three colours and the
+lepton make a
+
+34
+00:02:06.639 --> 00:02:09.519
+tetrahedron. The lepton is like a fourth
+colour.
+
+35
+00:02:10.517 --> 00:02:13.362
+But the corners of a tetrahedron are all
+alike. Turn it,
+
+36
+00:02:13.362 --> 00:02:15.745
+and a quark takes the place of the lepton.
+
+37
+00:02:16.744 --> 00:02:20.393
+So these clocks also accept forces that mix
+the two. The symmetry has
+
+38
+00:02:20.393 --> 00:02:23.763
+eighteen dimensions, and the known forces have
+only twelve.
+
+39
+00:02:24.762 --> 00:02:27.583
+In the second choice, the lepton jumps to the
+other end
+
+40
+00:02:27.583 --> 00:02:29.988
+of the diagonal, next to all three quarks.
+
+41
+00:02:30.986 --> 00:02:34.243
+Now only the three colours can be exchanged.
+The symmetry
+
+42
+00:02:34.243 --> 00:02:37.235
+has twelve dimensions, exactly the known
+forces.
+
+43
+00:02:40.000 --> 00:02:42.855
+Two choices, and each has one virtue and one
+
+44
+00:02:42.855 --> 00:02:46.024
+defect. Is it bad luck, or is there a reason?
+
+45
+00:02:47.022 --> 00:02:50.137
+A quarter turn of all the clocks is a single
+matrix, and a
+
+46
+00:02:50.137 --> 00:02:53.125
+matrix like this has only two kinds of
+ingredients.
+
+47
+00:02:54.123 --> 00:02:57.973
+36 come from rotations in nine dimensions. The
+other 84 use
+
+48
+00:02:57.973 --> 00:03:01.225
+three directions at a time, and see no charge.
+
+49
+00:03:02.223 --> 00:03:05.115
+So we can draw each choice as an arrow.
+Upwards we put
+
+50
+00:03:05.115 --> 00:03:07.829
+the second kind, and sideways the hypercharge.
+
+51
+00:03:08.827 --> 00:03:13.264
+The first choice points straight up. The
+second one leans, by 60 degrees.
+
+52
+00:03:14.263 --> 00:03:17.400
+Now let some light fall from above. The shadow
+on the ground
+
+53
+00:03:17.400 --> 00:03:20.160
+is the sum of the charges, that is, the
+anomaly.
+
+54
+00:03:21.158 --> 00:03:24.485
+The first arrow has no shadow, and its books
+balance. The
+
+55
+00:03:24.485 --> 00:03:27.304
+second has a shadow, and the anomaly is one.
+
+56
+00:03:30.067 --> 00:03:33.348
+But the same lean also cuts the forces. What
+respects the
+
+57
+00:03:33.348 --> 00:03:36.706
+second arrow must respect its shadow, the
+hypercharge.
+
+58
+00:03:37.705 --> 00:03:40.916
+And the hypercharge puts the lepton on a
+different level from
+
+59
+00:03:40.916 --> 00:03:43.957
+the quarks. Four equal corners become three
+plus one.
+
+60
+00:03:44.955 --> 00:03:47.597
+Without the lean, nothing in the arrow marks
+the
+
+61
+00:03:47.597 --> 00:03:49.773
+hypercharge, and the freedom grows.
+
+62
+00:03:50.771 --> 00:03:53.427
+So the two virtues are opposite answers to the
+
+63
+00:03:53.427 --> 00:03:55.698
+same question. Does the arrow lean?
+
+64
+00:03:58.433 --> 00:04:01.304
+Yet nature balances its books. What is missing
+here?
+
+65
+00:04:01.304 --> 00:04:04.038
+The particles that don't feel the weak force.
+
+66
+00:04:05.036 --> 00:04:08.328
+They can't save the second choice. The sum
+that fails counts only
+
+67
+00:04:08.328 --> 00:04:11.262
+the weak pairs, and the new particles don't
+enter it.
+
+68
+00:04:12.260 --> 00:04:15.809
+In the first choice that sum is fine, but
+another one
+
+69
+00:04:15.809 --> 00:04:19.540
+fails. In sixths, the cubes of the charges
+give −48.
+
+70
+00:04:20.538 --> 00:04:23.870
+Add the two missing quarks, in three colours,
+and the
+
+71
+00:04:23.870 --> 00:04:27.075
+electron. They give +48, and the books
+balance.
+
+72
+00:04:28.074 --> 00:04:31.671
+And the extra freedom? With four equal
+colours, the matter counts
+
+73
+00:04:31.671 --> 00:04:35.020
+two, and all that we can add counts a multiple
+of eight.
+
+74
+00:04:36.019 --> 00:04:39.676
+Two plus a multiple of eight is never zero.
+So, if the known
+
+75
+00:04:39.676 --> 00:04:43.401
+forces are given, the anomaly forbids us to
+enlarge them.
+
+76
+00:04:44.399 --> 00:04:47.827
+If they are not given, it doesn't select them.
+Another group,
+
+77
+00:04:47.827 --> 00:04:50.886
+with thirteen dimensions, also balances its
+books.
+
+78
+00:04:53.633 --> 00:04:56.517
+The two choices are also hidden in the
+octonions. They are
+
+79
+00:04:56.517 --> 00:04:59.501
+numbers with eight components, where the order
+matters.
+
+80
+00:05:00.499 --> 00:05:03.585
+Multiply one by i, from the left or from the
+right. The result
+
+81
+00:05:03.585 --> 00:05:06.274
+is the same, and this is the plane of the
+lepton.
+
+82
+00:05:07.273 --> 00:05:10.572
+But i times j is k, and j times i is minus k.
+On the
+
+83
+00:05:10.572 --> 00:05:13.677
+quarks, left and right turn in opposite ways.
+
+84
+00:05:14.675 --> 00:05:17.782
+So our two choices are the left and the right
+hand of one
+
+85
+00:05:17.782 --> 00:05:20.865
+product. Krasnov found the groups that respect
+them.
+
+86
+00:05:23.600 --> 00:05:26.930
+Okubo found another product in eight
+dimensions. It has no unit, and
+
+87
+00:05:26.930 --> 00:05:29.971
+it can be made from the octonions with a
+hidden rotation.
+
+88
+00:05:30.969 --> 00:05:34.885
+This rotation turns one colour by a third,
+another one backwards, and
+
+89
+00:05:34.885 --> 00:05:38.313
+leaves the lepton still. After three steps, we
+are back.
+
+90
+00:05:39.311 --> 00:05:41.949
+Can it choose between our two clocks? The
+honest
+
+91
+00:05:41.949 --> 00:05:44.782
+answer is no, because it respects both of
+them.
+
+92
+00:05:45.781 --> 00:05:49.425
+It shows something else. In the geometry of
+this product, a third of a
+
+93
+00:05:49.425 --> 00:05:52.746
+turn for all colours becomes a cycle of three
+equal blocks.
+
+94
+00:05:55.500 --> 00:05:57.994
+The two kinds of ingredients, the groups and
+the
+
+95
+00:05:57.994 --> 00:06:00.686
+product of Okubo are known from the
+literature.
+
+96
+00:06:01.684 --> 00:06:04.729
+The draft proves that the lean is the anomaly,
+and that
+
+97
+00:06:04.729 --> 00:06:07.525
+the known forces, if given, can't be enlarged.
+
+98
+00:06:08.523 --> 00:06:11.161
+It assumes this space of sixteen dimensions,
+and
+
+99
+00:06:11.161 --> 00:06:13.609
+the missing particles are added by hand.
+
+100
+00:06:14.607 --> 00:06:17.392
+Where they come from, why there are three
+families,
+
+101
+00:06:17.392 --> 00:06:19.826
+and how all this moves in time are open.
+
+102
+00:06:22.567 --> 00:06:26.665
+So one hand writes the matter, and the other
+one holds the forces.
+
+103
+00:06:27.663 --> 00:06:30.634
+The three fingers are the same. Only the thumb
+is on the
+
+104
+00:06:30.634 --> 00:06:33.536
+other side, like a clock that turns the other
+way.

@@ -1,0 +1,490 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:03.710
+At the entrance of a station there is a
+turnstile. It
+
+2
+00:00:03.710 --> 00:00:06.558
+turns only one way, and you must face it to
+pass.
+
+3
+00:00:07.758 --> 00:00:10.700
+Now put a second one in the same place, but
+tilted, so
+
+4
+00:00:10.700 --> 00:00:13.129
+that a single step crosses both of them.
+
+5
+00:00:14.329 --> 00:00:18.454
+You can't face two directions at the same
+time. So you stay outside.
+
+6
+00:00:19.654 --> 00:00:22.219
+When can two turnstiles live together? The
+answer
+
+7
+00:00:22.219 --> 00:00:24.510
+decides the shape of a quantum crystal.
+
+8
+00:00:33.067 --> 00:00:36.454
+Suppose that space and time are a crystal, a
+regular pattern of
+
+9
+00:00:36.454 --> 00:00:39.607
+points. A particle moves by hops, from point
+to point.
+
+10
+00:00:40.807 --> 00:00:44.235
+In a recent draft paper the crystal has four
+dimensions. Each
+
+11
+00:00:44.235 --> 00:00:47.633
+point has 24 neighbours, the corners of a
+regular solid.
+
+12
+00:00:48.833 --> 00:00:52.220
+This is the shadow of the solid, called the
+24-cell.
+
+13
+00:00:52.220 --> 00:00:55.010
+It has more than a thousand symmetries.
+
+14
+00:00:56.210 --> 00:00:59.544
+But a beautiful crystal isn't enough. It must
+also give a
+
+15
+00:00:59.544 --> 00:01:02.484
+quantum theory, and for this we need a mirror.
+
+16
+00:01:05.033 --> 00:01:07.978
+Take one direction as time. The mirror stands
+at the
+
+17
+00:01:07.978 --> 00:01:11.060
+present, with the past below and the future
+above.
+
+18
+00:01:12.260 --> 00:01:15.472
+Multiply a state by its own mirror image. The
+result plays
+
+19
+00:01:15.472 --> 00:01:18.545
+the role of a probability, so it can't be
+negative.
+
+20
+00:01:19.745 --> 00:01:22.515
+This condition is called reflection
+positivity, and it's
+
+21
+00:01:22.515 --> 00:01:25.140
+very strict with the hops that cross the
+mirror.
+
+22
+00:01:27.700 --> 00:01:30.886
+A particle of matter has a spin. Think of a
+small arrow,
+
+23
+00:01:30.886 --> 00:01:33.695
+and ask if it faces the mirror or looks back.
+
+24
+00:01:34.895 --> 00:01:39.616
+An arrow that faces the mirror can pass. An
+arrow that looks back is stopped.
+
+25
+00:01:40.816 --> 00:01:43.936
+And a tilted arrow is a mixture. At sixty
+degrees, three
+
+26
+00:01:43.936 --> 00:01:47.474
+quarters of it face the mirror, and one
+quarter looks back.
+
+27
+00:01:48.674 --> 00:01:51.273
+For a straight hop, even this quarter is
+forbidden.
+
+28
+00:01:51.273 --> 00:01:53.663
+The arrow must face the mirror completely.
+
+29
+00:01:56.200 --> 00:01:59.580
+Let's try with a flat crystal made of
+triangles. Each point
+
+30
+00:01:59.580 --> 00:02:02.694
+has six neighbours, and here is a hop straight
+up.
+
+31
+00:02:03.894 --> 00:02:06.793
+Its arrow faces the horizontal mirror, and
+nothing looks
+
+32
+00:02:06.793 --> 00:02:09.372
+back. Seen from this mirror, the hop is fine.
+
+33
+00:02:10.572 --> 00:02:13.720
+But the crystal is symmetric. Turn it by sixty
+degrees, and
+
+34
+00:02:13.720 --> 00:02:16.478
+the hop has an image, with a mirror of its
+own.
+
+35
+00:02:17.678 --> 00:02:20.877
+Now look at the first hop from the tilted
+mirror. A quarter
+
+36
+00:02:20.877 --> 00:02:23.783
+of its arrow looks back, so the hop is
+forbidden.
+
+37
+00:02:24.983 --> 00:02:27.865
+The same happens to every image. One by one
+all the
+
+38
+00:02:27.865 --> 00:02:30.206
+hops disappear, and nothing can move.
+
+39
+00:02:32.767 --> 00:02:36.371
+Let's try again with squares. The hop up faces
+the horizontal mirror,
+
+40
+00:02:36.371 --> 00:02:39.546
+and it runs along the vertical one, without
+crossing it.
+
+41
+00:02:40.746 --> 00:02:44.198
+Its image to the right does the opposite. No
+hop crosses two
+
+42
+00:02:44.198 --> 00:02:47.209
+mirrors, so no arrow has to face two
+directions.
+
+43
+00:02:48.409 --> 00:02:51.384
+This is the answer. Turnstiles can live
+together if they are
+
+44
+00:02:51.384 --> 00:02:54.014
+perpendicular, like the streets of a
+chessboard.
+
+45
+00:02:56.567 --> 00:02:59.734
+The draft proves it in every dimension, for
+hops of any
+
+46
+00:02:59.734 --> 00:03:03.037
+finite range, and for any number of inner
+components.
+
+47
+00:03:04.237 --> 00:03:07.088
+If the symmetry mixes all the directions, a
+positive
+
+48
+00:03:07.088 --> 00:03:10.079
+crystal can only have the symmetry of a
+hypercube.
+
+49
+00:03:11.279 --> 00:03:14.196
+The heart of the proof is one line. If an
+arrow faces two
+
+50
+00:03:14.196 --> 00:03:16.748
+different directions, then the arrow is zero.
+
+51
+00:03:17.948 --> 00:03:21.292
+A computer search had found no solution with
+the full symmetry, up
+
+52
+00:03:21.292 --> 00:03:24.228
+to the fourth shell. We did not find a general
+proof.
+
+53
+00:03:26.767 --> 00:03:30.149
+Back to four dimensions. Look at the 24 gaps
+between the
+
+54
+00:03:30.149 --> 00:03:33.600
+neighbours. They lie on twelve axes, in three
+frames.
+
+55
+00:03:34.800 --> 00:03:38.186
+Inside a frame the four axes are
+perpendicular. But between
+
+56
+00:03:38.186 --> 00:03:41.075
+two frames, the angle is always sixty degrees.
+
+57
+00:03:42.275 --> 00:03:45.258
+Sixty degrees is our tilted turnstile. So the
+three frames
+
+58
+00:03:45.258 --> 00:03:48.284
+can't share the time, and the crystal must
+choose one.
+
+59
+00:03:49.484 --> 00:03:52.775
+Put the time in the gold frame. The other
+sixteen gaps are the
+
+60
+00:03:52.775 --> 00:03:56.316
+corners of a hypercube, and one third of the
+symmetry remains.
+
+61
+00:03:57.516 --> 00:04:00.167
+The forces can't give back the rest. And a
+long hop,
+
+62
+00:04:00.167 --> 00:04:03.068
+straight along the four gold axes, can't be
+avoided.
+
+63
+00:04:05.633 --> 00:04:08.961
+Is it a real loss? The full symmetry protected
+the light cone, one
+
+64
+00:04:08.961 --> 00:04:11.934
+speed limit in every direction, for all the
+particles.
+
+65
+00:04:13.134 --> 00:04:16.167
+With the hypercube this still works if the
+three families of
+
+66
+00:04:16.167 --> 00:04:18.793
+matter are equal. In nature they are
+different.
+
+67
+00:04:19.993 --> 00:04:23.599
+Then the symmetry alone doesn't protect light
+any more. How
+
+68
+00:04:23.599 --> 00:04:26.600
+large is the effect? This is an open problem.
+
+69
+00:04:29.167 --> 00:04:33.238
+Let's write five wishes on five lamps. A
+positive mirror, the full
+
+70
+00:04:33.238 --> 00:04:37.128
+symmetry, three families, no mirror copies,
+and the forces.
+
+71
+00:04:38.328 --> 00:04:40.983
+Switch on the positive mirror, and the full
+symmetry
+
+72
+00:04:40.983 --> 00:04:43.531
+goes off. This is the knot of the turnstiles.
+
+73
+00:04:44.731 --> 00:04:47.569
+But there is another pair. Switch on the three
+families,
+
+74
+00:04:47.569 --> 00:04:50.048
+and the lamp without mirror copies goes off.
+
+75
+00:04:52.600 --> 00:04:56.258
+A mirror copy is a particle with left and
+right exchanged. To see
+
+76
+00:04:56.258 --> 00:04:59.435
+why it comes, draw a closed curve around a
+cylinder.
+
+77
+00:05:00.635 --> 00:05:03.264
+Where the curve climbs through zero, put a
+left-handed
+
+78
+00:05:03.264 --> 00:05:06.094
+particle. Where it goes down, put a
+right-handed one.
+
+79
+00:05:07.294 --> 00:05:10.572
+To come back to the start, it must go down as
+often as it goes
+
+80
+00:05:10.572 --> 00:05:13.518
+up. Bend it as you like, the two numbers are
+equal.
+
+81
+00:05:14.718 --> 00:05:18.283
+In four dimensions it's a theorem of Nielsen
+and Ninomiya,
+
+82
+00:05:18.283 --> 00:05:21.791
+known since 1981. It doesn't need the mirror
+of time.
+
+83
+00:05:24.333 --> 00:05:27.460
+So each knot takes away one lamp. At most
+three wishes can
+
+84
+00:05:27.460 --> 00:05:30.297
+live together, and there are four ways to do
+it.
+
+85
+00:05:31.497 --> 00:05:33.873
+Only two of the four contain the families, and
+
+86
+00:05:33.873 --> 00:05:36.034
+both contain their mirror copies too.
+
+87
+00:05:37.234 --> 00:05:40.356
+A theorem also shows the doors. One is a hop
+of any
+
+88
+00:05:40.356 --> 00:05:42.871
+length, that fades with the distance.
+
+89
+00:05:44.071 --> 00:05:46.970
+Another is a symmetry that moves the inner
+components
+
+90
+00:05:46.970 --> 00:05:49.792
+too. A solution of this kind has been
+reported.
+
+91
+00:05:52.333 --> 00:05:55.205
+The draft proves the theorem of the hypercube,
+the necessity
+
+92
+00:05:55.205 --> 00:05:57.896
+of the straight hop, and the limit of three
+wishes.
+
+93
+00:05:59.096 --> 00:06:01.979
+The equal number of left and right is known,
+and so are
+
+94
+00:06:01.979 --> 00:06:04.850
+positive rules with the symmetry of the
+hypercube.
+
+95
+00:06:06.050 --> 00:06:08.729
+We assume hops of finite range, terms with two
+
+96
+00:06:08.729 --> 00:06:11.715
+fermions only, and a strong form of
+positivity.
+
+97
+00:06:12.915 --> 00:06:15.754
+With a weaker form, only the shortest hops are
+covered.
+
+98
+00:06:15.754 --> 00:06:18.326
+For every finite range, the question is open.
+
+99
+00:06:20.867 --> 00:06:23.569
+The 24-cell has three frames, and no reason to
+
+100
+00:06:23.569 --> 00:06:26.286
+prefer one of them. Time makes the choice.
+
+101
+00:06:27.486 --> 00:06:30.567
+And around that choice, only right angles
+remain. In
+
+102
+00:06:30.567 --> 00:06:33.543
+this sense, a positive crystal is a hypercube.

@@ -1,0 +1,476 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.622
+Take a crystal, and give each of its points
+one of four labels.
+
+2
+00:00:05.579 --> 00:00:09.576
+There is a single law. Two neighbours must
+never have the same label.
+
+3
+00:00:10.533 --> 00:00:13.280
+In how many ways can we do it? In the crystal
+of this
+
+4
+00:00:13.280 --> 00:00:15.862
+film there is only one, apart from the names.
+
+5
+00:00:16.819 --> 00:00:19.845
+And its links, with one more rule, lead to the
+group of
+
+6
+00:00:19.845 --> 00:00:22.517
+the strong, weak and electromagnetic forces.
+
+7
+00:00:23.473 --> 00:00:26.933
+We follow a recent draft paper, and we start
+from something flat.
+
+8
+00:00:35.667 --> 00:00:38.578
+Here is a sheet of points, where each one has
+six
+
+9
+00:00:38.578 --> 00:00:41.204
+neighbours. Let's try with three labels.
+
+10
+00:00:42.161 --> 00:00:46.055
+Choose freely the labels of one small
+triangle. One, two and three.
+
+11
+00:00:47.012 --> 00:00:50.840
+Now look at the next point. It touches a two
+and a three, so it must be one.
+
+12
+00:00:51.797 --> 00:00:54.700
+The next point is forced too, and so are all
+the
+
+13
+00:00:54.700 --> 00:00:57.671
+others. One triangle decides the whole sheet.
+
+14
+00:00:58.628 --> 00:01:02.661
+Now put a mirror across a link, so that its
+two ends change places.
+
+15
+00:01:03.617 --> 00:01:06.778
+On the whole sheet, every one lands on a two,
+and every two
+
+16
+00:01:06.778 --> 00:01:09.493
+lands on a one. The label three is left alone.
+
+17
+00:01:12.133 --> 00:01:15.315
+Our crystal lives in four dimensions, three of
+space and
+
+18
+00:01:15.315 --> 00:01:17.952
+one of time. Each point has 24 neighbours.
+
+19
+00:01:18.908 --> 00:01:22.160
+Look at a cube of space. At one instant, four
+of its corners are
+
+20
+00:01:22.160 --> 00:01:25.407
+points of the crystal. At the next instant,
+the other four.
+
+21
+00:01:26.364 --> 00:01:28.816
+The first four are all neighbours of each
+other,
+
+22
+00:01:28.816 --> 00:01:30.855
+so they need four different labels.
+
+23
+00:01:31.811 --> 00:01:34.593
+A new corner touches three of the first ones,
+all but the
+
+24
+00:01:34.593 --> 00:01:37.722
+opposite corner. So it must take the label of
+its opposite.
+
+25
+00:01:38.679 --> 00:01:41.783
+The four labels are the four diagonals of the
+cube. And
+
+26
+00:01:41.783 --> 00:01:44.742
+from cube to cube, the whole crystal is
+decided.
+
+27
+00:01:47.500 --> 00:01:50.371
+Here too, the mirror of a link exchanges the
+labels of
+
+28
+00:01:50.371 --> 00:01:53.013
+its two ends, and leaves the other two alone.
+
+29
+00:01:53.970 --> 00:01:57.110
+Four labels make six pairs, so there are six
+kinds of
+
+30
+00:01:57.110 --> 00:02:00.323
+links. We draw them as the edges of a
+tetrahedron.
+
+31
+00:02:01.280 --> 00:02:04.652
+Exchange two labels at a time, again and
+again, and
+
+32
+00:02:04.652 --> 00:02:07.414
+you reach all the possible orders, 24.
+
+33
+00:02:08.371 --> 00:02:12.740
+They are also the 24 rotations of the cube,
+seen on its four diagonals.
+
+34
+00:02:13.697 --> 00:02:18.263
+So a mirror is like a switch for the light.
+Either you use it, or you don't.
+
+35
+00:02:21.000 --> 00:02:23.956
+Now keep only four objects, and give them four
+heights. If
+
+36
+00:02:23.956 --> 00:02:26.908
+only the differences count, three numbers are
+enough.
+
+37
+00:02:27.865 --> 00:02:30.432
+Four objects can also be divided into two
+pairs,
+
+38
+00:02:30.432 --> 00:02:32.500
+and there are three ways to do it.
+
+39
+00:02:33.456 --> 00:02:36.898
+Three pairings have two independent
+differences. So four objects
+
+40
+00:02:36.898 --> 00:02:39.998
+give a space of three directions, and a space
+of two.
+
+41
+00:02:42.733 --> 00:02:45.957
+What does an exchange do here? In the space of
+three, it
+
+42
+00:02:45.957 --> 00:02:49.027
+reverses one line and fixes everything across
+it.
+
+43
+00:02:49.984 --> 00:02:53.001
+In the space of two, one pairing stays, the
+other two
+
+44
+00:02:53.001 --> 00:02:55.871
+change places, and again one line is reversed.
+
+45
+00:02:56.827 --> 00:02:59.353
+Two reversals together preserve the volume,
+
+46
+00:02:59.353 --> 00:03:02.011
+because minus one times minus one is one.
+
+47
+00:03:02.968 --> 00:03:05.245
+Only four objects have a second space of this
+
+48
+00:03:05.245 --> 00:03:07.620
+type, where an exchange is still a mirror.
+
+49
+00:03:10.367 --> 00:03:13.241
+Now comes the assumption. Suppose that these
+three and two
+
+50
+00:03:13.241 --> 00:03:16.118
+directions are present at every point of the
+crystal.
+
+51
+00:03:17.075 --> 00:03:20.893
+Then one rule. Each link can move only what
+its mirror moves, without
+
+52
+00:03:20.893 --> 00:03:24.187
+mixing the two spaces, and without changing
+the volume.
+
+53
+00:03:25.144 --> 00:03:28.202
+So a link multiplies its two lines by two
+numbers of
+
+54
+00:03:28.202 --> 00:03:30.804
+size one, and their product must be one.
+
+55
+00:03:31.761 --> 00:03:35.854
+With real numbers there are two choices. Do
+nothing, or use the mirror.
+
+56
+00:03:36.811 --> 00:03:41.219
+All the links together give the 24 motions
+that we know, and nothing else.
+
+57
+00:03:43.967 --> 00:03:46.848
+With complex numbers, the numbers of size one
+are no
+
+58
+00:03:46.848 --> 00:03:49.203
+longer two points. They fill a circle.
+
+59
+00:03:50.160 --> 00:03:54.166
+Now we can pass from one to minus one without
+a jump. The two numbers
+
+60
+00:03:54.166 --> 00:03:57.609
+turn in opposite ways, and their product is
+always one.
+
+61
+00:03:58.565 --> 00:04:01.972
+The switch has become a dimmer, and half a
+turn is the mirror.
+
+62
+00:04:04.733 --> 00:04:08.384
+What do these dimmers generate, if we use them
+one after the other?
+
+63
+00:04:09.340 --> 00:04:12.396
+One link gives a single circle. Two links with
+a common
+
+64
+00:04:12.396 --> 00:04:15.090
+label already give four independent motions.
+
+65
+00:04:16.047 --> 00:04:18.412
+Three links that connect the four labels give
+
+66
+00:04:18.412 --> 00:04:20.764
+twelve, and the other links add nothing.
+
+67
+00:04:21.721 --> 00:04:24.664
+Eight motions act on the three directions,
+three
+
+68
+00:04:24.664 --> 00:04:27.182
+act on the two, and one acts on both.
+
+69
+00:04:28.139 --> 00:04:32.062
+This is the group of the Standard Model. Eight
+for the strong force,
+
+70
+00:04:32.062 --> 00:04:35.658
+and three and one for the weak and
+electromagnetic forces.
+
+71
+00:04:36.615 --> 00:04:39.618
+One rule, in two number systems. In the first
+a finite
+
+72
+00:04:39.618 --> 00:04:42.594
+group, and in the second the group of the
+forces.
+
+73
+00:04:45.433 --> 00:04:47.515
+The motion that acts on both is the
+
+74
+00:04:47.515 --> 00:04:50.441
+hypercharge. It is the mean of the six links.
+
+75
+00:04:51.397 --> 00:04:53.943
+Each link counts minus one on its line in the
+
+76
+00:04:53.943 --> 00:04:56.626
+three, and plus one on its line in the two.
+
+77
+00:04:57.583 --> 00:05:00.857
+Six units shared by three directions make two
+each. Six
+
+78
+00:05:00.857 --> 00:05:03.905
+units shared by two directions make three
+each.
+
+79
+00:05:04.861 --> 00:05:08.600
+Divide by six. We read minus one third and one
+half.
+
+80
+00:05:09.556 --> 00:05:13.944
+They are the hypercharges of the right-handed
+down quark and of the Higgs field.
+
+81
+00:05:16.700 --> 00:05:20.120
+And matter? Join five points in all the
+possible ways,
+
+82
+00:05:20.120 --> 00:05:23.347
+and count. There are ten lines and five
+points.
+
+83
+00:05:24.303 --> 00:05:27.428
+Fifteen is also the number of components of
+one family of
+
+84
+00:05:27.428 --> 00:05:30.639
+particles, and their charges agree. This is
+classical.
+
+85
+00:05:33.400 --> 00:05:36.570
+How much comes from the crystal, and how much
+from the rule?
+
+86
+00:05:37.526 --> 00:05:41.071
+Forget the volume, and the motions become
+thirteen. Mix the
+
+87
+00:05:41.071 --> 00:05:44.204
+two spaces, and they become 24, the group
+SU(5).
+
+88
+00:05:45.161 --> 00:05:48.663
+And permutations alone don't give any
+continuous group. The crystal
+
+89
+00:05:48.663 --> 00:05:51.892
+gives the switches, and the rest turns them
+into dimmers.
+
+90
+00:05:54.633 --> 00:05:57.121
+The draft proves that the four labels are
+unique,
+
+91
+00:05:57.121 --> 00:05:59.452
+and that the rule gives these two groups.
+
+92
+00:06:00.409 --> 00:06:03.197
+The group itself, its charges and the family
+of
+
+93
+00:06:03.197 --> 00:06:05.760
+fifteen were known from the literature.
+
+94
+00:06:06.717 --> 00:06:09.318
+The five directions at every point, the
+complex
+
+95
+00:06:09.318 --> 00:06:11.395
+numbers and the rule are assumed.
+
+96
+00:06:12.351 --> 00:06:15.304
+Why nature should follow this rule is open. So
+are the
+
+97
+00:06:15.304 --> 00:06:18.288
+masses, and the difference between left and
+right.
+
+98
+00:06:21.133 --> 00:06:23.703
+Four labels that neighbours cannot share, and
+
+99
+00:06:23.703 --> 00:06:26.009
+six links, each one with its mirror.
+
+100
+00:06:26.966 --> 00:06:30.316
+With one kind of numbers they are switches,
+and with another kind
+
+101
+00:06:30.316 --> 00:06:33.504
+they are dimmers. Where do the complex numbers
+come from?

@@ -1,0 +1,182 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.307
+Turn a cube by a quarter, and it looks the
+same.
+
+2
+00:00:03.307 --> 00:00:05.554
+Now draw one arrow from its centre.
+
+3
+00:00:05.904 --> 00:00:08.080
+The arrow points to one place and not to the
+
+4
+00:00:08.080 --> 00:00:10.407
+others. It breaks the symmetry of the cube.
+
+5
+00:00:10.757 --> 00:00:13.287
+But suppose that everything we measure is
+computed
+
+6
+00:00:13.287 --> 00:00:15.714
+from the arrow, by a rule made for the cube.
+
+7
+00:00:16.064 --> 00:00:19.249
+Then the cube is not lost at once. It is
+forgotten step by
+
+8
+00:00:19.249 --> 00:00:22.085
+step, and a recent draft paper counts the
+steps.
+
+9
+00:00:23.400 --> 00:00:26.448
+What does it mean, to respect the cube? Take
+the arrow
+
+10
+00:00:26.448 --> 00:00:28.963
+(1, 2, 3), and the table of its products.
+
+11
+00:00:29.313 --> 00:00:32.242
+Turn the arrow around a corner of the cube, by
+a third
+
+12
+00:00:32.242 --> 00:00:34.721
+of a turn. Its three numbers change place.
+
+13
+00:00:35.071 --> 00:00:37.741
+The table must follow. Every row and every
+column
+
+14
+00:00:37.741 --> 00:00:40.338
+moves by one step, and nothing else happens.
+
+15
+00:00:41.633 --> 00:00:44.633
+Let's build all the tables, from the cheapest.
+Without the
+
+16
+00:00:44.633 --> 00:00:47.575
+arrow there is only one, the same number three
+times.
+
+17
+00:00:47.925 --> 00:00:51.264
+With two powers of the arrow we can add the
+squares and the
+
+18
+00:00:51.264 --> 00:00:54.067
+products. Three free numbers, for nine places.
+
+19
+00:00:54.417 --> 00:00:57.866
+Nine places minus three free numbers leave six
+relations. They
+
+20
+00:00:57.866 --> 00:01:00.959
+are predictions, and they are the voice of the
+cube.
+
+21
+00:01:02.267 --> 00:01:05.276
+Let's go down the stairs. Eight predictions
+with
+
+22
+00:01:05.276 --> 00:01:07.607
+no power, and six with two powers.
+
+23
+00:01:07.957 --> 00:01:11.688
+With four powers three are left, and with six
+powers only one.
+
+24
+00:01:12.038 --> 00:01:15.057
+With eight powers there is nothing left to
+predict. Every
+
+25
+00:01:15.057 --> 00:01:17.641
+table is possible, and the cube is forgotten.
+
+26
+00:01:17.991 --> 00:01:21.076
+Why eight? The answer is hidden in the arrow.
+
+27
+00:01:22.367 --> 00:01:25.412
+From one arrow we can make others, still
+respecting the cube.
+
+28
+00:01:25.412 --> 00:01:28.307
+Raise each number to the third power, or to
+the fifth.
+
+29
+00:01:28.657 --> 00:01:31.204
+And three arrows are enough, since they fill
+the
+
+30
+00:01:31.204 --> 00:01:33.845
+space. The seventh power is a mixture of them.
+
+31
+00:01:34.195 --> 00:01:39.051
+One, three and five. Mathematicians call them
+the exponents of the cube.
+
+32
+00:01:40.367 --> 00:01:43.862
+So the volume of the box has nine factors, one
+for each
+
+33
+00:01:43.862 --> 00:01:46.922
+mirror. And one plus three plus five is nine.
+
+34
+00:01:48.233 --> 00:01:51.315
+Now we can read the price. Two arrows make a
+table,
+
+35
+00:01:51.315 --> 00:01:53.932
+and its cost is the sum of their powers.
+
+36
+00:01:54.282 --> 00:01:57.291
+Three plus five is eight. This is the end of
+our stairs.
+
+37
+00:01:58.600 --> 00:02:01.786
+A broken symmetry does not disappear at once.
+The cube goes on
+
+38
+00:02:01.786 --> 00:02:04.658
+speaking, softer and softer, up to the eighth
+power.
+
+39
+00:02:05.008 --> 00:02:09.096
+And the numbers that count its mirrors also
+tell how long it is remembered.

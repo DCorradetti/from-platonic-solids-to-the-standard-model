@@ -1,0 +1,479 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.150
+In August 2017, two signals reached the Earth
+from
+
+2
+00:00:04.150 --> 00:00:06.999
+the same collision of two neutron stars.
+
+3
+00:00:07.790 --> 00:00:11.058
+The first was a gravitational wave. The second
+was a
+
+4
+00:00:11.058 --> 00:00:14.199
+flash of light, and it came 1.7 seconds later.
+
+5
+00:00:14.990 --> 00:00:18.163
+They had travelled for more than a hundred
+million years.
+
+6
+00:00:18.163 --> 00:00:21.029
+Why do gravity and light run at the same
+speed?
+
+7
+00:00:21.820 --> 00:00:24.928
+One possible answer needs only lengths, areas
+and
+
+8
+00:00:24.928 --> 00:00:27.716
+volumes. We follow a recent draft paper.
+
+9
+00:00:36.567 --> 00:00:39.739
+Start with a plain wave, like a ripple on a
+lake. One arrow says
+
+10
+00:00:39.739 --> 00:00:42.617
+where it goes, and how tightly its crests are
+packed.
+
+11
+00:00:43.408 --> 00:00:46.662
+Make the arrow twice as long, and the crests
+are twice as close.
+
+12
+00:00:46.662 --> 00:00:49.556
+The water is steeper, and the arrow counts for
+more.
+
+13
+00:00:50.347 --> 00:00:52.962
+At a given height, only the length of the
+arrow
+
+14
+00:00:52.962 --> 00:00:55.883
+counts. So a plain wave is measured by a
+length.
+
+15
+00:00:58.933 --> 00:01:03.067
+Light has a second arrow. It tells how the
+field points while the wave goes by.
+
+16
+00:01:03.858 --> 00:01:08.386
+Two arrows span a parallelogram, and the law
+of light is written with its area.
+
+17
+00:01:09.177 --> 00:01:11.574
+Now slide the tip of the second arrow along
+the
+
+18
+00:01:11.574 --> 00:01:14.118
+direction of the first. The shape leans over.
+
+19
+00:01:14.910 --> 00:01:19.353
+The base is still three and the height is
+still two, so the area is still six.
+
+20
+00:01:20.144 --> 00:01:23.711
+So the part of the field that lies along the
+wave counts for nothing.
+
+21
+00:01:23.711 --> 00:01:27.063
+It belongs to our description, and no
+instrument can see it.
+
+22
+00:01:27.854 --> 00:01:30.882
+Physicists call this freedom a gauge symmetry.
+
+23
+00:01:33.933 --> 00:01:37.495
+Gravity is different, because it changes
+distances. A ring of free dust
+
+24
+00:01:37.495 --> 00:01:40.955
+gets longer one way and shorter the other, and
+then the reverse.
+
+25
+00:01:41.746 --> 00:01:44.358
+So now there are three arrows. One is the
+wave, and
+
+26
+00:01:44.358 --> 00:01:46.707
+two are the directions of the stretching.
+
+27
+00:01:47.498 --> 00:01:51.796
+Three arrows span a box, and the law of
+gravity is written with its volume.
+
+28
+00:01:52.587 --> 00:01:55.063
+And if an arrow of the stretching lies along
+the wave,
+
+29
+00:01:55.063 --> 00:01:57.284
+the box is flat, and it counts for nothing.
+
+30
+00:02:00.333 --> 00:02:03.769
+Here too there is a freedom. Coordinates are
+only names, and
+
+31
+00:02:03.769 --> 00:02:06.653
+we may rename every point of space as we like.
+
+32
+00:02:07.444 --> 00:02:10.066
+When a wave goes by, renaming the points
+slides the
+
+33
+00:02:10.066 --> 00:02:12.219
+other two arrows along the first one.
+
+34
+00:02:13.010 --> 00:02:16.352
+Take a box with edges three, two and two. Let
+it lean like
+
+35
+00:02:16.352 --> 00:02:19.195
+a pile of cards. Its volume is always twelve.
+
+36
+00:02:19.986 --> 00:02:22.589
+Sliding an edge changes nothing. This is the
+
+37
+00:02:22.589 --> 00:02:25.265
+freedom of coordinates, seen as geometry.
+
+38
+00:02:28.300 --> 00:02:30.750
+Now the question in reverse. We assume this
+
+39
+00:02:30.750 --> 00:02:33.166
+freedom. Which simple laws respect it?
+
+40
+00:02:33.957 --> 00:02:37.784
+The law contains every arrow twice. In this
+balance, if the others can
+
+41
+00:02:37.784 --> 00:02:41.151
+slide along the wave, the wave can also slide
+along them.
+
+42
+00:02:41.942 --> 00:02:45.176
+After all these slidings the lengths have
+changed, and
+
+43
+00:02:45.176 --> 00:02:47.882
+the angles too. Only the volume survives.
+
+44
+00:02:48.673 --> 00:02:53.430
+On a flat sheet no box can be built, and there
+is indeed no law of this type.
+
+45
+00:02:56.567 --> 00:02:59.595
+How many such laws are there? In ordinary
+space, an
+
+46
+00:02:59.595 --> 00:03:02.399
+area leaves one direction free, its normal.
+
+47
+00:03:03.190 --> 00:03:06.328
+Space and time together have four directions.
+Choose
+
+48
+00:03:06.328 --> 00:03:09.112
+two of them for an area, and two are left.
+
+49
+00:03:09.903 --> 00:03:13.413
+Choose three of them for a volume, and only
+one is left. A
+
+50
+00:03:13.413 --> 00:03:16.749
+volume has a single normal, so it is like an
+arrow.
+
+51
+00:03:17.540 --> 00:03:20.943
+In four dimensions gravity is as simple as a
+length. Its law has
+
+52
+00:03:20.943 --> 00:03:24.224
+ten numbers, like the plain wave, while light
+has twenty.
+
+53
+00:03:25.015 --> 00:03:27.929
+This count was published by Kostelecký and
+Mewes
+
+54
+00:03:27.929 --> 00:03:30.546
+in 2016. The draft gives a short proof.
+
+55
+00:03:33.700 --> 00:03:36.355
+Ten numbers are still too many. They draw a
+stretched
+
+56
+00:03:36.355 --> 00:03:39.311
+sphere, and the speed would change with the
+direction.
+
+57
+00:03:40.102 --> 00:03:44.048
+Here comes a second assumption, and it is a
+strong one. At tiny
+
+58
+00:03:44.048 --> 00:03:47.805
+distances, space and time share the symmetry
+of a solid.
+
+59
+00:03:48.596 --> 00:03:52.906
+Here time is counted as a fourth direction, on
+the same footing as the others.
+
+60
+00:03:53.697 --> 00:03:56.731
+One example is the 24-cell, a regular solid of
+
+61
+00:03:56.731 --> 00:03:59.355
+four dimensions. This is its shadow.
+
+62
+00:04:00.146 --> 00:04:03.304
+Turn the solid onto itself. The stretched
+sphere doesn't
+
+63
+00:04:03.304 --> 00:04:06.091
+come back to its place, so it is not allowed.
+
+64
+00:04:06.882 --> 00:04:10.247
+Only a round one is left. Ten numbers become
+one, and the law
+
+65
+00:04:10.247 --> 00:04:13.256
+is Einstein's theory for weak gravitational
+waves.
+
+66
+00:04:16.400 --> 00:04:19.372
+The solid makes lengths, areas and volumes
+round,
+
+67
+00:04:19.372 --> 00:04:21.927
+all of them with a single round ruler.
+
+68
+00:04:22.718 --> 00:04:25.278
+So the plain wave, light and gravity run at
+the
+
+69
+00:04:25.278 --> 00:04:27.488
+same speed. Nobody has to adjust it.
+
+70
+00:04:28.279 --> 00:04:31.482
+Time must take part. A solid in space alone
+also makes
+
+71
+00:04:31.482 --> 00:04:34.223
+gravity round, but its speed remains free.
+
+72
+00:04:35.014 --> 00:04:38.853
+Without the freedom of coordinates this fails.
+A hypercube would leave
+
+73
+00:04:38.853 --> 00:04:42.448
+nine terms instead of four, and gravity could
+feel its edges.
+
+74
+00:04:45.500 --> 00:04:49.605
+Back to our two signals. Suppose they left
+together. With speeds different by one
+
+75
+00:04:49.605 --> 00:04:53.250
+part in a billion, they would have arrived
+more than a month apart.
+
+76
+00:04:54.041 --> 00:04:56.932
+They came within two seconds. The speeds agree
+
+77
+00:04:56.932 --> 00:04:59.444
+to a few parts in a million billion.
+
+78
+00:05:00.235 --> 00:05:02.921
+With free speeds, this would be an
+extraordinary
+
+79
+00:05:02.921 --> 00:05:05.968
+coincidence. With one round ruler, it is
+expected.
+
+80
+00:05:09.033 --> 00:05:12.953
+Is the solid hidden forever? Not close to a
+mass. Put the law on the
+
+81
+00:05:12.953 --> 00:05:16.430
+simplest cubic lattice, and compute the well
+of gravity.
+
+82
+00:05:17.222 --> 00:05:20.893
+Far away the well is round, and it follows
+Newton's law.
+
+83
+00:05:21.684 --> 00:05:24.697
+Now divide by Newton's law, and look at what
+remains.
+
+84
+00:05:24.697 --> 00:05:27.676
+Four ridges appear, along the edges of the
+cube.
+
+85
+00:05:28.468 --> 00:05:32.106
+Eight steps from the mass, the well is deeper
+along the edges by four
+
+86
+00:05:32.106 --> 00:05:35.731
+parts in a thousand, and a little shallower
+along the diagonals.
+
+87
+00:05:36.522 --> 00:05:38.980
+Two steps from the mass, the difference along
+the
+
+88
+00:05:38.980 --> 00:05:41.287
+edges is almost eight parts in a hundred.
+
+89
+00:05:42.078 --> 00:05:44.532
+Experiments have followed Newton's law down to
+a
+
+90
+00:05:44.532 --> 00:05:47.338
+twentieth of a millimetre, and no steps were
+seen.
+
+91
+00:05:50.500 --> 00:05:54.090
+The draft proves that a solid in four
+dimensions leaves a single law,
+
+92
+00:05:54.090 --> 00:05:57.409
+and it finds the trace of the cube on the
+simplest lattice.
+
+93
+00:05:58.200 --> 00:06:01.329
+It assumes the freedom of coordinates and the
+solid in four
+
+94
+00:06:01.329 --> 00:06:04.178
+dimensions. Gravity does not come out of
+nothing.
+
+95
+00:06:04.969 --> 00:06:08.348
+The link between gravity and volumes, and the
+road from weak waves
+
+96
+00:06:08.348 --> 00:06:11.516
+to Einstein's full theory, are known from the
+literature.
+
+97
+00:06:12.307 --> 00:06:15.663
+And three things stay open. Where the freedom
+comes from, the
+
+98
+00:06:15.663 --> 00:06:18.718
+strength of gravity, and the cosmological
+constant.
+
+99
+00:06:21.867 --> 00:06:25.896
+A length for the plain wave, an area for
+light, and a volume for gravity.
+
+100
+00:06:26.687 --> 00:06:30.057
+Three measures, one round ruler, and two
+signals that
+
+101
+00:06:30.057 --> 00:06:33.550
+travelled side by side for a hundred million
+years.

@@ -1,0 +1,118 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.670
+Take a region of a crystal, where a field
+follows one simple
+
+2
+00:00:03.670 --> 00:00:06.670
+rule. Add the rule over all the points of the
+region.
+
+3
+00:00:07.020 --> 00:00:09.787
+Every point sends a small current along each
+of its
+
+4
+00:00:09.787 --> 00:00:12.646
+links. This is a flat slice, with only six
+steps.
+
+5
+00:00:12.996 --> 00:00:16.049
+But a link inside has two ends. It is counted
+twice,
+
+6
+00:00:16.049 --> 00:00:18.597
+from the two sides, with opposite signs.
+
+7
+00:00:18.947 --> 00:00:22.059
+So the links inside cancel in pairs, one after
+the
+
+8
+00:00:22.059 --> 00:00:24.872
+other. What remains is only on the border.
+
+9
+00:00:25.222 --> 00:00:28.268
+And if the field obeys the rule, the total is
+zero. What
+
+10
+00:00:28.268 --> 00:00:31.350
+enters on one side goes out on the other, like
+water.
+
+11
+00:00:31.700 --> 00:00:34.683
+This is a discrete theorem of Cauchy. In
+physics,
+
+12
+00:00:34.683 --> 00:00:37.197
+it says that the current is conserved.
+
+13
+00:00:38.500 --> 00:00:41.316
+Now make two steps. There are two roads to the
+opposite
+
+14
+00:00:41.316 --> 00:00:43.717
+corner, because either step can come first.
+
+15
+00:00:44.067 --> 00:00:47.405
+Apply the rule, and then its mirror, where
+each turn is
+
+16
+00:00:47.405 --> 00:00:50.397
+reversed. At the end, each road leaves a turn.
+
+17
+00:00:50.747 --> 00:00:53.915
+The two turns have the same angle, in opposite
+directions. So
+
+18
+00:00:53.915 --> 00:00:56.712
+their mean is a plain number, and no turn is
+left.
+
+19
+00:00:57.062 --> 00:00:59.775
+Each component of the field moves as if there
+
+20
+00:00:59.775 --> 00:01:02.386
+were no spin. This is the wave equation.
+
+21
+00:01:02.736 --> 00:01:05.374
+And the difference? If the two roads are
+alike, it is
+
+22
+00:01:05.374 --> 00:01:07.515
+zero. But a force makes them different.
+
+23
+00:01:07.865 --> 00:01:11.095
+Then the difference survives, and it acts on
+the spin. For an
+
+24
+00:01:11.095 --> 00:01:13.997
+electron, this is the pull of a magnet on its
+spin.
+
+25
+00:01:15.300 --> 00:01:20.050
+The sum of the steps is where he is. And spin
+is what remains of their order.

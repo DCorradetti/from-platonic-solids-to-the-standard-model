@@ -1,0 +1,118 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.788
+Imagine a grainy space. Put masses on a cubic
+grid, and
+
+2
+00:00:03.788 --> 00:00:06.857
+tie each one to its six neighbours with
+springs.
+
+3
+00:00:08.167 --> 00:00:11.100
+Let's knock on the grid at one point, and
+compute what
+
+4
+00:00:11.100 --> 00:00:13.691
+happens. This is a slice through the centre.
+
+5
+00:00:14.041 --> 00:00:18.066
+If the knock is wide, the front is a circle.
+You would never guess the grid.
+
+6
+00:00:18.416 --> 00:00:21.214
+If the knock is narrow, short waves join in.
+They
+
+7
+00:00:21.214 --> 00:00:23.641
+run late, and their shape is not round.
+
+8
+00:00:24.933 --> 00:00:28.132
+Here is the speed itself, drawn as a surface.
+The farther
+
+9
+00:00:28.132 --> 00:00:31.082
+the point, the faster the wave in that
+direction.
+
+10
+00:00:31.432 --> 00:00:34.446
+For long waves it is a sphere. Now let the
+wave shrink
+
+11
+00:00:34.446 --> 00:00:37.046
+to ten steps of the grid, and then to four.
+
+12
+00:00:37.396 --> 00:00:40.421
+At two steps, a wave along the long diagonal
+is about
+
+13
+00:00:40.421 --> 00:00:42.961
+a third faster than a wave along an edge.
+
+14
+00:00:43.311 --> 00:00:46.057
+There is the cube again. It was only hidden.
+
+15
+00:00:46.407 --> 00:00:49.519
+Going back, it fades quickly. Make the wave
+ten times
+
+16
+00:00:49.519 --> 00:00:52.832
+longer, and the roughness is a hundred times
+smaller.
+
+17
+00:00:54.133 --> 00:00:57.116
+Could we ever see the corners? Light of high
+energy has
+
+18
+00:00:57.116 --> 00:00:59.594
+short waves, so it should feel them first.
+
+19
+00:00:59.944 --> 00:01:02.449
+Gamma rays from a distant explosion were
+timed, to
+
+20
+00:01:02.449 --> 00:01:04.703
+look for such small differences of speed.
+
+21
+00:01:05.053 --> 00:01:08.063
+For a correction like that of the cube, grains
+up to about
+
+22
+00:01:08.063 --> 00:01:10.547
+ten million Planck lengths are not excluded.
+
+23
+00:01:11.833 --> 00:01:15.215
+And the springs do not matter. A recent draft
+paper shows that any
+
+24
+00:01:15.215 --> 00:01:18.233
+smooth rule with this symmetry and short range
+will do.
+
+25
+00:01:19.533 --> 00:01:23.231
+From far enough away, twenty-four rotations
+are as good as all of them.

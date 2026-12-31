@@ -1,0 +1,174 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.220
+Matter comes in three copies. The electron,
+then the muon and
+
+2
+00:00:04.220 --> 00:00:07.346
+the tau, with the same charge and larger
+masses.
+
+3
+00:00:07.696 --> 00:00:10.092
+Nobody knows why. But there is a place where
+
+4
+00:00:10.092 --> 00:00:12.578
+copies of a particle appear by themselves.
+
+5
+00:00:12.928 --> 00:00:15.785
+Put a particle on a grid of points, and you
+may find too
+
+6
+00:00:15.785 --> 00:00:18.433
+many of it. Usually this is treated as a
+defect.
+
+7
+00:00:18.783 --> 00:00:22.833
+Could it be a hint? A recent draft paper looks
+for a grid that gives three.
+
+8
+00:00:24.133 --> 00:00:27.301
+Take a row of points. A wave gives a number to
+each point, and
+
+9
+00:00:27.301 --> 00:00:29.954
+the simplest wave gives plus one to all of
+them.
+
+10
+00:00:30.304 --> 00:00:33.893
+To feel a motion, a particle compares its two
+neighbours,
+
+11
+00:00:33.893 --> 00:00:36.991
+right minus left. Here the difference is zero.
+
+12
+00:00:37.340 --> 00:00:40.719
+Now change the sign at every step. Plus,
+minus, plus,
+
+13
+00:00:40.719 --> 00:00:43.660
+minus. It looks like a very different wave.
+
+14
+00:00:44.010 --> 00:00:47.138
+But the two neighbours are equal again, and
+the difference is
+
+15
+00:00:47.138 --> 00:00:49.851
+zero again. The equation has found a second
+copy.
+
+16
+00:00:51.167 --> 00:00:56.172
+But relativity joins space and time. So let us
+count time as a fourth direction.
+
+17
+00:00:56.522 --> 00:00:58.922
+Take all the points with four whole
+coordinates,
+
+18
+00:00:58.922 --> 00:01:00.972
+and keep only those with an even sum.
+
+19
+00:01:01.322 --> 00:01:04.587
+Now every point has 24 nearest neighbours.
+They are the
+
+20
+00:01:04.587 --> 00:01:07.458
+corners of a regular solid of dimension four.
+
+21
+00:01:07.808 --> 00:01:10.983
+It is called the 24-cell, and this is its
+shadow.
+
+22
+00:01:12.267 --> 00:01:15.387
+Now the signs. Give plus to the centre and to
+one
+
+23
+00:01:15.387 --> 00:01:18.644
+16-cell, and minus to the other sixteen
+corners.
+
+24
+00:01:18.994 --> 00:01:21.814
+The rule continues on the whole lattice. Each
+16-cell
+
+25
+00:01:21.814 --> 00:01:24.621
+gives its own pattern, so the patterns are
+three.
+
+26
+00:01:25.933 --> 00:01:29.216
+But why three? Suppose that neighbours like
+opposite signs.
+
+27
+00:01:29.216 --> 00:01:32.331
+Our lattice is full of triangles, and if two
+corners are
+
+28
+00:01:32.331 --> 00:01:35.369
+opposite, the third one cannot be opposite to
+both.
+
+29
+00:01:35.719 --> 00:01:39.760
+One side has to give up. The sides are three,
+so there are three
+
+30
+00:01:39.760 --> 00:01:43.244
+equal compromises. Physicists call this
+frustration.
+
+31
+00:01:44.533 --> 00:01:47.456
+Third, with a perfect symmetry the three
+masses are
+
+32
+00:01:47.456 --> 00:01:50.005
+equal. In nature they are very different.
+
+33
+00:01:51.300 --> 00:01:54.251
+So the number three is not explained. It is
+tied to
+
+34
+00:01:54.251 --> 00:01:57.171
+another three, the 16-cells inside the
+24-cell.
+
+35
+00:01:57.521 --> 00:02:00.401
+Three copies, and a light cone for each of
+them. The two
+
+36
+00:02:00.401 --> 00:02:03.172
+requests can live together, and we know the
+price.

@@ -1,0 +1,443 @@
+WEBVTT
+
+1
+00:00:00.900 --> 00:00:04.620
+Matter comes in three copies. The electron,
+then the muon and
+
+2
+00:00:04.620 --> 00:00:07.796
+the tau, with the same charge and larger
+masses.
+
+3
+00:00:08.996 --> 00:00:11.392
+Nobody knows why. But there is a place where
+
+4
+00:00:11.392 --> 00:00:13.928
+copies of a particle appear by themselves.
+
+5
+00:00:15.128 --> 00:00:17.985
+Put a particle on a grid of points, and you
+may find too
+
+6
+00:00:17.985 --> 00:00:20.683
+many of it. Usually this is treated as a
+defect.
+
+7
+00:00:21.883 --> 00:00:25.983
+Could it be a hint? A recent draft paper looks
+for a grid that gives three.
+
+8
+00:00:34.733 --> 00:00:37.901
+Take a row of points. A wave gives a number to
+each point, and
+
+9
+00:00:37.901 --> 00:00:40.604
+the simplest wave gives plus one to all of
+them.
+
+10
+00:00:41.804 --> 00:00:45.393
+To feel a motion, a particle compares its two
+neighbours,
+
+11
+00:00:45.393 --> 00:00:48.540
+right minus left. Here the difference is zero.
+
+12
+00:00:49.740 --> 00:00:53.119
+Now change the sign at every step. Plus,
+minus, plus,
+
+13
+00:00:53.119 --> 00:00:56.110
+minus. It looks like a very different wave.
+
+14
+00:00:57.310 --> 00:01:00.438
+But the two neighbours are equal again, and
+the difference is
+
+15
+00:01:00.438 --> 00:01:03.201
+zero again. The equation has found a second
+copy.
+
+16
+00:01:04.401 --> 00:01:07.171
+Physicists call such a pattern a momentum. For
+
+17
+00:01:07.171 --> 00:01:09.529
+us it is only a rule for the signs.
+
+18
+00:01:12.267 --> 00:01:15.403
+On a square board there are four such
+patterns. All
+
+19
+00:01:15.403 --> 00:01:18.544
+plus, two kinds of stripes, and the
+chessboard.
+
+20
+00:01:19.744 --> 00:01:22.885
+In a cubic crystal, look at the stripes alone.
+There are
+
+21
+00:01:22.885 --> 00:01:25.770
+three of them, one for each direction of
+space.
+
+22
+00:01:26.970 --> 00:01:31.190
+Three copies, and the rotations of the cube
+exchange them. Have we finished?
+
+23
+00:01:33.933 --> 00:01:36.748
+Not yet. In relativity, a particle without
+mass
+
+24
+00:01:36.748 --> 00:01:39.453
+runs at the same speed in all directions.
+
+25
+00:01:40.653 --> 00:01:43.752
+But stripes have a special direction. Nothing
+forbids one
+
+26
+00:01:43.752 --> 00:01:46.340
+speed along them, and another speed across.
+
+27
+00:01:47.540 --> 00:01:50.909
+Can another crystal help? At best it has the
+48 symmetries of
+
+28
+00:01:50.909 --> 00:01:53.975
+the cube, and three copies would keep sixteen
+each.
+
+29
+00:01:55.175 --> 00:01:58.507
+To make all directions equal, a copy needs the
+twelve rotations of
+
+30
+00:01:58.507 --> 00:02:01.534
+a tetrahedron, and sixteen is not a multiple
+of twelve.
+
+31
+00:02:02.734 --> 00:02:05.262
+The draft proves that in a crystal of space,
+such
+
+32
+00:02:05.262 --> 00:02:07.783
+copies are one or two. They are never three.
+
+33
+00:02:10.633 --> 00:02:15.689
+But relativity joins space and time. So let us
+count time as a fourth direction.
+
+34
+00:02:16.889 --> 00:02:19.289
+Take all the points with four whole
+coordinates,
+
+35
+00:02:19.289 --> 00:02:21.389
+and keep only those with an even sum.
+
+36
+00:02:22.589 --> 00:02:25.853
+Now every point has 24 nearest neighbours.
+They are the
+
+37
+00:02:25.853 --> 00:02:28.774
+corners of a regular solid of dimension four.
+
+38
+00:02:29.974 --> 00:02:33.199
+It is called the 24-cell, and this is its
+shadow.
+
+39
+00:02:35.933 --> 00:02:38.938
+Choose one corner and the opposite one. Then
+add
+
+40
+00:02:38.938 --> 00:02:41.755
+all the corners at a right angle to them.
+
+41
+00:02:42.955 --> 00:02:45.428
+We get eight corners, at the ends of four
+
+42
+00:02:45.428 --> 00:02:48.936
+perpendicular axes. This figure is called the
+16-cell.
+
+43
+00:02:50.136 --> 00:02:52.320
+Start again from a corner that is left, and
+
+44
+00:02:52.320 --> 00:02:54.602
+there is a second one, and then a third.
+
+45
+00:02:55.802 --> 00:02:59.022
+This is classical geometry. The 24 corners are
+three
+
+46
+00:02:59.022 --> 00:03:01.935
+times eight, and the three parts are equal.
+
+47
+00:03:04.700 --> 00:03:07.821
+Now the signs. Give plus to the centre and to
+one
+
+48
+00:03:07.821 --> 00:03:11.127
+16-cell, and minus to the other sixteen
+corners.
+
+49
+00:03:12.327 --> 00:03:15.147
+The rule continues on the whole lattice. Each
+16-cell
+
+50
+00:03:15.147 --> 00:03:18.004
+gives its own pattern, so the patterns are
+three.
+
+51
+00:03:19.204 --> 00:03:25.383
+The 24-cell has 1152 symmetries. Each pattern
+keeps a third of them.
+
+52
+00:03:26.583 --> 00:03:29.591
+They are the symmetries of a hypercube, and
+they mix
+
+53
+00:03:29.591 --> 00:03:32.097
+all four axes. No direction is special.
+
+54
+00:03:33.297 --> 00:03:36.255
+So every copy has a complete light cone, and
+the three
+
+55
+00:03:36.255 --> 00:03:38.915
+cones are equal. Nothing has to be adjusted.
+
+56
+00:03:41.867 --> 00:03:45.065
+Why three? Suppose that neighbours like to
+have the same
+
+57
+00:03:45.065 --> 00:03:47.884
+sign. Then one pattern is the best, all plus.
+
+58
+00:03:49.084 --> 00:03:52.340
+Suppose now that they like opposite signs. On
+a chessboard
+
+59
+00:03:52.340 --> 00:03:55.620
+everybody is happy, and again the best pattern
+is one.
+
+60
+00:03:56.820 --> 00:03:59.882
+But our lattice is full of triangles. If two
+corners are
+
+61
+00:03:59.882 --> 00:04:02.920
+opposite, the third one cannot be opposite to
+both.
+
+62
+00:04:04.120 --> 00:04:08.162
+One side has to give up. The sides are three,
+so there are three
+
+63
+00:04:08.162 --> 00:04:11.696
+equal compromises. Physicists call this
+frustration.
+
+64
+00:04:12.896 --> 00:04:16.945
+On a flat slice of the lattice, they are
+stripes in three directions.
+
+65
+00:04:18.145 --> 00:04:22.875
+With one sign the lattice gives one family.
+With the other sign, it gives three.
+
+66
+00:04:25.833 --> 00:04:29.458
+There is a crowd to remove. The simplest
+equation on this lattice
+
+67
+00:04:29.458 --> 00:04:32.551
+has 72 copies, and most of them have no light
+cone.
+
+68
+00:04:33.751 --> 00:04:37.387
+For each copy, count its disagreement, the
+neighbours with opposite
+
+69
+00:04:37.387 --> 00:04:40.784
+signs. It is zero for all plus, and sixteen
+for our three.
+
+70
+00:04:41.984 --> 00:04:45.478
+Physicists know a remedy, a wall in a fifth
+direction. It holds a
+
+71
+00:04:45.478 --> 00:04:48.523
+copy only if its disagreement falls inside a
+window.
+
+72
+00:04:49.723 --> 00:04:52.595
+Let us slide the window. It catches one copy,
+then
+
+73
+00:04:52.595 --> 00:04:54.914
+none, then twelve, and then a crowd.
+
+74
+00:04:56.114 --> 00:04:59.650
+At the top, it catches exactly three. They are
+ours.
+
+75
+00:05:00.850 --> 00:05:03.333
+And on the wall they all have the same
+handedness,
+
+76
+00:05:03.333 --> 00:05:05.520
+like three screws with the same thread.
+
+77
+00:05:08.467 --> 00:05:11.382
+What does it cost? First, the choices. We
+chose the
+
+78
+00:05:11.382 --> 00:05:14.319
+lattice, the sign, and the place of the
+window.
+
+79
+00:05:15.519 --> 00:05:18.313
+Second, the fifth direction has another end.
+Three
+
+80
+00:05:18.313 --> 00:05:21.358
+partners live there, with the opposite
+handedness.
+
+81
+00:05:22.558 --> 00:05:25.480
+Third, with a perfect symmetry the three
+masses are
+
+82
+00:05:25.480 --> 00:05:28.080
+equal. In nature they are very different.
+
+83
+00:05:29.280 --> 00:05:32.469
+Fourth, time. We treated it like a direction
+of space, and the
+
+84
+00:05:32.469 --> 00:05:35.394
+way back to ordinary quantum mechanics is not
+clear.
+
+85
+00:05:38.333 --> 00:05:42.999
+The three 16-cells are classical, and the
+particles on a wall are known physics.
+
+86
+00:05:44.199 --> 00:05:47.119
+The draft proves that a crystal of space
+cannot give
+
+87
+00:05:47.119 --> 00:05:50.008
+three, and that this lattice with its wall
+can.
+
+88
+00:05:51.208 --> 00:05:54.168
+What breaks the symmetry, what to do with the
+partners,
+
+89
+00:05:54.168 --> 00:05:56.625
+and why this lattice, are open questions.
+
+90
+00:05:59.567 --> 00:06:02.518
+So the number three is not explained. It is
+tied to
+
+91
+00:06:02.518 --> 00:06:05.488
+another three, the 16-cells inside the
+24-cell.
+
+92
+00:06:06.688 --> 00:06:09.567
+Three copies, and a light cone for each of
+them. The two
+
+93
+00:06:09.567 --> 00:06:12.389
+requests can live together, and we know the
+price.
